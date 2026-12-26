@@ -1,0 +1,374 @@
+[
+ {
+  "name": "valid",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DNENBUUF3QlFZREsyVndCQ0lFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3EKLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "built by hand",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DNENBUUF3QlFZREsyVndCQ0lFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3EKLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "CRLF",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tDQpNQzRDQVFBd0JRWURLMlZ3QkNJRUlDb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xDQotLS0tLUVORCBQUklWQVRFIEtFWS0tLS0tDQo=",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "no line break at the end",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DNENBUUF3QlFZREsyVndCQ0lFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3EKLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQ==",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "text before and after",
+  "file": "S2V5IG9mIHRoZSB0ZXN0CgotLS0tLUJFR0lOIFBSSVZBVEUgS0VZLS0tLS0KTUM0Q0FRQXdCUVlESzJWd0JDSUVJQ29xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcQotLS0tLUVORCBQUklWQVRFIEtFWS0tLS0tClRoZSBlbmQ=",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "text on the line of BEGIN",
+  "file": "eC0tLS0tQkVHSU4gUFJJVkFURSBLRVktLS0tLQpNQzRDQVFBd0JRWURLMlZ3QkNJRUlDb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xCi0tLS0tRU5EIFBSSVZBVEUgS0VZLS0tLS0K",
+  "error": "invalid signing key",
+  "public_key": ""
+ },
+ {
+  "name": "spaces before BEGIN",
+  "file": "ICAtLS0tLUJFR0lOIFBSSVZBVEUgS0VZLS0tLS0KTUM0Q0FRQXdCUVlESzJWd0JDSUVJQ29xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcQotLS0tLUVORCBQUklWQVRFIEtFWS0tLS0tCg==",
+  "error": "invalid signing key",
+  "public_key": ""
+ },
+ {
+  "name": "byte order mark",
+  "file": "77u/LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DNENBUUF3QlFZREsyVndCQ0lFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3EKLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "invalid signing key",
+  "public_key": ""
+ },
+ {
+  "name": "spaces after BEGIN and END",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tIAkKTUM0Q0FRQXdCUVlESzJWd0JDSUVJQ29xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcQotLS0tLUVORCBQUklWQVRFIEtFWS0tLS0tIAkK",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "text after END",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DNENBUUF3QlFZREsyVndCQ0lFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3EKLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLXgK",
+  "error": "invalid signing key",
+  "public_key": ""
+ },
+ {
+  "name": "another type",
+  "file": "LS0tLS1CRUdJTiBTRUNSRVQgS0VZLS0tLS0KTUM0Q0FRQXdCUVlESzJWd0JDSUVJQ29xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcQotLS0tLUVORCBTRUNSRVQgS0VZLS0tLS0K",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "types that differ",
+  "file": "LS0tLS1CRUdJTiBTRUNSRVQgS0VZLS0tLS0KTUM0Q0FRQXdCUVlESzJWd0JDSUVJQ29xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcQotLS0tLUVORCBQUklWQVRFIEtFWS0tLS0tCg==",
+  "error": "invalid signing key",
+  "public_key": ""
+ },
+ {
+  "name": "no type",
+  "file": "LS0tLS1CRUdJTiAtLS0tLQpNQzRDQVFBd0JRWURLMlZ3QkNJRUlDb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xCi0tLS0tRU5EIC0tLS0tCg==",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "headers",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk5hbWU6IHZhbHVlCk90aGVyOgoKTUM0Q0FRQXdCUVlESzJWd0JDSUVJQ29xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcQotLS0tLUVORCBQUklWQVRFIEtFWS0tLS0tCg==",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "headers without an empty line",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk5hbWU6IHZhbHVlCk1DNENBUUF3QlFZREsyVndCQ0lFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3EKLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "only headers",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCmE6IGIKLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "invalid signing key",
+  "public_key": ""
+ },
+ {
+  "name": "headers beyond END",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCmE6IGIKLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLToKYzogZAplCi0tLS0tQkVHSU4gUFJJVkFURSBLRVktLS0tLQpNQzRDQVFBd0JRWURLMlZ3QkNJRUlDb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xCi0tLS0tRU5EIFBSSVZBVEUgS0VZLS0tLS0K",
+  "error": "invalid signing key",
+  "public_key": ""
+ },
+ {
+  "name": "headers to the end",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCmE6IGIKLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLTo=",
+  "error": "invalid signing key",
+  "public_key": ""
+ },
+ {
+  "name": "short lines",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DNENBUUF3QlEKWURLMlZ3QkNJRQoKSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3EKLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "one long line with spaces",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DNENBUUF3QiAJUVlESzJWd0JDSUVJQ29xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcQotLS0tLUVORCBQUklWQVRFIEtFWS0tLS0tCg==",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "no padding",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DNENBUUF3QlFZREsyVndCQ0lFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FBUQotLS0tLUVORCBQUklWQVRFIEtFWS0tLS0tCg==",
+  "error": "invalid signing key",
+  "public_key": ""
+ },
+ {
+  "name": "base64 for URLs",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCi1fNENBUUF3QlFZREsyVndCQ0lFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3EKLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "invalid signing key",
+  "public_key": ""
+ },
+ {
+  "name": "another block first",
+  "file": "LS0tLS1CRUdJTiBQVUJMSUMgS0VZLS0tLS0KTUNvd0JRWURLMlZ3QXlFQUdYOXJJK0ZzaFRMR3E4ZzQrczFlcDRtK0RIYXlrZ00wQTV2Nml6MDJqV0U9Ci0tLS0tRU5EIFBVQkxJQyBLRVktLS0tLQotLS0tLUJFR0lOIFBSSVZBVEUgS0VZLS0tLS0KTUM0Q0FRQXdCUVlESzJWd0JDSUVJQ29xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcQotLS0tLUVORCBQUklWQVRFIEtFWS0tLS0tCg==",
+  "error": "asn1: structure error: tags don't match (2 vs {class:0 tag:16 length:5 isCompound:true}) {optional:false explicit:false application:false private:false defaultValue:\u003cnil\u003e tag:\u003cnil\u003e stringType:0 timeType:0 set:false omitEmpty:false} int @2",
+  "public_key": ""
+ },
+ {
+  "name": "two keys",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DNENBUUF3QlFZREsyVndCQ0lFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3EKLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQotLS0tLUJFR0lOIFBSSVZBVEUgS0VZLS0tLS0KTUM0Q0FRQXdCUVlESzJWd0JDSUVJQWNIQndjSEJ3Y0hCd2NIQndjSEJ3Y0hCd2NIQndjSEJ3Y0hCd2NIQndjSAotLS0tLUVORCBQUklWQVRFIEtFWS0tLS0tCg==",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "broken base64 first",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCioKLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQotLS0tLUJFR0lOIFBSSVZBVEUgS0VZLS0tLS0KTUM0Q0FRQXdCUVlESzJWd0JDSUVJQ29xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcQotLS0tLUVORCBQUklWQVRFIEtFWS0tLS0tCg==",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "BEGIN without END first",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCmFiYwotLS0tLUJFR0lOIFBSSVZBVEUgS0VZLS0tLS0KTUM0Q0FRQXdCUVlESzJWd0JDSUVJQ29xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcQotLS0tLUVORCBQUklWQVRFIEtFWS0tLS0tCg==",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "END without BEGIN first",
+  "file": "Ci0tLS0tRU5EIFBSSVZBVEUgS0VZLS0tLS0KLS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DNENBUUF3QlFZREsyVndCQ0lFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3EKLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "END without a line of its own first",
+  "file": "eC0tLS0tQkVHSU4gUFJJVkFURSBLRVktLS0tLQphYmMKLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQotLS0tLUJFR0lOIFBSSVZBVEUgS0VZLS0tLS0KTUM0Q0FRQXdCUVlESzJWd0JDSUVJQ29xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcQotLS0tLUVORCBQUklWQVRFIEtFWS0tLS0tCg==",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "no END",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DNENBUUF3QlFZREsyVndCQ0lFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3E=",
+  "error": "invalid signing key",
+  "public_key": ""
+ },
+ {
+  "name": "cut END",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DNENBUUF3QlFZREsyVndCQ0lFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3EKLS0tLS1FTkQgUFJJVkFURSBLRQ==",
+  "error": "invalid signing key",
+  "public_key": ""
+ },
+ {
+  "name": "BEGIN without dashes",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLQpNQzRDQVFBd0JRWURLMlZ3QkNJRUlDb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xCi0tLS0tRU5EIFBSSVZBVEUgS0VZLS0tLS0K",
+  "error": "invalid signing key",
+  "public_key": ""
+ },
+ {
+  "name": "empty block",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCi0tLS0tRU5EIFBSSVZBVEUgS0VZLS0tLS0K",
+  "error": "asn1: syntax error: sequence truncated",
+  "public_key": ""
+ },
+ {
+  "name": "empty block with a line",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCgotLS0tLUVORCBQUklWQVRFIEtFWS0tLS0tCg==",
+  "error": "asn1: syntax error: sequence truncated",
+  "public_key": ""
+ },
+ {
+  "name": "empty file",
+  "file": "",
+  "error": "invalid signing key",
+  "public_key": ""
+ },
+ {
+  "name": "no PEM",
+  "file": "bm90IGEgcGVt",
+  "error": "invalid signing key",
+  "public_key": ""
+ },
+ {
+  "name": "DER",
+  "file": "MC4CAQAwBQYDK2VwBCIEICoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioq",
+  "error": "invalid signing key",
+  "public_key": ""
+ },
+ {
+  "name": "public key",
+  "file": "LS0tLS1CRUdJTiBQVUJMSUMgS0VZLS0tLS0KTUNvd0JRWURLMlZ3QXlFQUdYOXJJK0ZzaFRMR3E4ZzQrczFlcDRtK0RIYXlrZ00wQTV2Nml6MDJqV0U9Ci0tLS0tRU5EIFBVQkxJQyBLRVktLS0tLQo=",
+  "error": "asn1: structure error: tags don't match (2 vs {class:0 tag:16 length:5 isCompound:true}) {optional:false explicit:false application:false private:false defaultValue:\u003cnil\u003e tag:\u003cnil\u003e stringType:0 timeType:0 set:false omitEmpty:false} int @2",
+  "public_key": ""
+ },
+ {
+  "name": "P-256 key",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1JR0hBZ0VBTUJNR0J5cUdTTTQ5QWdFR0NDcUdTTTQ5QXdFSEJHMHdhd0lCQVFRZ0tpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaXFoUkFOQ0FBUU1rQjFDUElNY3FGNG54endtTzZFeWNodTUxNmhNVHdPQXNxWjFiOVlCTXh5SWNDTk43SWVGQk1GMEZFK2tzVXRtcGxGcEZnYllGejVWdlRmamdWYWUKLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "invalid signing key",
+  "public_key": ""
+ },
+ {
+  "name": "P-256 key in SEC 1",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1IY0NBUUVFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FvQW9HQ0NxR1NNNDlBd0VIb1VRRFFnQUVESkFkUWp5REhLaGVKOGM4Smp1aE1uSWJ1ZGVvVEU4RGdMS21kVy9XQVRNY2lIQWpUZXlIaFFUQmRCUlBwTEZMWnFaUmFSWUcyQmMrVmIwMzQ0RlduZz09Ci0tLS0tRU5EIFBSSVZBVEUgS0VZLS0tLS0K",
+  "error": "x509: failed to parse private key (use ParseECPrivateKey instead for this key format)",
+  "public_key": ""
+ },
+ {
+  "name": "X25519 key",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DNENBUUF3QlFZREsyVnVCQ0lFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3EKLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "invalid signing key",
+  "public_key": ""
+ },
+ {
+  "name": "unknown algorithm",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DNENBUUF3QlFZREsyVnlCQ0lFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3EKLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "x509: PKCS#8 wrapping contained private key with unknown algorithm: 1.3.101.114",
+  "public_key": ""
+ },
+ {
+  "name": "version 2 with the public key",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1GRUNBUUV3QlFZREsyVndCQ0lFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FnU0VBR1g5ckkrRnNoVExHcThnNCtzMWVwNG0rREhheWtnTTBBNXY2aXowMmpXRT0KLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "another public key",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1GRUNBUUV3QlFZREsyVndCQ0lFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FnU0VBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQT0KLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "public key in version 1",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1GRUNBUUF3QlFZREsyVndCQ0lFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FnU0VBR1g5ckkrRnNoVExHcThnNCtzMWVwNG0rREhheWtnTTBBNXY2aXowMmpXRT0KLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "large version",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1ERUNCQUVDQXdRd0JRWURLMlZ3QkNJRUlDb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xCi0tLS0tRU5EIFBSSVZBVEUgS0VZLS0tLS0K",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "version of 8 bytes",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1EVUNDQUVDQXdRRkJnY0lNQVVHQXl0bGNBUWlCQ0FxS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtnPT0KLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "version of 9 bytes",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1EWUNDUUVDQXdRRkJnY0lDVEFGQmdNclpYQUVJZ1FnS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpbz0KLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "asn1: structure error: integer too large",
+  "public_key": ""
+ },
+ {
+  "name": "version of 9 bytes with a zero",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1EWUNDUUQvQXdRRkJnY0lDVEFGQmdNclpYQUVJZ1FnS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpbz0KLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "asn1: structure error: integer too large",
+  "public_key": ""
+ },
+ {
+  "name": "negative version of 9 bytes",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1EWUNDZjhCQWdNRUJRWUhDREFGQmdNclpYQUVJZ1FnS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpbz0KLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "asn1: structure error: integer too large",
+  "public_key": ""
+ },
+ {
+  "name": "version with a needless zero",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DOENBZ0FCTUFVR0F5dGxjQVFpQkNBcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLZz09Ci0tLS0tRU5EIFBSSVZBVEUgS0VZLS0tLS0K",
+  "error": "asn1: structure error: integer not minimally-encoded",
+  "public_key": ""
+ },
+ {
+  "name": "version with needless ones",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DOENBditBTUFVR0F5dGxjQVFpQkNBcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLZz09Ci0tLS0tRU5EIFBSSVZBVEUgS0VZLS0tLS0K",
+  "error": "asn1: structure error: integer not minimally-encoded",
+  "public_key": ""
+ },
+ {
+  "name": "empty version",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DMENBREFGQmdNclpYQUVJZ1FnS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpbz0KLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "asn1: structure error: empty integer",
+  "public_key": ""
+ },
+ {
+  "name": "negative version",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DNENBZjh3QlFZREsyVndCQ0lFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3EKLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "version that is no integer",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DNEJBZjh3QlFZREsyVndCQ0lFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3EKLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "asn1: structure error: tags don't match (2 vs {class:0 tag:1 length:1 isCompound:false}) {optional:false explicit:false application:false private:false defaultValue:\u003cnil\u003e tag:\u003cnil\u003e stringType:0 timeType:0 set:false omitEmpty:false} int @2",
+  "public_key": ""
+ },
+ {
+  "name": "null as parameters",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1EQUNBUUF3QndZREsyVndCUUFFSWdRZ0tpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW89Ci0tLS0tRU5EIFBSSVZBVEUgS0VZLS0tLS0K",
+  "error": "x509: invalid Ed25519 private key parameters",
+  "public_key": ""
+ },
+ {
+  "name": "bytes behind the key",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DNENBUUF3QlFZREsyVndCQ0lFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FBUUlECi0tLS0tRU5EIFBSSVZBVEUgS0VZLS0tLS0K",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "bytes behind the seed",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1EQUNBUUF3QlFZREsyVndCQ1FFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FBUUk9Ci0tLS0tRU5EIFBSSVZBVEUgS0VZLS0tLS0K",
+  "error": "",
+  "public_key": "197f6b23e16c8532c6abc838facd5ea789be0c76b2920334039bfa8b3d368d61"
+ },
+ {
+  "name": "seed that is not wrapped",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1Dd0NBUUF3QlFZREsyVndCQ0FxS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtnPT0KLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "x509: invalid Ed25519 private key: asn1: structure error: tags don't match (4 vs {class:0 tag:10 length:42 isCompound:true}) {optional:false explicit:false application:false private:false defaultValue:\u003cnil\u003e tag:\u003cnil\u003e stringType:0 timeType:0 set:false omitEmpty:false}  @2",
+  "public_key": ""
+ },
+ {
+  "name": "short seed",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DMENBUUF3QlFZREsyVndCQ0VFSHlvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpbz0KLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "x509: invalid Ed25519 private key length: 31",
+  "public_key": ""
+ },
+ {
+  "name": "long seed",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DOENBUUF3QlFZREsyVndCQ01FSVNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FBUT09Ci0tLS0tRU5EIFBSSVZBVEUgS0VZLS0tLS0K",
+  "error": "x509: invalid Ed25519 private key length: 33",
+  "public_key": ""
+ },
+ {
+  "name": "cut key",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1DNENBUUF3QlFZREsyVndCQ0lFSUNvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpb3FLaW9xS2lvcUtpbz0KLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "asn1: syntax error: data truncated",
+  "public_key": ""
+ },
+ {
+  "name": "no private key",
+  "file": "LS0tLS1CRUdJTiBQUklWQVRFIEtFWS0tLS0tCk1Bb0NBUUF3QlFZREsyVncKLS0tLS1FTkQgUFJJVkFURSBLRVktLS0tLQo=",
+  "error": "asn1: syntax error: sequence truncated",
+  "public_key": ""
+ }
+]

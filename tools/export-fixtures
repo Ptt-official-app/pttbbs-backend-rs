@@ -1,0 +1,368 @@
+#!/usr/bin/env bash
+# Regenerates expected values with the Go version of the backend.
+#
+#   tools/export-fixtures gocompat   -> tests/fixtures/gocompat/cases.json
+#   tools/export-fixtures config     -> tests/fixtures/config/*.json
+#   tools/export-fixtures dbcs       -> tests/fixtures/dbcs/*.bson
+#   tools/export-fixtures dbcs-cases <number> [<seed> [<function>]]
+#                                    -> target/export-fixtures/dbcs-cases.bson
+#   tools/export-fixtures db         -> tests/fixtures/db/*.json
+#   tools/export-fixtures schema     -> tests/fixtures/schema/*
+#   tools/export-fixtures schema-binary
+#                                    -> target/export-fixtures/schema.test, for scripts/check.sh
+#   tools/export-fixtures oidc       -> tests/fixtures/oidc/*.json
+#   tools/export-fixtures oidc-verify
+#                                    -> checks with the Go version what the Rust version issues
+#   tools/export-fixtures oidcop     -> tests/fixtures/oidcop/signing_keys.json
+#   tools/export-fixtures oidcop-binary
+#                                    -> target/export-fixtures/oidcop.test, for scripts/check.sh
+#   tools/export-fixtures apitypes [<number> [<seed> [<file>]]]
+#                                    -> tests/fixtures/apitypes/cases.bson
+#   tools/export-fixtures queue [<number> [<seed> [<file>]]]
+#                                    -> tests/fixtures/queue/cases.bson
+#   tools/export-fixtures api        -> tests/fixtures/api/*
+#   tools/export-fixtures router [<number> [<seed> [<directory>]]]
+#                                    -> tests/fixtures/router/*
+#   tools/export-fixtures cron       -> tests/fixtures/cron/*.json
+#   tools/export-fixtures go-tests <output of go test -v>...
+#                                    -> tests/go-tests/<package>.txt
+#
+# The Go files under tools/ are compiled inside the backend module through `go -overlay`, so they
+# use exactly the library versions of the Go version and nothing is written into its checkout.
+# `db`, `schema`, `queue`, `api`, `cron` and `router` use the databases of a slot of scripts/test-env.
+#
+# GO is the path of the Go binary, and GO_BACKEND_DIR that of a checkout of pttbbs-backend.
+set -euo pipefail
+
+root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+source "$root/tools/go-reference"
+backend=$GO_BACKEND_DIR
+go=$GO
+work=$root/target/export-fixtures
+mkdir -p "$work"
+
+# overlay <file in the backend module>=<file under tools/>...
+overlay() {
+    local separator="" pair
+    {
+        printf '{"Replace":{'
+        for pair in "$@"; do
+            printf '%s"%s/%s":"%s/tools/%s"' "$separator" "$backend" "${pair%%=*}" "$root" "${pair#*=}"
+            separator=,
+        done
+        printf '}}\n'
+    } >"$work/overlay.json"
+}
+
+export_gocompat() {
+    overlay \
+        rustfixtures/gocompat/main.go=gocompat/main.go \
+        rustfixtures/gocompat/tests/types.go=gocompat/tests/types.go \
+        rustfixtures/gocompat/tests/cases.go=gocompat/tests/cases.go \
+        rustfixtures/gocompat/tests/export.go=gocompat/tests/export.go
+    mkdir -p "$root/tests/fixtures/gocompat"
+    "$go" -C "$backend" run -overlay "$work/overlay.json" ./rustfixtures/gocompat >"$work/cases.json"
+    mv "$work/cases.json" "$root/tests/fixtures/gocompat/cases.json"
+}
+
+export_config() {
+    local module=github.com/Ptt-official-app/pttbbs-backend
+    local pttbbs=github.com/Ptt-official-app/go-pttbbs
+    local pttbbs_dir package
+    pttbbs_dir=$("$go" -C "$backend" list -m -f '{{.Dir}}' "$pttbbs")
+
+    local packages=()
+    for package in types db schema queue boardd mand dbcs; do
+        packages+=("$package=$module/$package=$backend/$package")
+    done
+    for package in api types; do
+        packages+=("go-pttbbs/$package=$pttbbs/$package=$pttbbs_dir/$package")
+    done
+    "$go" run "$root/tools/config/gen/main.go" "${packages[@]}" >"$work/config-vars.go"
+
+    overlay \
+        rustfixtures/config/main.go=config/main.go \
+        rustfixtures/config/viper.go=config/viper.go \
+        rustfixtures/config/vars.go=../target/export-fixtures/config-vars.go
+    "$go" -C "$backend" build -overlay "$work/overlay.json" -o "$work/config" ./rustfixtures/config
+
+    local out=$root/tests/fixtures/config ini
+    mkdir -p "$out"
+    "$work/config" viper >"$out/viper.json"
+    # The paths in the config files are relative to the root of the backend.
+    cd "$backend"
+    for ini in docs/config/*.ini docs/examples/etc/*/production.ini testcase/test.ini; do
+        "$work/config" load "$ini" >"$out/$(tr / _ <<<"${ini%.ini}").json" 2>"$work/config.log"
+    done
+}
+
+# Compiles the tests of the dbcs package and those under tools/dbcs.
+build_dbcs() {
+    "$go" run "$root/tools/dbcs/gen/main.go" "$backend/dbcs" >"$work/dbcs-vars.go"
+    overlay \
+        dbcs/rust_export_test.go=dbcs/export_test.go \
+        dbcs/rust_alignments_test.go=dbcs/alignments_test.go \
+        dbcs/rust_cases_test.go=dbcs/cases_test.go \
+        dbcs/rust_edges_test.go=dbcs/edges_test.go \
+        dbcs/rust_random_test.go=dbcs/random_test.go \
+        dbcs/rust_vars_test.go=../target/export-fixtures/dbcs-vars.go
+    "$go" -C "$backend" test -c -tags docker -overlay "$work/overlay.json" -o "$work/dbcs.test" ./dbcs
+}
+
+export_dbcs() {
+    export RUST_FIXTURES_DIR=$root/tests/fixtures/dbcs
+    mkdir -p "$RUST_FIXTURES_DIR"
+    build_dbcs
+    cd "$backend/dbcs"
+    "$root/scripts/test-env" "$work/dbcs.test" -test.run '^TestRustFixtures$'
+}
+
+# Writes random cases of the functions of the dbcs package, or many of a single function with the
+# results instead of their md5. DBCS_CASES makes the Rust tests read the file.
+export_dbcs_cases() {
+    export RUST_CASES=${1:?the number of cases of each function} RUST_CASES_SEED=${2:-1} RUST_CASES_FUNCTION=${3:-}
+    export RUST_CASES_FILE=$work/dbcs-cases.bson
+    build_dbcs
+    cd "$backend/dbcs"
+    "$root/scripts/test-env" "$work/dbcs.test" -test.run '^TestRustCases$' -test.timeout 2h -test.v
+}
+
+export_db() {
+    export RUST_FIXTURES_DIR=$root/tests/fixtures/db
+    mkdir -p "$RUST_FIXTURES_DIR"
+    overlay db/rust_fixtures_test.go=db/export_test.go
+    "$root/scripts/test-env" "$go" -C "$backend" test -count=1 -tags docker -overlay "$work/overlay.json" \
+        -run '^TestRustFixtures$' ./db
+}
+
+# Compiles the tests of the schema package and those under tools/schema. A generated file lists the
+# names of collections, fields and Redis keys.
+build_schema() {
+    require_go_reference
+    {
+        printf 'package schema\n\nvar rustNames = map[string]string{\n'
+        grep -hoE '^\s+([A-Z0-9_]+_[bB]|RDB_[A-Z0-9_]+|BOARD_LEMMY_[A-Z_]+|REDIS_USER_VISIT_COUNT) +=' "$backend"/schema/*.go |
+            LC_ALL=C sort -u | sed -E 's/^\s+(\w+) +=$/\t"\1": \1,/'
+        sed -nE 's/^\s+(\w+_c) = client\.Collection\(("\w+")\)$/\t"\1": \2,/p' "$backend/schema/init.go"
+        printf '}\n'
+    } >"$work/schema-names.go"
+    overlay \
+        schema/rust_values_test.go=schema/values_test.go \
+        schema/rust_article_values_test.go=schema/article_values_test.go \
+        schema/rust_article_cases_test.go=schema/article_cases_test.go \
+        schema/rust_article_search_test.go=schema/article_search_test.go \
+        schema/rust_commands_test.go=schema/commands_test.go \
+        schema/rust_comment_owner_test.go=schema/comment_owner_test.go \
+        schema/rust_user_values_test.go=schema/user_values_test.go \
+        schema/rust_user_calls_test.go=schema/user_calls_test.go \
+        schema/rust_user_random_calls_test.go=schema/user_random_calls_test.go \
+        schema/rust_compat_test.go=schema/compat_test.go \
+        schema/rust_names_test.go=../target/export-fixtures/schema-names.go
+    "$go" -C "$backend" test -c -tags docker -overlay "$work/overlay.json" -o "$work/schema.test" ./schema
+}
+
+export_schema() {
+    export RUST_FIXTURES_DIR=$root/tests/fixtures/schema
+    mkdir -p "$RUST_FIXTURES_DIR"
+    build_schema
+    # The paths of the Big5 tables are relative to a package.
+    cd "$backend/schema"
+    "$root/scripts/test-env" "$work/schema.test" -test.run '^TestRustFixtures$'
+}
+
+# `go test` cannot run in a directory that only exists in the overlay.
+build_oidc() {
+    local files=() file
+    for file in "$root"/tools/oidc/*_test.go; do
+        file=$(basename "$file")
+        files+=("rustfixtures/oidc/$file=oidc/$file")
+    done
+    overlay "${files[@]}"
+    "$go" -C "$backend" test -c -vet=off -overlay "$work/overlay.json" -o "$work/oidc" ./rustfixtures/oidc
+}
+
+export_oidc() {
+    export RUST_FIXTURES_DIR=$root/tests/fixtures/oidc
+    mkdir -p "$RUST_FIXTURES_DIR"
+    build_oidc
+    "$work/oidc" -test.run '^TestRecord'
+}
+
+verify_oidc() {
+    export RUST_LOGIN_FILE=$root/target/oidc-interop/rust.json
+    rm -f "$RUST_LOGIN_FILE"
+    "$root/scripts/test-env" cargo test --manifest-path "$root/Cargo.toml" --lib \
+        a_login_is_written_down_for_the_go_version
+    build_oidc
+    "$work/oidc" -test.run '^TestVerify' -test.v
+}
+
+# Compiles a server with the OpenID provider and the zk proxy, on the databases of a slot.
+build_oidcop() {
+    require_go_reference
+    overlay \
+        schema/rust_connect.go=oidcop/connect.go \
+        oidcop/rust_serve_test.go=oidcop/serve_test.go \
+        oidcop/rust_calls_test.go=oidcop/calls_test.go \
+        oidcop/rust_signing_keys_test.go=oidcop/signing_keys_test.go
+    "$go" -C "$backend" test -c -tags docker -overlay "$work/overlay.json" -o "$work/oidcop.test" ./oidcop
+}
+
+export_oidcop() {
+    export RUST_FIXTURES_DIR=$root/tests/fixtures/oidcop
+    mkdir -p "$RUST_FIXTURES_DIR"
+    build_oidcop
+    "$work/oidcop.test" -test.run '^TestRustSigningKeys$'
+}
+
+# Writes 20 random cases of each function of the apitypes package, or as many as given. APITYPES_CASES
+# makes the Rust tests read another file.
+export_apitypes() {
+    local number=${1:-20} seed=${2:-1} out=${3:-$root/tests/fixtures/apitypes/cases.bson}
+    mkdir -p "$(dirname "$out")"
+    out=$(realpath "$out")
+    overlay \
+        rustfixtures/apitypes/main.go=apitypes/main.go \
+        rustfixtures/apitypes/functions.go=apitypes/functions.go \
+        rustfixtures/apitypes/random.go=apitypes/random.go
+    "$go" -C "$backend" build -tags docker -overlay "$work/overlay.json" -o "$work/apitypes" ./rustfixtures/apitypes
+    # The paths of the Big5 tables are relative to a package.
+    cd "$backend/apitypes"
+    "$work/apitypes" "$number" "$seed" >"$out"
+}
+
+# Writes what processing the comments of an article does to the database, with 12 random articles or as
+# many as given. QUEUE_CASES makes the Rust tests read another file.
+export_queue() {
+    export RUST_CASES=${1:-12} RUST_CASES_SEED=${2:-1} RUST_CASES_FILE=${3:-$root/tests/fixtures/queue/cases.bson}
+    mkdir -p "$(dirname "$RUST_CASES_FILE")"
+    RUST_CASES_FILE=$(realpath "$RUST_CASES_FILE")
+    overlay queue/rust_process_test.go=queue/process_test.go
+    "$go" -C "$backend" test -c -tags docker -overlay "$work/overlay.json" -o "$work/queue.test" ./queue
+    # The paths of the Big5 tables are relative to a package.
+    cd "$backend/queue"
+    "$root/scripts/test-env" "$work/queue.test" -test.run '^TestRustFixtures$'
+}
+
+export_api() {
+    export RUST_FIXTURES_DIR=$root/tests/fixtures/api
+    mkdir -p "$RUST_FIXTURES_DIR"
+    "$go" run "$root/tools/api/gen/main.go" "$backend/api" >"$work/api-vars.go"
+    local files=() file
+    for file in "$root"/tools/api/*_test.go; do
+        file=$(basename "$file")
+        files+=("api/rust_$file=api/$file")
+    done
+    overlay "${files[@]}" \
+        api/rust_vars_test.go=../target/export-fixtures/api-vars.go \
+        schema/rust_connect.go=oidcop/connect.go \
+        schema/rust_api.go=api/connect.go \
+        schema/rust_state.go=api/state.go
+    "$go" -C "$backend" test -c -tags docker -overlay "$work/overlay.json" -o "$work/api.test" ./api
+    # The paths of the Big5 tables are relative to a package.
+    cd "$backend/api"
+    "$root/scripts/test-env" "$work/api.test" -test.timeout 3m -test.run "${1:-^TestRust}"
+}
+
+# Writes the answers of the router, and what 1000 random paths match in each mode or as many as given.
+# ROUTER_MATCHING makes the Rust tests read another file with the latter.
+export_router() {
+    export RUST_CASES=${1:-1000} RUST_CASES_SEED=${2:-1} RUST_FIXTURES_DIR=${3:-$root/tests/fixtures/router}
+    mkdir -p "$RUST_FIXTURES_DIR"
+    RUST_FIXTURES_DIR=$(realpath "$RUST_FIXTURES_DIR")
+    local files=() file
+    for file in "$root"/tools/router/*_test.go; do
+        file=$(basename "$file")
+        files+=("rust_$file=router/$file")
+    done
+    overlay "${files[@]}" \
+        api/rust_access.go=router/access.go \
+        schema/rust_connect.go=oidcop/connect.go \
+        schema/rust_api.go=api/connect.go
+    "$go" -C "$backend" test -c -tags docker -overlay "$work/overlay.json" -o "$work/router.test" .
+    # The paths of the Big5 tables are relative to a package.
+    cd "$backend/api"
+    "$root/scripts/test-env" "$work/router.test" -test.timeout 10m -test.run "${RUST_TEST:-^TestRust}"
+}
+
+# Writes what a round of each cron job sends, logs and stores.
+export_cron() {
+    export RUST_FIXTURES_DIR=$root/tests/fixtures/cron
+    mkdir -p "$RUST_FIXTURES_DIR"
+    local files=() file
+    for file in "$root"/tools/cron/*_test.go; do
+        file=$(basename "$file")
+        files+=("cron/rust_$file=cron/$file")
+    done
+    overlay "${files[@]}" \
+        schema/rust_connect.go=oidcop/connect.go \
+        schema/rust_state.go=api/state.go
+    "$go" -C "$backend" test -c -tags docker -overlay "$work/overlay.json" -o "$work/cron.test" ./cron
+    # The paths of the Big5 tables are relative to a package.
+    cd "$backend/cron"
+    "$root/scripts/test-env" "$work/cron.test" -test.timeout 5m -test.run '^TestRust' "$@"
+}
+
+# Lists the tests in the output of `go test -v`. The package is only named after its tests.
+export_go_tests() {
+    local out=$root/tests/go-tests
+    rm -rf "$out"
+    mkdir -p "$out"
+    awk -v module=github.com/Ptt-official-app/pttbbs-backend -v out="$out" '
+        $1 == "---" && $2 == "PASS:" { names[++count] = $3 }
+        $1 == "ok" {
+            package = $2 == module ? "main" : substr($2, length(module) + 2)
+            for (i = 1; i <= count; i++) print package "/" names[i] >>(out "/" package ".txt")
+            count = 0
+        }
+    ' "$@"
+    local list
+    for list in "$out"/*.txt; do
+        LC_ALL=C sort -o "$list" "$list"
+    done
+}
+
+case "${1:-}" in
+gocompat) export_gocompat ;;
+config) export_config ;;
+dbcs) export_dbcs ;;
+dbcs-cases)
+    shift
+    export_dbcs_cases "$@"
+    ;;
+db) export_db ;;
+schema) export_schema ;;
+schema-binary) build_schema ;;
+oidc) export_oidc ;;
+oidc-verify) verify_oidc ;;
+oidcop) export_oidcop ;;
+oidcop-binary) build_oidcop ;;
+apitypes)
+    shift
+    export_apitypes "$@"
+    ;;
+queue)
+    shift
+    export_queue "$@"
+    ;;
+api)
+    shift
+    export_api "$@"
+    ;;
+router)
+    shift
+    export_router "$@"
+    ;;
+cron)
+    shift
+    export_cron "$@"
+    ;;
+go-tests)
+    shift
+    export_go_tests "$@"
+    ;;
+*)
+    echo "usage: tools/export-fixtures gocompat|config|dbcs|dbcs-cases|db|schema|schema-binary|oidc|oidc-verify|oidcop|oidcop-binary|apitypes|queue|api|cron|router|go-tests" >&2
+    exit 2
+    ;;
+esac

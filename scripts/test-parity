@@ -1,0 +1,59 @@
+#!/usr/bin/env bash
+# Compares the Go tests that ran with the ones that must run:
+#
+#   scripts/test-parity <case log>
+#
+# go-tests/<package>.txt   every test of the Go version, as <package>/<TestName>[/<subtest>]
+# pending.txt              tests that are not ported yet
+# exceptions/<package>.txt tests that cannot exist here: "<test> <reason>"
+set -euo pipefail
+export LC_ALL=C
+
+root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+tests=${PTTBBS_PARITY_DIR:-$root/tests}
+log=${1:?usage: scripts/test-parity <case log>}
+
+work=$(mktemp -d)
+trap 'rm -rf "$work"' EXIT
+
+sort -u "$tests"/go-tests/*.txt >"$work/go"
+sort -u "$tests/pending.txt" >"$work/pending"
+find "$tests/exceptions" -name '*.txt' -exec cat {} + | sort -u >"$work/exceptions-with-reasons"
+cut -d ' ' -f 1 "$work/exceptions-with-reasons" | sort -u >"$work/exceptions"
+sort -u "$log" >"$work/ran"
+sort -u "$work/ran" "$work/pending" "$work/exceptions" >"$work/accounted"
+
+status=0
+report() {
+    local message=$1 lines=$2
+    [[ -s $lines ]] || return 0
+    status=1
+    echo "test-parity: $message:"
+    sed 's/^/  /' "$lines"
+}
+
+comm -23 "$work/go" "$work/accounted" >"$work/missing"
+report "did not run and is not in pending.txt" "$work/missing"
+
+comm -13 "$work/go" "$work/ran" >"$work/unknown"
+report "ran, but is not a test of the Go version" "$work/unknown"
+
+comm -12 "$work/pending" "$work/ran" >"$work/ported"
+report "ran, so it must be removed from pending.txt" "$work/ported"
+
+comm -13 "$work/go" "$work/pending" >"$work/unknown-pending"
+report "in pending.txt, but is not a test of the Go version" "$work/unknown-pending"
+
+comm -13 "$work/go" "$work/exceptions" >"$work/unknown-exceptions"
+report "in exceptions/, but is not a test of the Go version" "$work/unknown-exceptions"
+
+sort -u "$work/ran" "$work/pending" | comm -12 "$work/exceptions" - >"$work/needless-exceptions"
+report "in exceptions/, but ran or is in pending.txt" "$work/needless-exceptions"
+
+grep -Ev '^[^ ]+ +[^ ]' "$work/exceptions-with-reasons" >"$work/unexplained" || true
+report "in exceptions/ without a reason" "$work/unexplained"
+
+count() { wc -l <"$1" | tr -d ' '; }
+echo "test-parity: $(count "$work/go") Go tests: $(count "$work/ran") ran," \
+    "$(count "$work/pending") pending, $(count "$work/exceptions") exceptions"
+exit "$status"

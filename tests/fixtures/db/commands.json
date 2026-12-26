@@ -1,0 +1,594 @@
+{
+ "CreateOnly": [
+  {
+   "update": "documents",
+   "ordered": true,
+   "writeConcern": {
+    "w": "majority"
+   },
+   "txnNumber": true,
+   "updates": [
+    {
+     "q": {
+      "name": "a"
+     },
+     "u": {
+      "$setOnInsert": {
+       "name": "a",
+       "count": {
+        "$numberInt": "1"
+       },
+       "nil": null,
+       "empty": []
+      }
+     },
+     "upsert": true
+    }
+   ]
+  }
+ ],
+ "UpdateOneOnly": [
+  {
+   "update": "documents",
+   "ordered": true,
+   "writeConcern": {
+    "w": "majority"
+   },
+   "txnNumber": true,
+   "updates": [
+    {
+     "q": {
+      "name": "a"
+     },
+     "u": {
+      "$set": {
+       "name": "a",
+       "count": {
+        "$numberInt": "1"
+       },
+       "nil": null,
+       "empty": []
+      }
+     },
+     "upsert": false
+    }
+   ]
+  }
+ ],
+ "UpdateOneOnlyNoSet": [
+  {
+   "update": "documents",
+   "ordered": true,
+   "writeConcern": {
+    "w": "majority"
+   },
+   "txnNumber": true,
+   "updates": [
+    {
+     "q": {
+      "name": "a"
+     },
+     "u": {
+      "$unset": {
+       "count": true
+      }
+     },
+     "upsert": false
+    }
+   ]
+  }
+ ],
+ "FindOneAndUpdate old": [
+  {
+   "findAndModify": "documents",
+   "query": {
+    "name": "a"
+   },
+   "update": {
+    "$set": {
+     "name": "a",
+     "count": {
+      "$numberInt": "1"
+     },
+     "nil": null,
+     "empty": []
+    }
+   },
+   "upsert": false,
+   "writeConcern": {
+    "w": "majority"
+   },
+   "txnNumber": true
+  }
+ ],
+ "FindOneAndUpdate new": [
+  {
+   "findAndModify": "documents",
+   "new": true,
+   "query": {
+    "name": "a"
+   },
+   "update": {
+    "$set": {
+     "name": "a",
+     "count": {
+      "$numberInt": "1"
+     },
+     "nil": null,
+     "empty": []
+    }
+   },
+   "upsert": false,
+   "writeConcern": {
+    "w": "majority"
+   },
+   "txnNumber": true
+  }
+ ],
+ "FindOneAndUpdateNoSet old": [
+  {
+   "findAndModify": "documents",
+   "query": {
+    "name": "a"
+   },
+   "update": {
+    "$unset": {
+     "count": true
+    }
+   },
+   "upsert": false,
+   "writeConcern": {
+    "w": "majority"
+   },
+   "txnNumber": true
+  }
+ ],
+ "FindOneAndUpdateNoSet new": [
+  {
+   "findAndModify": "documents",
+   "new": true,
+   "query": {
+    "name": "a"
+   },
+   "update": {
+    "$unset": {
+     "count": true
+    }
+   },
+   "upsert": false,
+   "writeConcern": {
+    "w": "majority"
+   },
+   "txnNumber": true
+  }
+ ],
+ "UpdateManyOnly": [
+  {
+   "update": "documents",
+   "ordered": true,
+   "writeConcern": {
+    "w": "majority"
+   },
+   "updates": [
+    {
+     "q": {
+      "name": "a"
+     },
+     "u": {
+      "$set": {
+       "name": "a",
+       "count": {
+        "$numberInt": "1"
+       },
+       "nil": null,
+       "empty": []
+      }
+     },
+     "multi": true,
+     "upsert": false
+    }
+   ]
+  }
+ ],
+ "UpdateManyOnlyNoSet": [
+  {
+   "update": "documents",
+   "ordered": true,
+   "writeConcern": {
+    "w": "majority"
+   },
+   "updates": [
+    {
+     "q": {
+      "name": "a"
+     },
+     "u": {
+      "$unset": {
+       "count": true
+      }
+     },
+     "multi": true,
+     "upsert": false
+    }
+   ]
+  }
+ ],
+ "Update": [
+  {
+   "update": "documents",
+   "ordered": true,
+   "writeConcern": {
+    "w": "majority"
+   },
+   "updates": [
+    {
+     "q": {
+      "name": "a"
+     },
+     "u": {
+      "$set": {
+       "name": "a",
+       "count": {
+        "$numberInt": "1"
+       },
+       "nil": null,
+       "empty": []
+      }
+     },
+     "multi": true,
+     "upsert": true
+    }
+   ]
+  }
+ ],
+ "BulkCreateOnly": [
+  {
+   "update": "documents",
+   "ordered": false,
+   "writeConcern": {
+    "w": "majority"
+   },
+   "txnNumber": true,
+   "updates": [
+    {
+     "q": {
+      "name": "a"
+     },
+     "u": {
+      "$setOnInsert": {
+       "name": "a",
+       "count": {
+        "$numberInt": "1"
+       },
+       "nil": null,
+       "empty": []
+      }
+     },
+     "upsert": true
+    },
+    {
+     "q": {
+      "name": "b"
+     },
+     "u": {
+      "$setOnInsert": {
+       "name": "b",
+       "count": {
+        "$numberInt": "0"
+       },
+       "nil": null,
+       "empty": null
+      }
+     },
+     "upsert": true
+    }
+   ]
+  }
+ ],
+ "BulkUpdateOneOnly": [
+  {
+   "update": "documents",
+   "ordered": false,
+   "writeConcern": {
+    "w": "majority"
+   },
+   "txnNumber": true,
+   "updates": [
+    {
+     "q": {
+      "name": "a"
+     },
+     "u": {
+      "$set": {
+       "name": "a",
+       "count": {
+        "$numberInt": "1"
+       },
+       "nil": null,
+       "empty": []
+      }
+     },
+     "upsert": false
+    },
+    {
+     "q": {
+      "name": "b"
+     },
+     "u": {
+      "$set": {
+       "name": "b",
+       "count": {
+        "$numberInt": "0"
+       },
+       "nil": null,
+       "empty": null
+      }
+     },
+     "upsert": false
+    }
+   ]
+  }
+ ],
+ "BulkUpdateOneOnlyNoSet": [
+  {
+   "update": "documents",
+   "ordered": false,
+   "writeConcern": {
+    "w": "majority"
+   },
+   "txnNumber": true,
+   "updates": [
+    {
+     "q": {
+      "name": "a"
+     },
+     "u": {
+      "$unset": {
+       "count": true
+      }
+     },
+     "upsert": false
+    }
+   ]
+  }
+ ],
+ "BulkUpdate": [
+  {
+   "update": "documents",
+   "ordered": false,
+   "writeConcern": {
+    "w": "majority"
+   },
+   "txnNumber": true,
+   "updates": [
+    {
+     "q": {
+      "name": "a"
+     },
+     "u": {
+      "$set": {
+       "name": "a",
+       "count": {
+        "$numberInt": "1"
+       },
+       "nil": null,
+       "empty": []
+      }
+     },
+     "upsert": true
+    },
+    {
+     "q": {
+      "name": "b"
+     },
+     "u": {
+      "$set": {
+       "name": "b",
+       "count": {
+        "$numberInt": "0"
+       },
+       "nil": null,
+       "empty": null
+      }
+     },
+     "upsert": true
+    }
+   ]
+  }
+ ],
+ "Find": [
+  {
+   "find": "documents",
+   "filter": {
+    "name": "a"
+   }
+  }
+ ],
+ "Find with options": [
+  {
+   "find": "documents",
+   "filter": {
+    "name": "a"
+   },
+   "limit": {
+    "$numberLong": "3"
+   },
+   "projection": {
+    "name": true
+   },
+   "sort": {
+    "name": {
+     "$numberInt": "1"
+    },
+    "count": {
+     "$numberInt": "-1"
+    }
+   }
+  }
+ ],
+ "Count": [
+  {
+   "aggregate": "documents",
+   "pipeline": [
+    {
+     "$match": {
+      "name": "a"
+     }
+    },
+    {
+     "$group": {
+      "_id": {
+       "$numberInt": "1"
+      },
+      "n": {
+       "$sum": {
+        "$numberInt": "1"
+       }
+      }
+     }
+    }
+   ],
+   "cursor": {}
+  }
+ ],
+ "Count with limit": [
+  {
+   "aggregate": "documents",
+   "pipeline": [
+    {
+     "$match": {
+      "name": "a"
+     }
+    },
+    {
+     "$limit": {
+      "$numberLong": "5"
+     }
+    },
+    {
+     "$group": {
+      "_id": {
+       "$numberInt": "1"
+      },
+      "n": {
+       "$sum": {
+        "$numberInt": "1"
+       }
+      }
+     }
+    }
+   ],
+   "cursor": {}
+  }
+ ],
+ "FindOne": [
+  {
+   "find": "documents",
+   "filter": {
+    "name": "a"
+   },
+   "limit": {
+    "$numberLong": "1"
+   },
+   "singleBatch": true
+  }
+ ],
+ "FindOne with projection": [
+  {
+   "find": "documents",
+   "filter": {
+    "name": "a"
+   },
+   "limit": {
+    "$numberLong": "1"
+   },
+   "projection": {
+    "name": true
+   },
+   "singleBatch": true
+  }
+ ],
+ "Aggregate": [
+  {
+   "aggregate": "documents",
+   "pipeline": [
+    {
+     "$match": {
+      "name": "a"
+     }
+    },
+    {
+     "$group": {
+      "_id": "$name",
+      "total": {
+       "$sum": "$count"
+      }
+     }
+    }
+   ],
+   "cursor": {},
+   "maxTimeMS": {
+    "$numberLong": "10000"
+   }
+  }
+ ],
+ "Remove": [
+  {
+   "delete": "documents",
+   "ordered": true,
+   "writeConcern": {
+    "w": "majority"
+   },
+   "deletes": [
+    {
+     "q": {
+      "name": "a"
+     },
+     "limit": {
+      "$numberInt": "0"
+     }
+    }
+   ]
+  }
+ ],
+ "CreateIndex": [
+  {
+   "createIndexes": "documents",
+   "indexes": [
+    {
+     "key": {
+      "name": {
+       "$numberInt": "1"
+      },
+      "count": {
+       "$numberInt": "1"
+      }
+     },
+     "name": "name_1_count_1"
+    }
+   ],
+   "writeConcern": {
+    "w": "majority"
+   }
+  }
+ ],
+ "CreateUniqueIndex": [
+  {
+   "createIndexes": "documents",
+   "indexes": [
+    {
+     "key": {
+      "name": {
+       "$numberInt": "1"
+      }
+     },
+     "name": "name_1",
+     "unique": true
+    }
+   ],
+   "writeConcern": {
+    "w": "majority"
+   }
+  }
+ ]
+}

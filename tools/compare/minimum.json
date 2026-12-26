@@ -1,0 +1,14 @@
+{
+  "core": {
+    "documents": {"article": 9, "board": 1, "comment": 10, "content_block": 9},
+    "requests": {"go-pttbbs": 10, "web": 1, "lemmy": 1}
+  },
+  "full": {
+    "documents": {"article": 9, "board": 1, "comment": 10, "content_block": 9, "man_article": 15, "man_content_block": 3},
+    "requests": {"go-pttbbs": 10, "mand": 2}
+  },
+  "guest": {
+    "documents": {"article": 9, "board": 1, "comment": 10, "content_block": 9},
+    "requests": {"go-pttbbs": 10, "web": 1, "lemmy": 1}
+  }
+}

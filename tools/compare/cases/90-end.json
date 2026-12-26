@@ -1,0 +1,53 @@
+[
+  {
+    "name": "metrics",
+    "modes": ["core", "full", "guest"],
+    "steps": [
+      {"name": "names", "status": 200, "metrics": true},
+      {"name": "not on the public port", "status": 200, "method": "GET", "path": "/metrics"}
+    ]
+  },
+  {
+    "name": "jobs without their servers",
+    "modes": ["core"],
+    "steps": [
+      {"name": "errors", "restart": true,
+       "upstream": [{"server": "web", "kind": "answer", "status": 500, "body": "down"}, {"server": "go-pttbbs", "kind": "answer", "status": 500, "body": "{\"Msg\":\"down\"}"}, {"server": "lemmy", "kind": "answer", "status": 500, "body": "{\"error\":\"down\"}"}]},
+      {"name": "popular boards", "status": 200, "method": "GET", "path": "/api/boards/popular"},
+      {"name": "articles", "status": 200, "method": "GET", "path": "/api/board/WhoAmI/articles?limit=3&desc=true"}
+    ]
+  },
+  {
+    "name": "jobs without mand",
+    "modes": ["full"],
+    "steps": [
+      {"name": "no answer in time", "restart": true, "upstream": [{"server": "mand", "kind": "hang"}]},
+      {"name": "articles", "status": 200, "method": "GET", "path": "/api/board/WhoAmI/articles?limit=3&desc=true"}
+    ]
+  },
+  {
+    "name": "extra binaries",
+    "modes": ["full"],
+    "steps": [
+      {"name": "archive", "status": 0, "run": ["mandloadmanarticles", "-ini", "{{config}}", "-brdname", "WhoAmI", "-path", ""]},
+      {"name": "directory of the archive", "status": 0, "run": ["mandloadmanarticles", "-ini", "{{config}}", "-brdname", "WhoAmI", "-path", "D.1673701200.A.0D1"]},
+      {"name": "archive of an unknown board", "status": 0, "run": ["mandloadmanarticles", "-ini", "{{config}}", "-brdname", "Nothing", "-path", ""]},
+      {"name": "archive, error", "status": 0,
+       "run": ["mandloadmanarticles", "-ini", "{{config}}", "-brdname", "WhoAmI", "-path", ""],
+       "upstream": [{"server": "mand", "kind": "answer", "status": 13, "body": "broken"}]},
+      {"name": "archive, nobody listens", "status": 0,
+       "run": ["mandloadmanarticles", "-ini", "{{config}}", "-brdname", "WhoAmI", "-path", ""],
+       "upstream": [{"server": "mand", "kind": "refuse"}]},
+      {"name": "article", "status": 0, "run": ["boarddreadcontent", "-ini", "{{config}}", "-file", "WhoAmI/M.1672871565.A.6F9"]},
+      {"name": "unknown article", "status": 0, "run": ["boarddreadcontent", "-ini", "{{config}}", "-file", "WhoAmI/M.1.A.000"]},
+      {"name": "article, error", "status": 0,
+       "run": ["boarddreadcontent", "-ini", "{{config}}", "-file", "WhoAmI/M.1672871565.A.6F9"],
+       "upstream": [{"server": "boardd", "kind": "answer", "status": 13, "body": "broken"}]},
+      {"name": "article, nobody listens", "status": 0,
+       "run": ["boarddreadcontent", "-ini", "{{config}}", "-file", "WhoAmI/M.1672871565.A.6F9"],
+       "upstream": [{"server": "boardd", "kind": "refuse"}]},
+      {"name": "missing configuration", "status": 1, "run": ["boarddreadcontent", "-ini", "nothing.json"]},
+      {"name": "archive without a configuration", "status": 1, "run": ["mandloadmanarticles", "-ini", "nothing.json"]}
+    ]
+  }
+]

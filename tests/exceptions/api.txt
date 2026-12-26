@@ -1,0 +1,1 @@
+api/TestLoginInvalidParams The test passes nil to Login as the params, and Go answers 400. The Rust handler takes a &LoginParams, so this call cannot be written. api::login_test::a_login_that_cannot_be_read_is_a_bad_request checks the 400 for a request whose params cannot be read.

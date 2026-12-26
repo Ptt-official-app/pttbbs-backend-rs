@@ -1,0 +1,348 @@
+{
+ "callback_urls": {
+  "a b&c=/中": "https://op.test/api/oidc/auth/callback?id=a+b%26c%3D%2F%E4%B8%AD",
+  "request-1": "https://op.test/api/oidc/auth/callback?id=request-1"
+ },
+ "issuers": [
+  {
+   "issuer": "",
+   "allow_insecure": false,
+   "error": "missing issuer"
+  },
+  {
+   "issuer": "",
+   "allow_insecure": true,
+   "error": "missing issuer"
+  },
+  {
+   "issuer": "https://op.test",
+   "allow_insecure": false,
+   "error": null
+  },
+  {
+   "issuer": "https://op.test",
+   "allow_insecure": true,
+   "error": null
+  },
+  {
+   "issuer": "http://op.test",
+   "allow_insecure": false,
+   "error": "scheme for issuer must be `https`"
+  },
+  {
+   "issuer": "http://op.test",
+   "allow_insecure": true,
+   "error": null
+  },
+  {
+   "issuer": "http://localhost",
+   "allow_insecure": false,
+   "error": "scheme for issuer must be `https`"
+  },
+  {
+   "issuer": "http://localhost",
+   "allow_insecure": true,
+   "error": null
+  },
+  {
+   "issuer": "op.test",
+   "allow_insecure": false,
+   "error": "host for issuer missing"
+  },
+  {
+   "issuer": "op.test",
+   "allow_insecure": true,
+   "error": "host for issuer missing"
+  },
+  {
+   "issuer": "//op.test",
+   "allow_insecure": false,
+   "error": "scheme for issuer must be `https`"
+  },
+  {
+   "issuer": "//op.test",
+   "allow_insecure": true,
+   "error": "scheme for issuer must be `https`"
+  },
+  {
+   "issuer": "https://",
+   "allow_insecure": false,
+   "error": "host for issuer missing"
+  },
+  {
+   "issuer": "https://",
+   "allow_insecure": true,
+   "error": "host for issuer missing"
+  },
+  {
+   "issuer": "https:///path",
+   "allow_insecure": false,
+   "error": "host for issuer missing"
+  },
+  {
+   "issuer": "https:///path",
+   "allow_insecure": true,
+   "error": "host for issuer missing"
+  },
+  {
+   "issuer": "ftp://op.test",
+   "allow_insecure": false,
+   "error": "scheme for issuer must be `https`"
+  },
+  {
+   "issuer": "ftp://op.test",
+   "allow_insecure": true,
+   "error": "scheme for issuer must be `https`"
+  },
+  {
+   "issuer": "HTTPS://op.test",
+   "allow_insecure": false,
+   "error": null
+  },
+  {
+   "issuer": "HTTPS://op.test",
+   "allow_insecure": true,
+   "error": null
+  },
+  {
+   "issuer": "https://op.test?",
+   "allow_insecure": false,
+   "error": null
+  },
+  {
+   "issuer": "https://op.test?",
+   "allow_insecure": true,
+   "error": null
+  },
+  {
+   "issuer": "https://op.test?a=b",
+   "allow_insecure": false,
+   "error": "no fragments or query allowed for issuer"
+  },
+  {
+   "issuer": "https://op.test?a=b",
+   "allow_insecure": true,
+   "error": "no fragments or query allowed for issuer"
+  },
+  {
+   "issuer": "https://op.test/?&",
+   "allow_insecure": false,
+   "error": null
+  },
+  {
+   "issuer": "https://op.test/?&",
+   "allow_insecure": true,
+   "error": null
+  },
+  {
+   "issuer": "https://op.test?&&",
+   "allow_insecure": false,
+   "error": null
+  },
+  {
+   "issuer": "https://op.test?&&",
+   "allow_insecure": true,
+   "error": null
+  },
+  {
+   "issuer": "https://op.test?=",
+   "allow_insecure": false,
+   "error": "no fragments or query allowed for issuer"
+  },
+  {
+   "issuer": "https://op.test?=",
+   "allow_insecure": true,
+   "error": "no fragments or query allowed for issuer"
+  },
+  {
+   "issuer": "https://op.test?&a",
+   "allow_insecure": false,
+   "error": "no fragments or query allowed for issuer"
+  },
+  {
+   "issuer": "https://op.test?&a",
+   "allow_insecure": true,
+   "error": "no fragments or query allowed for issuer"
+  },
+  {
+   "issuer": "https://op.test?%zz",
+   "allow_insecure": false,
+   "error": null
+  },
+  {
+   "issuer": "https://op.test?%zz",
+   "allow_insecure": true,
+   "error": null
+  },
+  {
+   "issuer": "https://op.test?a;b",
+   "allow_insecure": false,
+   "error": null
+  },
+  {
+   "issuer": "https://op.test?a;b",
+   "allow_insecure": true,
+   "error": null
+  },
+  {
+   "issuer": "https://op.test??",
+   "allow_insecure": false,
+   "error": "no fragments or query allowed for issuer"
+  },
+  {
+   "issuer": "https://op.test??",
+   "allow_insecure": true,
+   "error": "no fragments or query allowed for issuer"
+  },
+  {
+   "issuer": "https://op.test#",
+   "allow_insecure": false,
+   "error": null
+  },
+  {
+   "issuer": "https://op.test#",
+   "allow_insecure": true,
+   "error": null
+  },
+  {
+   "issuer": "https://op.test#x",
+   "allow_insecure": false,
+   "error": "no fragments or query allowed for issuer"
+  },
+  {
+   "issuer": "https://op.test#x",
+   "allow_insecure": true,
+   "error": "no fragments or query allowed for issuer"
+  },
+  {
+   "issuer": "https://op.test/path",
+   "allow_insecure": false,
+   "error": null
+  },
+  {
+   "issuer": "https://op.test/path",
+   "allow_insecure": true,
+   "error": null
+  },
+  {
+   "issuer": "https://op.test:x",
+   "allow_insecure": false,
+   "error": "invalid url for issuer"
+  },
+  {
+   "issuer": "https://op.test:x",
+   "allow_insecure": true,
+   "error": "invalid url for issuer"
+  },
+  {
+   "issuer": "https://op test",
+   "allow_insecure": false,
+   "error": "invalid url for issuer"
+  },
+  {
+   "issuer": "https://op test",
+   "allow_insecure": true,
+   "error": "invalid url for issuer"
+  },
+  {
+   "issuer": "https://op.test/%zz",
+   "allow_insecure": false,
+   "error": "invalid url for issuer"
+  },
+  {
+   "issuer": "https://op.test/%zz",
+   "allow_insecure": true,
+   "error": "invalid url for issuer"
+  },
+  {
+   "issuer": "http://",
+   "allow_insecure": false,
+   "error": "host for issuer missing"
+  },
+  {
+   "issuer": "http://",
+   "allow_insecure": true,
+   "error": "host for issuer missing"
+  },
+  {
+   "issuer": "http://op.test?a",
+   "allow_insecure": false,
+   "error": "scheme for issuer must be `https`"
+  },
+  {
+   "issuer": "http://op.test?a",
+   "allow_insecure": true,
+   "error": "no fragments or query allowed for issuer"
+  },
+  {
+   "issuer": "http://op.test#x",
+   "allow_insecure": false,
+   "error": "scheme for issuer must be `https`"
+  },
+  {
+   "issuer": "http://op.test#x",
+   "allow_insecure": true,
+   "error": "no fragments or query allowed for issuer"
+  },
+  {
+   "issuer": "https:op.test",
+   "allow_insecure": false,
+   "error": "host for issuer missing"
+  },
+  {
+   "issuer": "https:op.test",
+   "allow_insecure": true,
+   "error": "host for issuer missing"
+  },
+  {
+   "issuer": "://op.test",
+   "allow_insecure": false,
+   "error": "invalid url for issuer"
+  },
+  {
+   "issuer": "://op.test",
+   "allow_insecure": true,
+   "error": "invalid url for issuer"
+  },
+  {
+   "issuer": "https://op.test\n",
+   "allow_insecure": false,
+   "error": "invalid url for issuer"
+  },
+  {
+   "issuer": "https://op.test\n",
+   "allow_insecure": true,
+   "error": "invalid url for issuer"
+  },
+  {
+   "issuer": "mailto:a@b",
+   "allow_insecure": false,
+   "error": "host for issuer missing"
+  },
+  {
+   "issuer": "mailto:a@b",
+   "allow_insecure": true,
+   "error": "host for issuer missing"
+  },
+  {
+   "issuer": "https://:443",
+   "allow_insecure": false,
+   "error": null
+  },
+  {
+   "issuer": "https://:443",
+   "allow_insecure": true,
+   "error": null
+  },
+  {
+   "issuer": "https://user@op.test",
+   "allow_insecure": false,
+   "error": null
+  },
+  {
+   "issuer": "https://user@op.test",
+   "allow_insecure": true,
+   "error": null
+  }
+ ]
+}

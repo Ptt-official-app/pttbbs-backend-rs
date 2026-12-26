@@ -1,0 +1,14 @@
+apitypes/TestBoardSummaryJSONOptionalFields
+apitypes/TestDeleteCommentParams_ToComment
+apitypes/TestDeleteCommentParams_ToComment/#00
+apitypes/TestReplyCommentParams_ToComment
+apitypes/TestReplyCommentParams_ToComment/#00
+apitypes/TestToFTitle
+apitypes/TestToFTitle/#00
+apitypes/TestToFTitle/#01
+apitypes/TestToFTitle/#02
+apitypes/TestToFTitle/#03
+apitypes/TestToURL
+apitypes/TestToURL/null_article_should_return_empty_string
+apitypes/TestToURL/null_board_should_return_empty_string
+apitypes/TestToURL/should_be_{URL}/board/Baseball/article/M.1629685889.A.AEB

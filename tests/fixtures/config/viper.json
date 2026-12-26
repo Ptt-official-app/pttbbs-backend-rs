@@ -1,0 +1,872 @@
+[
+ {
+  "text": "",
+  "error": "",
+  "values": {}
+ },
+ {
+  "text": "W2Fd",
+  "error": "",
+  "values": {}
+ },
+ {
+  "text": "W2FdCms9dg==",
+  "error": "",
+  "values": {
+   "a.k": {
+    "string": "v",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "W2FdDQprID0gdg0KbCA9IHcNCg==",
+  "error": "",
+  "values": {
+   "a.k": {
+    "string": "v",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.l": {
+    "string": "w",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "77u/W2FdCmsgPSBib20=",
+  "error": "",
+  "values": {
+   "a.k": {
+    "string": "bom",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "W01peGVkOkNhc2VdCktleU5hbWUgPSBWYWx1ZQ==",
+  "error": "",
+  "values": {
+   "mixed:case.keyname": {
+    "string": "Value",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "ayA9IHRvcCBsZXZlbApbREVGQVVMVF0KbCA9IG0=",
+  "error": "",
+  "values": {
+   "default.k": {
+    "string": "top level",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "default.l": {
+    "string": "m",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "W2FdCmsgPSAxCmsgPSAyCksgPSAz",
+  "error": "",
+  "values": {
+   "a.k": {
+    "string": "3",
+    "bool": false,
+    "int": 3,
+    "int64": 3,
+    "float64": 3
+   }
+  }
+ },
+ {
+  "text": "W2FdCmsgPSAxCltiXQprID0gMgpbYV0KbCA9IDM=",
+  "error": "",
+  "values": {
+   "a.k": {
+    "string": "1",
+    "bool": true,
+    "int": 1,
+    "int64": 1,
+    "float64": 1
+   },
+   "a.l": {
+    "string": "3",
+    "bool": false,
+    "int": 3,
+    "int64": 3,
+    "float64": 3
+   },
+   "b.k": {
+    "string": "2",
+    "bool": false,
+    "int": 2,
+    "int64": 2,
+    "float64": 2
+   }
+  }
+ },
+ {
+  "text": "W2FdICMgY29tbWVudAprID0gdg==",
+  "error": "",
+  "values": {
+   "a.k": {
+    "string": "v",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "W2FdCiMgY29tbWVudAo7IGNvbW1lbnQKICAjIGluZGVudGVkCmsgPSB2ICMgY29tbWVudA==",
+  "error": "",
+  "values": {
+   "a.k": {
+    "string": "v",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "W2FdCmsgPSB2IDsgY29tbWVudApsID0gdiNjb21tZW50Cm0gPSB2O2NvbW1lbnQKbiA9ICNvbmx5Cm8gPSAgICMgb25seQ==",
+  "error": "",
+  "values": {
+   "a.k": {
+    "string": "v",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.l": {
+    "string": "v",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.m": {
+    "string": "v",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.n": {
+    "string": "",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.o": {
+    "string": "",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "W2FdCmsgPSBodHRwOi8veC95P3o9MSZ3PTIKbDogY29sb24KbSA6IGE9Yg==",
+  "error": "",
+  "values": {
+   "a.k": {
+    "string": "http://x/y?z=1\u0026w=2",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.l": {
+    "string": "colon",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.m": {
+    "string": "a=b",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "W2FdCmsgPQpsPQptID0gIiAiCm4gPSAiIg==",
+  "error": "",
+  "values": {
+   "a.k": {
+    "string": "",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.l": {
+    "string": "",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.m": {
+    "string": " ",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.n": {
+    "string": "",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "W2FdCmsgPSAicXVvdGVkIgpsID0gJ3NpbmdsZScKbSA9ICJhImIiCm4gPSAib3BlbgpvID0gJ2EiCnAgPSAieCAjIHki",
+  "error": "",
+  "values": {
+   "a.k": {
+    "string": "quoted",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.l": {
+    "string": "single",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.m": {
+    "string": "\"a\"b\"",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.n": {
+    "string": "\"open",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.o": {
+    "string": "'a\"",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.p": {
+    "string": "\"x",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "W2FdCmsgPSBgYmFjayAjIHRpY2tgCmwgPSBgYWBiYAptID0gYHR3bwpsaW5lc2AKbiA9IGFmdGVy",
+  "error": "",
+  "values": {
+   "a.k": {
+    "string": "back # tick",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.l": {
+    "string": "a`b",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.m": {
+    "string": "two\nlines",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.n": {
+    "string": "after",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "W2FdCmsgPSAiIiJ0aHJlZSAjIHF1b3RlcyIiIgpsID0gIiIiZmlyc3QKc2Vjb25kCiIiIgptID0gYWZ0ZXI=",
+  "error": "",
+  "values": {
+   "a.k": {
+    "string": "three # quotes",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.l": {
+    "string": "first\nsecond\n",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.m": {
+    "string": "after",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "W2FdCmsgPSBgbmV2ZXIgY2xvc2VkCmwgPSAx",
+  "error": "While parsing config: missing closing key quote from \"`never closed\\n\" to \"l = 1\"",
+  "values": {}
+ },
+ {
+  "text": "W2FdCmsgPSBvbmUgXAogIHR3byBcCiAgdGhyZWUKbCA9IG5leHQ=",
+  "error": "",
+  "values": {
+   "a.k": {
+    "string": "one two three",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.l": {
+    "string": "next",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "W2FdCmsgPSBvbmUgXAoKbCA9IG5leHQ=",
+  "error": "",
+  "values": {
+   "a.k": {
+    "string": "one ",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.l": {
+    "string": "next",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "W2FdCmsgPSBwYXRoXFwKbCA9IG5leHQ=",
+  "error": "",
+  "values": {
+   "a.k": {
+    "string": "path\\l = next",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "W2FdCiJxdW90ZWQga2V5IiA9IDEKYGJhY2sga2V5YCA9IDIKIiIidHJpcGxlIGtleSIiIiA9IDM=",
+  "error": "",
+  "values": {
+   "a.back key": {
+    "string": "2",
+    "bool": false,
+    "int": 2,
+    "int64": 2,
+    "float64": 2
+   },
+   "a.quoted key": {
+    "string": "1",
+    "bool": true,
+    "int": 1,
+    "int64": 1,
+    "float64": 1
+   },
+   "a.triple key": {
+    "string": "3",
+    "bool": false,
+    "int": 3,
+    "int64": 3,
+    "float64": 3
+   }
+  }
+ },
+ {
+  "text": "W2FdCi0gPSBhdXRvCi0gPSBzZWNvbmQKW2JdCi0gPSB0aGlyZA==",
+  "error": "",
+  "values": {
+   "a.#1": {
+    "string": "auto",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.#2": {
+    "string": "second",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "b.#1": {
+    "string": "third",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "W2FdCmJhc2UgPSAvc3J2CmsgPSAlKGJhc2Upcy94CmwgPSAlKGspcy95Cm0gPSAlKG1pc3NpbmcpcwpuID0gJSgpcyAlKGJhc2UpZA==",
+  "error": "",
+  "values": {
+   "a.base": {
+    "string": "/srv",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.k": {
+    "string": "/srv/x",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.l": {
+    "string": "/srv/x/y",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.m": {
+    "string": "%(missing)s",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.n": {
+    "string": "%()s %(base)d",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "YmFzZSA9IHRvcApbYV0KayA9ICUoYmFzZSlzClthLmJdCmwgPSAlKGspcwprMiA9ICUobClzLSUobClz",
+  "error": "",
+  "values": {
+   "a.b.k2": {
+    "string": "top-top",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.b.l": {
+    "string": "top",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.k": {
+    "string": "top",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "default.base": {
+    "string": "top",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "W2FdCmsgPSAxMDAlICUlICUo",
+  "error": "",
+  "values": {
+   "a.k": {
+    "string": "100% %% %(",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "W2FdCm5vIGRlbGltaXRlcg==",
+  "error": "While parsing config: key-value delimiter not found: no delimiter",
+  "values": {}
+ },
+ {
+  "text": "W2FdCj0gbm8ga2V5",
+  "error": "While parsing config: empty key name: = no key",
+  "values": {}
+ },
+ {
+  "text": "W2EKayA9IHY=",
+  "error": "While parsing config: unclosed section: [a\n",
+  "values": {}
+ },
+ {
+  "text": "W10KayA9IHY=",
+  "error": "While parsing config: empty section name",
+  "values": {}
+ },
+ {
+  "text": "W2FdCiJvcGVuIGtleSA9IHY=",
+  "error": "While parsing config: missing closing key quote: \"open key = v",
+  "values": {}
+ },
+ {
+  "text": "W2FdCmkgPSAxCm5lZyA9IC01CnBsdXMgPSArNQpoZXggPSAweDFmCm9jdCA9IDAxMApvY3QyID0gMG8xNwpiaW4gPSAwYjExCnVuZGVyID0gMV8wMDA=",
+  "error": "",
+  "values": {
+   "a.bin": {
+    "string": "0b11",
+    "bool": false,
+    "int": 3,
+    "int64": 3,
+    "float64": 0
+   },
+   "a.hex": {
+    "string": "0x1f",
+    "bool": false,
+    "int": 31,
+    "int64": 31,
+    "float64": 0
+   },
+   "a.i": {
+    "string": "1",
+    "bool": true,
+    "int": 1,
+    "int64": 1,
+    "float64": 1
+   },
+   "a.neg": {
+    "string": "-5",
+    "bool": false,
+    "int": -5,
+    "int64": -5,
+    "float64": -5
+   },
+   "a.oct": {
+    "string": "010",
+    "bool": false,
+    "int": 8,
+    "int64": 8,
+    "float64": 10
+   },
+   "a.oct2": {
+    "string": "0o17",
+    "bool": false,
+    "int": 15,
+    "int64": 15,
+    "float64": 0
+   },
+   "a.plus": {
+    "string": "+5",
+    "bool": false,
+    "int": 5,
+    "int64": 5,
+    "float64": 5
+   },
+   "a.under": {
+    "string": "1_000",
+    "bool": false,
+    "int": 1000,
+    "int64": 1000,
+    "float64": 1000
+   }
+  }
+ },
+ {
+  "text": "W2FdCmkgPSAxLjkKaiA9IC41CmsgPSAtMS41CmwgPSAxLjAuMAptID0gMWUzCm4gPSA5MjIzMzcyMDM2ODU0Nzc1ODA3Cm8gPSA5MjIzMzcyMDM2ODU0Nzc1ODA4CnAgPSBhYmMKcSA9IDEyYWJjCnIgPSAwLjA=",
+  "error": "",
+  "values": {
+   "a.i": {
+    "string": "1.9",
+    "bool": false,
+    "int": 1,
+    "int64": 1,
+    "float64": 1.9
+   },
+   "a.j": {
+    "string": ".5",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0.5
+   },
+   "a.k": {
+    "string": "-1.5",
+    "bool": false,
+    "int": -1,
+    "int64": -1,
+    "float64": -1.5
+   },
+   "a.l": {
+    "string": "1.0.0",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.m": {
+    "string": "1e3",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 1000
+   },
+   "a.n": {
+    "string": "9223372036854775807",
+    "bool": false,
+    "int": 9223372036854775807,
+    "int64": 9223372036854775807,
+    "float64": 9223372036854776000
+   },
+   "a.o": {
+    "string": "9223372036854775808",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 9223372036854776000
+   },
+   "a.p": {
+    "string": "abc",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.q": {
+    "string": "12abc",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.r": {
+    "string": "0.0",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "W2FdCmIxID0gdHJ1ZQpiMiA9IFRydWUKYjMgPSBUCmI0ID0gMQpiNSA9IHllcwpiNiA9IG9uCmI3ID0gZmFsc2UKYjggPSB0UlVFCmI5ID0gMA==",
+  "error": "",
+  "values": {
+   "a.b1": {
+    "string": "true",
+    "bool": true,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.b2": {
+    "string": "True",
+    "bool": true,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.b3": {
+    "string": "T",
+    "bool": true,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.b4": {
+    "string": "1",
+    "bool": true,
+    "int": 1,
+    "int64": 1,
+    "float64": 1
+   },
+   "a.b5": {
+    "string": "yes",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.b6": {
+    "string": "on",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.b7": {
+    "string": "false",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.b8": {
+    "string": "tRUE",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.b9": {
+    "string": "0",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "W2FdCmsgPSDkuK3mlocgIyDoqLvop6MK6Y21ID0g5YC8",
+  "error": "",
+  "values": {
+   "a.k": {
+    "string": "中文",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   },
+   "a.鍵": {
+    "string": "值",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "W2FdCmsgPSCkpCBieXRlcw==",
+  "error": "",
+  "values": {
+   "a.k": {
+    "string": "\ufffd\ufffd bytes",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "W2FdCiAgIGsgICA9ICAgIHYgICAg",
+  "error": "",
+  "values": {
+   "a.k": {
+    "string": "v",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "WyBhIF0KayA9IHY=",
+  "error": "",
+  "values": {
+   " a .k": {
+    "string": "v",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ },
+ {
+  "text": "W2FdYl0KayA9IHY=",
+  "error": "",
+  "values": {
+   "a]b.k": {
+    "string": "v",
+    "bool": false,
+    "int": 0,
+    "int64": 0,
+    "float64": 0
+   }
+  }
+ }
+]

@@ -1,0 +1,1 @@
+metrics/TestHandler The output must contain go_goroutines, and Rust has no Go runtime to report on. metrics::metrics_test::the_server_exports_the_metrics checks the status 200 and the other three strings.

@@ -1,0 +1,16 @@
+[
+  {"missing": "success", "endpoints": ["GET /favicon.ico", "HEAD /favicon.ico"],
+   "reason": "The settings have no icon on purpose: this is the route that shows what a missing file gets. The other files are answered in the same way and have both kinds."},
+  {"missing": "failure", "endpoints": [
+    "GET /user/:user_id", "GET /user/:user_id/resetpassword", "GET /user/:user_id/attemptchangeemail",
+    "GET /user/:user_id/changeemail", "GET /user/:user_id/attemptsetidemail", "GET /user/:user_id/setidemail",
+    "GET /login", "GET /register", "GET /index.html"
+   ],
+   "reason": "A page is the same for everyone and does not look at its parameters. Only an origin that is not allowed is refused, which is the same for every route and has cases of its own."},
+  {"missing": "failure", "endpoints": ["GET /api/v1/version", "GET /api/userid", "GET /api/boards/popular"],
+   "reason": "The answer depends on neither parameters nor permissions."},
+  {"missing": "failure", "endpoints": ["POST /api/account/logout", "POST /api/v1/account/logout"],
+   "reason": "Someone without a login, or with a wrong token, is sent to the start page like everyone else."},
+  {"missing": "failure", "endpoints": ["ANY /api/oidc/keys", "ANY /oauth/introspect", "ANY /device_authorization"],
+   "reason": "The keys are public. The other two are announced by the provider, but are no routes of the backend, so the start page answers."}
+]

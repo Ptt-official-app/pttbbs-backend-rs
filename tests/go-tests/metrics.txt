@@ -1,0 +1,14 @@
+metrics/TestGinMiddleware
+metrics/TestGinMiddleware/labels_by_route_template,_not_raw_path
+metrics/TestGinMiddleware/recovered_panic_counts_as_500
+metrics/TestGinMiddleware/unmatched_paths_share_one_label
+metrics/TestGinMiddlewareNonStandardMethod
+metrics/TestHandler
+metrics/TestMethodLabel
+metrics/TestObserveGoPTTBBS
+metrics/TestObserveGoPTTBBS/no_response
+metrics/TestObserveGoPTTBBS/response
+metrics/TestRouteLabel
+metrics/TestUnaryClientInterceptor
+metrics/TestUnaryClientInterceptor/ok
+metrics/TestUnaryClientInterceptor/unavailable

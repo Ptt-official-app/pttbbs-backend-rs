@@ -1,0 +1,700 @@
+{
+ "access_token": [
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "_id_"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "user_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "user_id_1"
+  }
+ ],
+ "article": [
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "_id_"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "bid": {
+     "$numberInt": "1"
+    },
+    "aid": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "bid_1_aid_1"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "owner": {
+     "$numberInt": "1"
+    },
+    "create_time_nano_ts": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "owner_1_create_time_nano_ts_1"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "bid": {
+     "$numberInt": "1"
+    },
+    "title_regex": {
+     "$numberInt": "1"
+    },
+    "create_time_nano_ts": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "bid_1_title_regex_1_create_time_nano_ts_1"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "bid": {
+     "$numberInt": "1"
+    },
+    "title_regex": {
+     "$numberInt": "1"
+    },
+    "pttidx": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "bid_1_title_regex_1_pttidx_1"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "bid": {
+     "$numberInt": "1"
+    },
+    "pttidx": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "bid_1_pttidx_1"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "bid": {
+     "$numberInt": "1"
+    },
+    "is_bottom": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "bid_1_is_bottom_1"
+  }
+ ],
+ "board": [
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "_id_"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "bid": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "bid_1"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "brdname": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "brdname_1"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "pttidxclass": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "pttidxclass_1"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "pttidxname": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "pttidxname_1"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "is_popular": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "is_popular_1"
+  }
+ ],
+ "client": [
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "_id_"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "client_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "client_id_1",
+   "unique": true
+  }
+ ],
+ "comment": [
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "_id_"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "bid": {
+     "$numberInt": "1"
+    },
+    "aid": {
+     "$numberInt": "1"
+    },
+    "sort_time_nano_ts": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "bid_1_aid_1_sort_time_nano_ts_1"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "bid": {
+     "$numberInt": "1"
+    },
+    "aid": {
+     "$numberInt": "1"
+    },
+    "update_nano_ts": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "bid_1_aid_1_update_nano_ts_1"
+  }
+ ],
+ "content_block": [
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "_id_"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "bid": {
+     "$numberInt": "1"
+    },
+    "aid": {
+     "$numberInt": "1"
+    },
+    "Cid": {
+     "$numberInt": "1"
+    },
+    "idx": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "bid_1_aid_1_Cid_1_idx_1"
+  }
+ ],
+ "man_article": [
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "_id_"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "bid": {
+     "$numberInt": "1"
+    },
+    "aid": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "bid_1_aid_1"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "bid": {
+     "$numberInt": "1"
+    },
+    "level_idx": {
+     "$numberInt": "1"
+    },
+    "pttidx": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "bid_1_level_idx_1_pttidx_1"
+  }
+ ],
+ "man_content_block": [
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "_id_"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "bid": {
+     "$numberInt": "1"
+    },
+    "aid": {
+     "$numberInt": "1"
+    },
+    "Cid": {
+     "$numberInt": "1"
+    },
+    "idx": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "bid_1_aid_1_Cid_1_idx_1"
+  }
+ ],
+ "oidc_key": [
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "_id_"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "client_id": {
+     "$numberInt": "1"
+    },
+    "key_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "client_id_1_key_id_1",
+   "unique": true
+  }
+ ],
+ "rank": [
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "_id_"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "bid": {
+     "$numberInt": "1"
+    },
+    "aid": {
+     "$numberInt": "1"
+    },
+    "owner": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "bid_1_aid_1_owner_1",
+   "unique": true
+  }
+ ],
+ "user": [
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "_id_"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "user_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "user_id_1",
+   "unique": true
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "username": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "username_1",
+   "unique": true
+  }
+ ],
+ "user_email": [
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "_id_"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "user_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "user_id_1",
+   "unique": true
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "email": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "email_1",
+   "unique": true
+  }
+ ],
+ "user_favorites": [
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "_id_"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "user_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "user_id_1"
+  }
+ ],
+ "user_favorites_meta": [
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "_id_"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "user_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "user_id_1"
+  }
+ ],
+ "user_id_email": [
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "_id_"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "user_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "user_id_1",
+   "unique": true
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "idemail": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "idemail_1",
+   "unique": true
+  }
+ ],
+ "user_read_article": [
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "_id_"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "user_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "user_id_1"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "user_id": {
+     "$numberInt": "1"
+    },
+    "bid": {
+     "$numberInt": "1"
+    },
+    "aid": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "user_id_1_bid_1_aid_1"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "user_id": {
+     "$numberInt": "1"
+    },
+    "baid": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "user_id_1_baid_1"
+  }
+ ],
+ "user_read_board": [
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "_id_"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "user_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "user_id_1"
+  }
+ ],
+ "user_visit": [
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "_id_"
+  },
+  {
+   "v": {
+    "$numberInt": "2"
+   },
+   "key": {
+    "user_id": {
+     "$numberInt": "1"
+    }
+   },
+   "name": "user_id_1"
+  }
+ ]
+}

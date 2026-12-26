@@ -1,0 +1,16 @@
+main/Test_initAllConfig
+main/Test_initAllConfig/#00
+main/Test_initAllConfig/#01
+main/Test_initAllConfig/#02
+main/Test_initGinCORS
+main/Test_initGinCORS/empty_list_allows_all
+main/Test_initGinCORS/listed_origin
+main/Test_initGinCORS/unlisted_origin
+main/Test_initGinCORS/wildcard
+main/Test_initMain
+main/Test_initMain/#00
+main/Test_newGinEngine_securityHeaders
+main/Test_newGinEngine_trustedProxies
+main/Test_newGinEngine_trustedProxies/empty_list_trusts_nobody
+main/Test_newGinEngine_trustedProxies/trusted_proxy_forwards_client_ip
+main/Test_newGinEngine_trustedProxies/untrusted_peer_cannot_spoof

@@ -1,0 +1,1 @@
+../docs/etc/ambcjk.big5.txt

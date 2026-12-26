@@ -1,0 +1,80 @@
+[
+  {
+    "name": "no route",
+    "modes": ["core", "guest"],
+    "steps": [
+      {"name": "page", "status": 200, "method": "GET", "path": "/board/12_WhoAmI/articles"},
+      {"name": "api", "status": 200, "method": "GET", "path": "/api/nothing"},
+      {"name": "post", "status": 200, "method": "POST", "path": "/api/nothing", "json": {}}
+    ]
+  },
+  {
+    "name": "method",
+    "modes": ["core", "guest"],
+    "steps": [
+      {"name": "post to a get", "status": 200, "method": "POST", "path": "/api/version", "json": {}},
+      {"name": "get of a post", "status": 200, "method": "GET", "path": "/api/account/login"},
+      {"name": "head", "status": 200, "method": "HEAD", "path": "/api/version"},
+      {"name": "delete", "status": 200, "method": "DELETE", "path": "/api/version"}
+    ]
+  },
+  {
+    "name": "slash",
+    "modes": ["core", "guest"],
+    "steps": [
+      {"name": "additional", "status": 301, "method": "GET", "path": "/api/version/"},
+      {"name": "missing", "status": 301, "method": "GET", "path": "/api"},
+      {"name": "additional with query", "status": 301, "method": "GET", "path": "/api/boards/popular/?a=1"},
+      {"name": "double", "status": 200, "method": "GET", "path": "//api//version"}
+    ]
+  },
+  {
+    "name": "slash after the login",
+    "modes": ["core"],
+    "steps": [
+      {"name": "post", "status": 307, "method": "POST", "path": "/api/account/login/", "json": {}}
+    ]
+  },
+  {
+    "name": "slash after a route that guests do not have",
+    "modes": ["guest"],
+    "steps": [
+      {"name": "post", "status": 200, "method": "POST", "path": "/api/account/login/", "json": {}}
+    ]
+  },
+  {
+    "name": "origin",
+    "modes": ["core", "guest"],
+    "steps": [
+      {"name": "allowed", "status": 200, "method": "GET", "path": "/api/version", "headers": {"Origin": "http://frontend.test"}},
+      {"name": "refused", "status": 403, "method": "GET", "path": "/api/version", "headers": {"Origin": "http://elsewhere.test"}},
+      {"name": "same", "status": 200, "method": "GET", "path": "/api/version", "headers": {"Origin": "http://backend:3457"}},
+      {"name": "preflight", "status": 204, "method": "OPTIONS", "path": "/api/version", "headers": {"Origin": "http://other.frontend.test", "Access-Control-Request-Method": "POST"}},
+      {"name": "refused preflight", "status": 403, "method": "OPTIONS", "path": "/api/version", "headers": {"Origin": "http://elsewhere.test", "Access-Control-Request-Method": "POST"}},
+      {"name": "options without origin", "status": 200, "method": "OPTIONS", "path": "/api/version"}
+    ]
+  },
+  {
+    "name": "static",
+    "modes": ["core", "guest"],
+    "steps": [
+      {"name": "home", "status": 200, "method": "GET", "path": "/"},
+      {"name": "index", "status": 200, "method": "GET", "path": "/index.html"},
+      {"name": "style", "status": 200, "method": "GET", "path": "/static/site.css"},
+      {"name": "script", "status": 200, "method": "HEAD", "path": "/assets/site.js"},
+      {"name": "range", "status": 206, "method": "GET", "path": "/robots.txt", "headers": {"Range": "bytes=0-4"}},
+      {"name": "missing icon", "status": 404, "method": "GET", "path": "/favicon.ico"},
+      {"name": "missing file", "status": 200, "method": "GET", "path": "/static/nothing.css"}
+    ]
+  },
+  {
+    "name": "csrf",
+    "modes": ["core", "guest"],
+    "steps": [
+      {"name": "new token", "status": 200, "method": "GET", "path": "/login",
+       "save": [{"name": "guest_csrf", "from": "cookie", "key": "csrftoken"}]},
+      {"name": "kept token", "status": 200, "method": "GET", "path": "/register", "headers": {"Cookie": "csrftoken={{guest_csrf}}"}},
+      {"name": "invalid token", "status": 200, "method": "GET", "path": "/register", "headers": {"Cookie": "csrftoken=invalid"}}
+    ]
+  }
+]

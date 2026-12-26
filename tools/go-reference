@@ -1,0 +1,20 @@
+# shellcheck shell=bash
+# Sourced by the scripts that need Go and the source of the Go version. It names both, and
+# require_go_reference ends the script when they are not there.
+
+references=${XDG_CACHE_HOME:-$HOME/.cache}/pttbbs-rs-ref
+export GO=${GO:-$HOME/.local/go1.26.12/bin/go}
+export GO_BACKEND_DIR=${GO_BACKEND_DIR:-$references/pttbbs-backend}
+export GO_PTTBBS_DIR=${GO_PTTBBS_DIR:-$references/go-pttbbs}
+
+require_go_reference() {
+    if ! command -v "$GO" >/dev/null; then
+        echo "$0: no Go at $GO: install it there or set GO" >&2
+        exit 1
+    fi
+    if [[ ! -f $GO_BACKEND_DIR/schema/init.go ]]; then
+        echo "$0: no source of the Go version at $GO_BACKEND_DIR: check out" \
+            "pttbbs-backend 9ca41f3 there or set GO_BACKEND_DIR" >&2
+        exit 1
+    fi
+}

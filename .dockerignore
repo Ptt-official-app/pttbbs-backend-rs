@@ -1,0 +1,11 @@
+# Only what docker/Dockerfile needs, so that neither .git nor the data of the tests gets into the build.
+*
+!Cargo.toml
+!Cargo.lock
+!LICENSE
+!build.rs
+!rust-toolchain.toml
+!docs/config/01-config.docker.ini
+!docs/etc
+!proto
+!src

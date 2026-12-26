@@ -1,0 +1,67 @@
+#!/usr/bin/env bash
+# Runs the databases of the tests in Docker, on the ports that the tests use:
+#
+#   scripts/test-databases start
+#   scripts/test-databases stop     removes them with their data
+set -euo pipefail
+
+# The fixtures contain error messages of this version of MongoDB, so another one fails the tests.
+mongo_image=mongo:8.2.12@sha256:e0ce8c35124d4a9f9785532d1f268f39e9728ffa1cb38f46fa482436424c4bd3
+redis_image=redis:8.12.0-trixie@sha256:56a1737794e36c3ebe8a4544a8ab421af3ab1a6488fb2238aec228c404933fed
+mongo=pttbbs-backend-rs-test-mongo
+redis=pttbbs-backend-rs-test-redis
+
+wait_for() {
+    local name=$1
+    shift
+    for _ in {1..60}; do
+        if "$@" >/dev/null 2>&1; then
+            return
+        fi
+        sleep 1
+    done
+    echo "$0: $name is not ready after a minute:" >&2
+    docker logs --tail 20 "$name" >&2
+    exit 1
+}
+
+redis_writes() { [[ $(docker exec "$redis" redis-cli set test-databases-ready 1 EX 1) == OK ]]; }
+
+mongo_eval() { docker exec "$mongo" mongosh --quiet --eval "$1"; }
+
+start() {
+    local existing
+    existing=$(docker ps --all --quiet --filter "name=^($mongo|$redis)$")
+    if [[ -n $existing ]]; then
+        echo "$0: the databases of an earlier start still exist, remove them first: $0 stop" >&2
+        exit 1
+    fi
+
+    # Some tests read the profile of a database. MongoDB leaves an operation out of it when it does not
+    # get a lock in time, which is 1 ms by default and too short on a busy machine.
+    # MongoDB takes about 400 connections when Docker allows it 1024 files, and the tests open more.
+    docker run --detach --name "$mongo" --publish 127.0.0.1:27017:27017 --ulimit nofile=64000:64000 \
+        "$mongo_image" --replSet test-rs --bind_ip_all \
+        --setParameter internalQueryGlobalProfilingLockDeadlineMs=1000
+    docker run --detach --name "$redis" --publish 127.0.0.1:6379:6379 "$redis_image"
+
+    wait_for "$mongo" mongo_eval 'db.adminCommand("ping")'
+    # Clients connect to the name in the configuration, so it has to be one that the host knows.
+    mongo_eval 'rs.initiate({_id: "test-rs", members: [{_id: 0, host: "127.0.0.1:27017"}]})'
+    # What the tests do first: MongoDB has to be the primary and to write, Redis to write.
+    wait_for "$mongo" mongo_eval '
+        const ready = db.getSiblingDB("test_databases_ready");
+        ready.first.createIndex({a: 1});
+        ready.first.insertOne({a: 1}, {writeConcern: {w: "majority"}});
+        ready.dropDatabase();'
+    wait_for "$redis" redis_writes
+}
+
+case "${1:-}" in
+start) start ;;
+stop) docker rm --force --volumes "$mongo" "$redis" ;;
+*)
+    echo "usage: scripts/test-databases start|stop" >&2
+    exit 2
+    ;;
+esac

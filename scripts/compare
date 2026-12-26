@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# Runs two backends side by side and compares what they do. See tools/compare/README.md.
+set -euo pipefail
+
+root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+source "$root/tools/go-reference"
+require_go_reference
+export COMPARE_CACHE_DIR=${COMPARE_CACHE_DIR:-${XDG_CACHE_HOME:-$HOME/.cache}/pttbbs-rs-compare}
+export COMPARE_TOOL_DIR=$root/tools/compare
+
+# The tool also runs inside the containers, which have another libc. Each worktree has a build of
+# its own, and a build under way does not disturb a run that is using the last one.
+binary=$COMPARE_CACHE_DIR/bin/compare-$(sha256sum <<<"$root" | cut -c1-12)
+CGO_ENABLED=0 "$GO" -C "$COMPARE_TOOL_DIR" build -o "$binary.$$" .
+mv "$binary.$$" "$binary"
+# The kernel refuses the tool more memory than this (in KiB), so it fails before the machine runs out.
+# Only what is writable counts, and not the addresses that Go reserves in advance.
+ulimit -d $((1024 * 1024))
+exec "$binary" "$@"

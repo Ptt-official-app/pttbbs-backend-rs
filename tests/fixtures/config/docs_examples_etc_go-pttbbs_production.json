@@ -1,0 +1,193 @@
+{
+ "ini": "docs/examples/etc/go-pttbbs/production.ini",
+ "packages": {
+  "boardd": {
+   "error": "",
+   "vars": {
+    "GRPC_HOST": "localhost:5150"
+   }
+  },
+  "db": {
+   "error": "",
+   "vars": {
+    "REDIS_TIMEOUT_MILLI_TS": 10,
+    "TIMEOUT_MILLI_TS": 10000
+   }
+  },
+  "dbcs": {
+   "error": "",
+   "vars": {
+    "COMMENT_STEP_DIFF2_NANO_TS": 172800000000000,
+    "COMMENT_STEP_DIFF_NANO_TS": 120000000000
+   }
+  },
+  "go-pttbbs/api": {
+   "error": "",
+   "vars": {
+    "EMAIL_JWT_SECRET": "ZW1haWxfand0X3NlY3JldA==",
+    "EMAIL_JWT_TOKEN_EXPIRE_DURATION": 900000000000,
+    "EMAIL_JWT_TOKEN_EXPIRE_TS": 900,
+    "GUEST": "guest",
+    "JWT_ISSUER": "go-pttbbs",
+    "JWT_SECRET": "and0X3NlY3JldA==",
+    "JWT_TOKEN_EXPIRE_DURATION": 86400000000000,
+    "JWT_TOKEN_EXPIRE_TS": 86400,
+    "REFRESH_JWT_CLAIM_TYPE": "refresh",
+    "REFRESH_JWT_SECRET": "cmVmcmVzaF9qd3Rfc2VjcmV0",
+    "REFRESH_JWT_TOKEN_EXPIRE_DURATION": 604800000000000,
+    "REFRESH_JWT_TOKEN_EXPIRE_TS": 604800
+   }
+  },
+  "go-pttbbs/types": {
+   "error": "open /etc/go-pttbbs/uao250-b2u.big5.txt: no such file or directory",
+   "vars": {
+    "AMBCJK": "/etc/go-pttbbs/ambcjk.big5.txt",
+    "BIG5_TO_UTF8": "/etc/go-pttbbs/uao250-b2u.big5.txt",
+    "DEFAULT_PID_MAX": 10000000,
+    "IS_ALLOW_CROSSDOMAIN": true,
+    "IS_ALL_GUEST": true,
+    "TIME_LOCATION": "Asia/Taipei",
+    "UTF8_TO_BIG5": "/etc/go-pttbbs/uao250-u2b.big5.txt"
+   }
+  },
+  "mand": {
+   "error": "",
+   "vars": {
+    "GRPC_HOST": "localhost:5151"
+   }
+  },
+  "queue": {
+   "error": "",
+   "vars": {
+    "QUEUE_SIZE": 4096,
+    "WORKER_NUM": 2,
+    "WORKER_NUM_i64": 2
+   }
+  },
+  "schema": {
+   "error": "",
+   "vars": {
+    "MAX_COMMENT_BLOCK": 20,
+    "MAX_COMMENT_SUMMARY_BLOCK": 50,
+    "MONGO_DBNAME": "devptt",
+    "MONGO_HOST": "localhost",
+    "MONGO_PORT": 27017,
+    "MONGO_PROTOCOL": "mongodb",
+    "REDIS_HOST": "localhost:6379",
+    "REDIS_TIMEOUT_MILLI_TS": 10
+   }
+  },
+  "types": {
+   "error": "",
+   "vars": {
+    "ACCESS_TOKEN_EXPIRE_TS": 86400,
+    "ACCESS_TOKEN_EXPIRE_TS_DURATION": 86400000000000,
+    "ACCESS_TOKEN_NAME": "token",
+    "ACCESS_TOKEN_SECRET": "YWNjZXNzX3Rva2VuX3NlY3JldA==",
+    "ALLOW_ORIGINS": [
+     "*"
+    ],
+    "AMBCJK": "types/ambcjk.big5.txt",
+    "API_PREFIX": "/api",
+    "ATTEMPT_LOGIN_TEMPLATE": "docs/etc/attemptlogin.template",
+    "ATTEMPT_LOGIN_TEMPLATE_CONTENT": "\u003chtml\u003e\n    \u003cbody\u003e\n        Hi 您好,\u003cbr /\u003e\n        \u003cbr /\u003e\n        我們收到您想在 新批踢踢 登入\u003cbr /\u003e\n        \u003cbr /\u003e\n        如果您並沒有如此要求, 您可以忽略這封信件. \u003cbr /\u003e\n        \u003cbr /\u003e\n        如果您的確有如此要求, 請使用以下驗證碼登入:\u003cbr /\u003e\n        \u003cbr /\u003e\n        __TOKEN__\n        \u003cbr /\u003e\n        新批踢踢 站長群.\u003cbr /\u003e\n        \u003cbr /\u003e\n        \u003cbr /\u003e\n        \u003cbr /\u003e\n        Dear __USER__,\u003cbr /\u003e\n        \u003cbr /\u003e\n        We received your request to register in NeoPTT.\u003cbr /\u003e\n        \u003cbr /\u003e\n        You can ignore this email if you didn't do the request.\u003cbr /\u003e\n        \u003cbr /\u003e\n        If you do make such request, you can login with the following verification code:\u003cbr /\u003e\n        \u003cbr /\u003e\n        __TOKEN__\n        \u003cbr /\u003e\n        Best regards,\u003cbr /\u003e\n        NeoPTT administrators.\u003cbr /\u003e\n    \u003c/body\u003e\n\u003c/html\u003e\n",
+    "ATTEMPT_LOGIN_TITLE": "登入 新批踢踢 的驗證碼 (Login NeoPTT Verification Code)",
+    "ATTEMPT_LOGIN_TITLE_TEMPLATE": "登入 __BBSNAME__ 的驗證碼 (Login __BBSNAME_EN__ Verification Code)",
+    "ATTEMPT_REGISTER_USER_TEMPLATE": "docs/etc/attemptregister.template",
+    "ATTEMPT_REGISTER_USER_TEMPLATE_CONTENT": "\u003chtml\u003e\n    \u003cbody\u003e\n        Hi 您好,\u003cbr /\u003e\n        \u003cbr /\u003e\n        我們收到您想在 新批踢踢 註冊\u003cbr /\u003e\n        \u003cbr /\u003e\n        如果您並沒有如此要求, 您可以忽略這封信件. \u003cbr /\u003e\n        \u003cbr /\u003e\n        如果您的確有如此要求, 請點擊以下 link, 或是使用您的網頁瀏覽器至以下 link:\u003cbr /\u003e\n        \u003cbr /\u003e\n        \u003ca href=\"__URL__\"\u003e__URL__\u003c/a\u003e\n        \u003cbr /\u003e\n        新批踢踢 站長群.\u003cbr /\u003e\n        \u003cbr /\u003e\n        \u003cbr /\u003e\n        \u003cbr /\u003e\n        Dear __USER__,\u003cbr /\u003e\n        \u003cbr /\u003e\n        We received your request to register in NeoPTT.\u003cbr /\u003e\n        \u003cbr /\u003e\n        You can ignore this email if you didn't do the request.\u003cbr /\u003e\n        \u003cbr /\u003e\n        If you do make such request, you can click the following link on, or use your web browser to browse the link:\u003cbr /\u003e\n        \u003cbr /\u003e\n        \u003ca href=\"__URL__\"\u003e__URL__\u003c/a\u003e\n        \u003cbr /\u003e\n        Best regards,\u003cbr /\u003e\n        NeoPTT administrators.\u003cbr /\u003e\n    \u003c/body\u003e\n\u003c/html\u003e\n",
+    "ATTEMPT_REGISTER_USER_TITLE": "註冊 新批踢踢  的驗證連結 (Registering NeoPTT Verification Link)",
+    "ATTEMPT_REGISTER_USER_TITLE_TEMPLATE": "註冊 __BBSNAME__  的驗證連結 (Registering __BBSNAME_EN__ Verification Link)",
+    "AUTH_RATE_LIMIT_PER_IP": 30,
+    "AUTH_RATE_LIMIT_WINDOW_TS_DURATION": 300000000000,
+    "BBSNAME": "新批踢踢",
+    "BBSNAME_EN": "NeoPTT",
+    "BIG5_TO_UTF8": "types/uao250-b2u.big5.txt",
+    "BLOCKED_REFERERS": [],
+    "BRDNAME_BLACK_LIST_MAP_FILENAME": "",
+    "BRDNAME_WHITE_LIST_MAP_FILENAME": "",
+    "CSRF_SECRET": "dGVzdF9jc3JmX3NlY3JldA==",
+    "CSRF_TOKEN": "csrftoken",
+    "CSRF_TOKEN_TS": 3600,
+    "CSRF_TOKEN_TS_DURATION": 3600000000000,
+    "EMAILTOKEN_TEMPLATE": "docs/etc/emailtoken.template",
+    "EMAILTOKEN_TEMPLATE_CONTENT": "\u003chtml\u003e\n    \u003cbody\u003e\n        __USER__ 您好,\u003cbr /\u003e\n        \u003cbr /\u003e\n        我們收到您要求更改 新批踢踢 的 \"聯絡 email\"\u003cbr /\u003e\n        為 __EMAIL__.\u003cbr /\u003e\n        \u003cbr /\u003e\n        如果您並沒有如此要求, 您可以忽略這封信件.\u003cbr /\u003e\n        \u003cbr /\u003e\n        如果您的確有如此要求. 您可以點以下 link\u003cbr /\u003e\n        來完成確認.\u003cbr /\u003e\n        \u003cbr /\u003e\n        \u003ca href=\"__URL__\"\u003e__URL__\u003c/a\u003e\u003cbr /\u003e\n        \u003cbr /\u003e\n        新批踢踢 站長群.\u003cbr /\u003e\n        \u003cbr /\u003e\n        \u003cbr /\u003e\n        \u003cbr /\u003e\n        Dear __USER__,\u003cbr /\u003e\n        \u003cbr /\u003e\n        We received your request to change\u003cbr /\u003e\n        __BBSENAME__ \"Contact Email\" to __EMAIL__.\u003cbr /\u003e\n        \u003cbr /\u003e\n        You can ignore this email if you didn't\u003cbr /\u003e\n        do the request.\u003cbr /\u003e\n        \u003cbr /\u003e\n        Or you can click on the following link for verification:\u003cbr /\u003e\n        \u003cbr /\u003e\n        \u003ca href=\"__URL__\"\u003e__URL__\u003c/a\u003e\u003cbr /\u003e\n        \u003cbr /\u003e\n        Best regards,\u003cbr /\u003e\n        __BBSENAME__ administrators.\u003cbr /\u003e\n    \u003c/body\u003e\n\u003c/html\u003e\n",
+    "EMAILTOKEN_TITLE": "增加 新批踢踢 的聯絡信箱 (Adding NeoPTT Contact Email)",
+    "EMAILTOKEN_TITLE_TEMPLATE": "增加 __BBSNAME__ 的聯絡信箱 (Adding __BBSNAME_EN__ Contact Email)",
+    "EMAIL_FROM": "noreply@localhost",
+    "EMAIL_SERVER": "localhost:25",
+    "EMAIL_TOKEN_NAME": "token",
+    "EMAIL_URL": "http://localhost:3457",
+    "EXPIRE_ATTEMPT_LOGIN_EMAIL_TS": 300,
+    "EXPIRE_ATTEMPT_LOGIN_EMAIL_TS_DURATION": 300000000000,
+    "EXPIRE_ATTEMPT_REGISTER_USER_EMAIL_TS": 300,
+    "EXPIRE_ATTEMPT_REGISTER_USER_EMAIL_TS_DURATION": 300000000000,
+    "EXPIRE_HTTP_REQUEST_TS": 10,
+    "EXPIRE_OIDC_AUTH_REQUEST_TS": 300,
+    "EXPIRE_OIDC_AUTH_REQUEST_TS_DURATION": 300000000000,
+    "EXPIRE_USER_EMAIL_IS_NOT_SET_NANO_TS": 300000000000,
+    "EXPIRE_USER_EMAIL_IS_SET_NANO_TS": 86400000000000,
+    "EXPIRE_USER_ID_EMAIL_IS_NOT_SET_NANO_TS": 300000000000,
+    "EXPIRE_USER_ID_EMAIL_IS_SET_NANO_TS": 8640000000000000,
+    "FRONTEND_ERR_URL": "http://localhost:5173/error",
+    "FRONTEND_INIT_URL": "http://localhost:5173/init",
+    "FRONTEND_LOGIN_URL": "http://localhost:5173/login",
+    "FRONTEND_PREFIX": "http://localhost:5173",
+    "GO_PTTBBS_PREFIX": "http://localhost:3456/v1",
+    "HTTP_HOST": "localhost:3457",
+    "HTTP_SCHEME": "http://",
+    "IDEMAILTOKEN_TEMPLATE": "docs/etc/idemailtoken.template",
+    "IDEMAILTOKEN_TEMPLATE_CONTENT": "\u003chtml\u003e\n    \u003cbody\u003e\n        __USER__ 您好,\u003cbr /\u003e\n        \u003cbr /\u003e\n        我們收到您要求更改 新批踢踢 的 \"認證 email\" \u003cbr /\u003e\n        為 __EMAIL__.\u003cbr /\u003e\n        \u003cbr /\u003e\n        如果您並沒有如此要求, 您可以忽略這封信件.\u003cbr /\u003e\n        \u003cbr /\u003e\n        如果您的確有如此要求. 您可以點以下 link\u003cbr /\u003e\n        來完成確認.\u003cbr /\u003e\n        \u003cbr /\u003e\n        \u003ca href=\"__URL__\"\u003e__URL__\u003c/a\u003e\u003cbr /\u003e\n        \u003cbr /\u003e\n        新批踢踢 站長群.\u003cbr /\u003e\n        \u003cbr /\u003e\n        \u003cbr /\u003e\n        \u003cbr /\u003e\n        Dear __USER__,\u003cbr /\u003e\n        \u003cbr /\u003e\n        We received your request to change\u003cbr /\u003e\n        __BBSENAME__ \"Identity Email\" to __EMAIL__.\u003cbr /\u003e\n        \u003cbr /\u003e\n        You can ignore this email if you didn't\n        do the request.\u003cbr /\u003e\n        \u003cbr /\u003e\n        Or you can click on the following link for verification:\u003cbr /\u003e\n        \u003cbr /\u003e\n        \u003ca href=\"__URL__\"\u003e__URL__\u003c/a\u003e\u003cbr /\u003e\n        \u003cbr /\u003e\n        Best regards,\u003cbr /\u003e\n        __BBSENAME__ administrators.\u003cbr /\u003e\n    \u003c/body\u003e\n\u003c/html\u003e\n",
+    "IDEMAILTOKEN_TITLE": "增加 新批踢踢 的聯絡信箱 (Adding NeoPTT Contact Email)",
+    "IDEMAILTOKEN_TITLE_TEMPLATE": "增加 __BBSNAME__ 的聯絡信箱 (Adding __BBSNAME_EN__ Contact Email)",
+    "IS_2FA": true,
+    "IS_ALLOW_CROSSDOMAIN": true,
+    "IS_ALL_GUEST": false,
+    "IS_CARRIAGE_RETURN": true,
+    "IS_OVER_18_NAME": "over18",
+    "IS_OVER_18_VALUE": "1",
+    "LEMMY_ADMIN": "SYSOP",
+    "LEMMY_ADMIN_PASSWORD": "1234567890",
+    "LEMMY_PREFIX": "http://localhost:8536/api/v4",
+    "MAX_2FA_ATTEMPT": 5,
+    "MAX_2FA_TOKEN": 1000000,
+    "MAX_2FA_TOKEN_STR_PROMPT": "%06d",
+    "MAX_POPULAR_BOARDS": 128,
+    "METRICS_HOST": "",
+    "OIDC_OP_ISSUER": "http://localhost:3457",
+    "OIDC_OP_IS_ALLOW_HTTP": true,
+    "OIDC_OP_KEY": "oidc-op-key",
+    "OIDC_OP_KEY_ID": "oidc-op-key-id",
+    "OIDC_OP_POST_LOGOUT_URL": "http://localhost:5173",
+    "OIDC_OP_SIGNING_KEY_FILE": "",
+    "PTTBBS_LEMMY_PREFIX": "http://localhost:8537/api/v4",
+    "PTTSYSOP": "SYSOP",
+    "PTTWEB_BASE_URL": "http://localhost:3457/static/ptt_cc_websites",
+    "PTTWEB_HOTBOARD_URL": "http://localhost:3457/static/ptt_cc_websites/bbs/HotBoards.html",
+    "REFRESH_TOKEN_EXPIRE_TS": 86400,
+    "REFRESH_TOKEN_EXPIRE_TS_DURATION": 86400000000000,
+    "REFRESH_TOKEN_NAME": "refresh_token",
+    "REFRESH_TOKEN_SECRET": "cmVmcmVzaF90b2tlbl9zZWNyZXQ=",
+    "REGISTER_USER_URL": "http://localhost:3457/api/account/register",
+    "SENDER_SUFFIX": "管理員",
+    "SERVICE_MODE": "PRODUCTION",
+    "SLEEP_RETRY_LOAD_ARTICLE_DETAILS_TS": 3600,
+    "SLEEP_RETRY_LOAD_ARTICLE_DETAILS_TS_DURATION": 3600000000000,
+    "SLEEP_RETRY_LOAD_GENERAL_ARTICLES_TS": 3600,
+    "SLEEP_RETRY_LOAD_GENERAL_ARTICLES_TS_DURATION": 3600000000000,
+    "SLEEP_RETRY_LOAD_POPULAR_BOARDS_TS": 3600,
+    "SLEEP_RETRY_LOAD_POPULAR_BOARDS_TS_DURATION": 3600000000000,
+    "STATIC_DIR": "docs/examples",
+    "TIME_LOCATION": "Asia/Taipei",
+    "TOKEN_COOKIE_SUFFIX": "",
+    "TRUSTED_PROXIES": [
+     "127.0.0.1",
+     "::1"
+    ],
+    "URL_PREFIX": "http://localhost:3457/bbs",
+    "UTF8_TO_BIG5": "types/uao250-u2b.big5.txt",
+    "ZK_PREFIX": "http://localhost:3458",
+    "ZK_RESPONSE_HEADER_TIMEOUT_TS": 30
+   }
+  }
+ }
+}

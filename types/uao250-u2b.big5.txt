@@ -1,0 +1,1 @@
+../docs/etc/uao250-u2b.big5.txt

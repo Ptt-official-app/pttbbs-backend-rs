@@ -1,0 +1,10 @@
+[
+{"nano_ts":0,"text":"board cooldown 0:00"},
+{"nano_ts":1,"text":"board cooldown 0:00"},
+{"nano_ts":1000000000,"text":"board cooldown 0:01"},
+{"nano_ts":59999000000,"text":"board cooldown 0:59"},
+{"nano_ts":60000000000,"text":"board cooldown 1:00"},
+{"nano_ts":61000000000,"text":"board cooldown 1:01"},
+{"nano_ts":600000000000,"text":"board cooldown 10:00"},
+{"nano_ts":360005000000000,"text":"board cooldown 6000:05"}
+]

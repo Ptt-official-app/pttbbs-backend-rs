@@ -1,0 +1,120 @@
+[
+  {
+    "name": "oidc",
+    "modes": ["core"],
+    "steps": [
+      {"name": "discovery", "status": 200, "method": "GET", "path": "/.well-known/openid-configuration"},
+      {"name": "discovery below api", "status": 404, "method": "GET", "path": "/api/oidc/.well-known/openid-configuration"},
+      {"name": "keys", "status": 200, "method": "GET", "path": "/api/oidc/keys"},
+      {"name": "nothing", "status": 404, "method": "GET", "path": "/api/oidc/nothing"}
+    ]
+  },
+  {
+    "name": "register",
+    "modes": ["core"],
+    "steps": [
+      {"name": "ask", "status": 200, "method": "POST", "path": "/api/account/attemptregister", "json": {"email": "reader@example.test"},
+       "save": [{"name": "register_token", "from": "mail", "pattern": "\\?token=([^\"<]+)\""}]},
+      {"name": "wrong link", "status": 303, "method": "GET", "path": "/api/account/register?token=wrong"},
+      {"name": "follow the link", "status": 303, "method": "GET", "path": "/api/account/register?token={{register_token}}",
+       "save": [
+         {"name": "token", "from": "cookie", "key": "token"},
+         {"name": "refresh_token", "from": "cookie", "key": "refresh_token"}
+       ]},
+      {"name": "page", "status": 200, "method": "GET", "path": "/login",
+       "save": [{"name": "csrf", "from": "cookie", "key": "csrftoken"}]},
+      {"name": "who", "status": 200, "method": "GET", "path": "/api/username",
+       "headers": {"Cookie": "token={{token}}; csrftoken={{csrf}}", "X-CSRFToken": "{{csrf}}"},
+       "save": [{"name": "username", "from": "body", "pattern": "\"username\":\"([^\"]+)\""}]}
+    ]
+  },
+  {
+    "name": "login required",
+    "modes": ["core"],
+    "steps": [
+      {"name": "me", "status": 200, "method": "GET", "path": "/api/user/me",
+       "headers": {"Cookie": "token={{token}}; csrftoken={{csrf}}", "X-CSRFToken": "{{csrf}}"}},
+      {"name": "by name", "status": 200, "method": "GET", "path": "/api/user/{{username}}",
+       "headers": {"Cookie": "token={{token}}; csrftoken={{csrf}}", "X-CSRFToken": "{{csrf}}"}},
+      {"name": "with bearer", "status": 200, "method": "GET", "path": "/api/user/me",
+       "headers": {"Authorization": "Bearer {{token}}", "Cookie": "csrftoken={{csrf}}", "X-CSRFToken": "{{csrf}}"}},
+      {"name": "guest, without csrf", "status": 200, "method": "GET", "path": "/api/user/me", "headers": {"Cookie": "token={{token}}"}},
+      {"name": "guest, without login", "status": 200, "method": "GET", "path": "/api/user/me"},
+      {"name": "invalid token", "status": 401, "method": "GET", "path": "/api/user/me", "headers": {"Cookie": "token=invalid"}},
+      {"name": "create board", "status": 403, "method": "POST", "path": "/api/class/2/board",
+       "headers": {"Cookie": "token={{token}}; csrftoken={{csrf}}", "X-CSRFToken": "{{csrf}}"},
+       "json": {"brdname": "NewBoard", "class": "test", "title": "new board"}}
+    ]
+  },
+  {
+    "name": "login",
+    "modes": ["core"],
+    "steps": [
+      {"name": "ask", "status": 200, "method": "POST", "path": "/api/account/attemptlogin", "json": {"input": "reader@example.test"},
+       "save": [{"name": "code", "from": "mail", "pattern": "\\s(\\d{6})\\s"}]},
+      {"name": "wrong code", "status": 401, "method": "POST", "path": "/api/account/login",
+       "json": {"input": "reader@example.test", "verify_code": "none"}},
+      {"name": "right code", "status": 200, "method": "POST", "path": "/api/account/login",
+       "json": {"input": "reader@example.test", "verify_code": "{{code}}"},
+       "save": [
+         {"name": "token", "from": "body", "pattern": "\"access_token\":\"([^\"]+)\""},
+         {"name": "refresh_token", "from": "body", "pattern": "\"refresh_token\":\"([^\"]+)\""}
+       ]},
+      {"name": "used code", "status": 401, "method": "POST", "path": "/api/account/login",
+       "json": {"input": "{{username}}", "verify_code": "{{code}}"}},
+      {"name": "unknown user", "status": 401, "method": "POST", "path": "/api/account/login",
+       "json": {"input": "nobody@example.test", "verify_code": "123456"}},
+      {"name": "unknown user asks", "status": 200, "method": "POST", "path": "/api/account/attemptlogin",
+       "json": {"input": "nobody@example.test"}},
+      {"name": "form", "status": 401, "method": "POST", "path": "/api/account/login",
+       "headers": {"Content-Type": "application/x-www-form-urlencoded"}, "body": "input=nobody&verify_code=1"},
+      {"name": "no body", "status": 401, "method": "POST", "path": "/api/account/login"}
+    ]
+  },
+  {
+    "name": "refresh",
+    "modes": ["core"],
+    "steps": [
+      {"name": "new tokens", "status": 200, "method": "POST", "path": "/api/account/refresh", "json": {"refresh_token": "{{refresh_token}}"},
+       "save": [
+         {"name": "new_token", "from": "body", "pattern": "\"access_token\":\"([^\"]+)\""},
+         {"name": "new_refresh_token", "from": "body", "pattern": "\"refresh_token\":\"([^\"]+)\""}
+       ]},
+      {"name": "used token", "status": 401, "method": "POST", "path": "/api/account/refresh", "json": {"refresh_token": "{{refresh_token}}"}},
+      {"name": "revoked access", "status": 401, "method": "GET", "path": "/api/user/me", "headers": {"Cookie": "token={{token}}"}}
+    ]
+  },
+  {
+    "name": "register client",
+    "modes": ["core"],
+    "steps": [
+      {"name": "from outside", "status": 401, "method": "POST", "path": "/api/client/register",
+       "json": {"client_id": "app", "client_type": "app", "redirect_uris": ["http://app.test/callback"]}},
+      {"name": "from the host", "status": 200, "client": "127.0.0.1", "method": "POST", "path": "/api/client/register",
+       "json": {"client_id": "app", "client_type": "app", "redirect_uris": ["http://app.test/callback"]}}
+    ]
+  },
+  {
+    "name": "identity proof",
+    "modes": ["core"],
+    "steps": [
+      {"name": "without login", "status": 401, "method": "POST", "path": "/api/v1/zk/challenge", "json": {}},
+      {"name": "challenge", "status": 200, "method": "POST", "path": "/api/v1/zk/challenge", "json": {},
+       "headers": {"Cookie": "token={{new_token}}; csrftoken={{csrf}}", "X-CSRFToken": "{{csrf}}"},
+       "save": [{"name": "challenge", "from": "body", "pattern": "\"challenge\":\"([^\"]+)\""}]},
+      {"name": "refused proof", "status": 400, "method": "POST", "path": "/link-verify", "json": {"challenge": "0x00"},
+       "headers": {"Cookie": "token={{new_token}}; csrftoken={{csrf}}", "X-CSRFToken": "{{csrf}}"}},
+      {"name": "proof", "status": 200, "method": "POST", "path": "/api/v1/zk/link-verify", "json": {"challenge": "{{challenge}}"},
+       "headers": {"Cookie": "token={{new_token}}; csrftoken={{csrf}}", "X-CSRFToken": "{{csrf}}"}}
+    ]
+  },
+  {
+    "name": "logout",
+    "modes": ["core"],
+    "steps": [
+      {"name": "leave", "status": 303, "method": "POST", "path": "/api/account/logout",
+       "headers": {"Cookie": "token={{new_token}}; refresh_token={{new_refresh_token}}; csrftoken={{csrf}}", "X-CSRFToken": "{{csrf}}"}},
+      {"name": "revoked", "status": 401, "method": "GET", "path": "/api/user/me", "headers": {"Cookie": "token={{new_token}}"}}
+    ]
+  }
+]

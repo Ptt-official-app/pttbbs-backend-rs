@@ -1,0 +1,224 @@
+{
+ "client_key_id": "client-key",
+ "client_key_seed": "746573742d6f6e6c79207369676e696e67206b6579206f6620636c69656e7421",
+ "clients": [
+  {
+   "id": "web",
+   "application_type": "user_agent",
+   "access_token_type": "JWT",
+   "redirect_uris": [
+    "https://web.test/cb"
+   ],
+   "post_logout_redirect_uris": [
+    "https://web.test/bye",
+    "https://web.test/bye?from=op",
+    "relative/bye"
+   ],
+   "response_types": [
+    "code",
+    "id_token token",
+    "id_token"
+   ],
+   "grant_types": [
+    "urn:ietf:params:oauth:grant-type:jwt-bearer",
+    "authorization_code",
+    "refresh_token"
+   ]
+  },
+  {
+   "id": "app",
+   "application_type": "native",
+   "access_token_type": "JWT",
+   "redirect_uris": [
+    "pttapp://cb",
+    "http://localhost/cb",
+    "http://127.0.0.1/cb?a=1",
+    "https://app.test/cb",
+    "http://app.test/cb"
+   ],
+   "post_logout_redirect_uris": null,
+   "response_types": [
+    "code",
+    "id_token token",
+    "id_token"
+   ],
+   "grant_types": [
+    "urn:ietf:params:oauth:grant-type:jwt-bearer",
+    "authorization_code",
+    "refresh_token"
+   ]
+  },
+  {
+   "id": "server",
+   "application_type": "web",
+   "access_token_type": "bearer",
+   "redirect_uris": [
+    "https://server.test/cb",
+    "http://server.test/cb",
+    "server://cb"
+   ],
+   "post_logout_redirect_uris": null,
+   "response_types": [
+    "code",
+    "id_token token",
+    "id_token"
+   ],
+   "grant_types": [
+    "client_credentials",
+    "urn:ietf:params:oauth:grant-type:jwt-bearer",
+    "authorization_code",
+    "refresh_token"
+   ]
+  },
+  {
+   "id": "machine",
+   "application_type": "web",
+   "access_token_type": "JWT",
+   "redirect_uris": null,
+   "post_logout_redirect_uris": null,
+   "response_types": null,
+   "grant_types": [
+    "client_credentials"
+   ]
+  },
+  {
+   "id": "bare",
+   "application_type": "user_agent",
+   "access_token_type": "JWT",
+   "redirect_uris": [
+    "https://bare.test/cb"
+   ],
+   "post_logout_redirect_uris": null,
+   "response_types": [
+    "code"
+   ],
+   "grant_types": null
+  },
+  {
+   "id": "no-refresh",
+   "application_type": "user_agent",
+   "access_token_type": "JWT",
+   "redirect_uris": [
+    "https://web.test/cb"
+   ],
+   "post_logout_redirect_uris": null,
+   "response_types": [
+    "code",
+    "id_token token",
+    "id_token"
+   ],
+   "grant_types": [
+    "authorization_code"
+   ]
+  },
+  {
+   "id": "odd",
+   "application_type": "user_agent",
+   "access_token_type": "JWT",
+   "redirect_uris": [
+    "https://web.test/cb?b=2&a=1&bad=%zz&c;d",
+    "https://web.test/cb#part",
+    "https://web.test/%E4%B8%AD?x=%2F",
+    "https://web.test/中文",
+    "HTTPS://user:pass@web.test:8443/a b",
+    "https://web.test/%zz",
+    "/relative",
+    "https:opaque",
+    "javascript:alert(1)",
+    "https://web.test/cb?q=<\"'&>",
+    "https://web.test/../a//b/./c",
+    "https://[::1]:443/cb"
+   ],
+   "post_logout_redirect_uris": null,
+   "response_types": [
+    "code",
+    "id_token token",
+    "id_token"
+   ],
+   "grant_types": [
+    "urn:ietf:params:oauth:grant-type:jwt-bearer",
+    "authorization_code",
+    "refresh_token"
+   ]
+  },
+  {
+   "id": "mixed-web",
+   "application_type": "web",
+   "access_token_type": "JWT",
+   "redirect_uris": [
+    "https://mixed.test/cb",
+    "http://mixed.test/cb",
+    "http://localhost/cb",
+    "mixed://cb"
+   ],
+   "post_logout_redirect_uris": [
+    "https://mixed.test/bye",
+    "http://localhost/bye"
+   ],
+   "response_types": [
+    "code",
+    "id_token token",
+    "id_token"
+   ],
+   "grant_types": [
+    "urn:ietf:params:oauth:grant-type:jwt-bearer",
+    "authorization_code",
+    "refresh_token"
+   ]
+  },
+  {
+   "id": "mixed-agent",
+   "application_type": "user_agent",
+   "access_token_type": "JWT",
+   "redirect_uris": [
+    "https://mixed.test/cb",
+    "http://mixed.test/cb",
+    "http://localhost/cb",
+    "mixed://cb"
+   ],
+   "post_logout_redirect_uris": [
+    "https://mixed.test/bye",
+    "http://localhost/bye"
+   ],
+   "response_types": [
+    "code",
+    "id_token token",
+    "id_token"
+   ],
+   "grant_types": [
+    "urn:ietf:params:oauth:grant-type:jwt-bearer",
+    "authorization_code",
+    "refresh_token"
+   ]
+  },
+  {
+   "id": "mixed-native",
+   "application_type": "native",
+   "access_token_type": "JWT",
+   "redirect_uris": [
+    "https://mixed.test/cb",
+    "http://mixed.test/cb",
+    "http://localhost/cb",
+    "mixed://cb"
+   ],
+   "post_logout_redirect_uris": [
+    "https://mixed.test/bye",
+    "http://localhost/bye"
+   ],
+   "response_types": [
+    "code",
+    "id_token token",
+    "id_token"
+   ],
+   "grant_types": [
+    "urn:ietf:params:oauth:grant-type:jwt-bearer",
+    "authorization_code",
+    "refresh_token"
+   ]
+  }
+ ],
+ "note": "The keys were made for these tests and protect nothing.",
+ "op_key": "test-only-op-key",
+ "signing_key_id": "key_id",
+ "signing_key_seed": "746573742d6f6e6c79207369676e696e67206b6579206f6620746865204f5021"
+}

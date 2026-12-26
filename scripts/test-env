@@ -1,0 +1,49 @@
+#!/usr/bin/env bash
+# Runs a command with databases and a build directory that no other run uses at the same time:
+#
+#   scripts/test-env cargo test --lib schema::
+#
+# There are 15 slots, one for each Redis DB except 0: the databases of a slot are emptied, and DB 0 is
+# where a backend on this machine keeps its data. The lock is released when the last process that the
+# command started has ended, also when it was killed.
+set -euo pipefail
+
+root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+slots=${PTTBBS_TEST_SLOTS_DIR:-${XDG_CACHE_HOME:-$HOME/.cache}/pttbbs-backend-rs/slots}
+export PATH="$HOME/.cargo/bin:$PATH"
+
+if (($# == 0)); then
+    echo "usage: scripts/test-env <command> [argument]..." >&2
+    exit 2
+fi
+
+# The tests open more files at once than the 1024 that many systems allow by default.
+ulimit -S -n "$(ulimit -H -n)"
+
+mkdir -p "$slots"
+slot=
+while [[ -z $slot ]]; do
+    for number in {1..15}; do
+        exec {lock}>>"$slots/$number.lock"
+        if flock --nonblock "$lock"; then
+            slot=$number
+            break
+        fi
+        exec {lock}>&-
+    done
+    [[ -n $slot ]] || sleep 1
+done
+
+export PTTBBS_TEST_SLOT=$slot
+export PTTBBS_TEST_MONGO_DBNAME=devptt_test_$slot
+export PTTBBS_TEST_REDIS_DB=$slot
+export CARGO_TARGET_DIR=$slots/$slot
+
+# Cargo cannot tell the same crate in two worktrees apart and may take the build of the other one
+# for up to date. The dependencies are the same and stay.
+if [[ $(cat "$slots/$slot.worktree" 2>/dev/null) != "$root" ]]; then
+    cargo clean --quiet --manifest-path "$root/Cargo.toml" --package pttbbs-backend
+    echo "$root" >"$slots/$slot.worktree"
+fi
+
+"$@"

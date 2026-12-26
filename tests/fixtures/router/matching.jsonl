@@ -1,0 +1,2000 @@
+{"mode":"core","line":"HEAD /login?"}
+{"mode":"core","line":"GET /api/v1/zk/issuer-cert/status/?//x","status":301,"location":"/api/v1/zk/issuer-cert/status?//x","body":"<a href=\"/api/v1/zk/issuer-cert/status?//x\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"OPTIONS /assets/a/?//x","prefix":"/api","route":"/*path","params":[["path","/assets/a/"]]}
+{"mode":"core","line":"GET /?a=/../b","route":"/"}
+{"mode":"core","line":"GET /api/class/%/board/?//x","refused":true}
+{"mode":"core","line":"HEAD /api/account/logout/"}
+{"mode":"core","line":"PUT /api/v1/board/a/%2Farticles"}
+{"mode":"core","line":"GET /us/me/attemptchangeemail/"}
+{"mode":"core","line":"GET /smt-root/status?a?b","route":"/smt-root/status"}
+{"mode":"core","line":"GET /api/v1/cls/%2F","prefix":"//evil.example","status":301,"location":"/evilexample/api/v1/cls/","body":"<a href=\"/evilexample/api/v1/cls/\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"POST /api/account/attemptregister","route":"/api/account/attemptregister"}
+{"mode":"core","line":"POST /user/a;b","prefix":"https://evil.example"}
+{"mode":"core","line":"GET /user/popular/attemptsetidemail?a?b","route":"/user/:user_id/attemptsetidemail","params":[["user_id","popular"]]}
+{"mode":"core","line":"GET /manifest.json","route":"/manifest.json"}
+{"mode":"core","line":"HEAD /?a=b"}
+{"mode":"core","line":"OPTIONS /api/v1/zk?a=b","route":"/*path","params":[["path","/api/v1/zk"]]}
+{"mode":"core","line":"GET /api/?//x","route":"/api/"}
+{"mode":"core","line":"HEAD /api/user/a?%zz"}
+{"mode":"core","line":"GET /USER/:x/attemptchangeemail/?a?b"}
+{"mode":"core","line":"OPTIONS /api/boarxds/refresh-white-list?","route":"/*path","params":[["path","/api/boarxds/refresh-white-list"]]}
+{"mode":"core","line":"GET /api/account/refresh?a?b"}
+{"mode":"core","line":"GET /l?//x"}
+{"mode":"core","line":"POST /api/v1x//issuer-cert/status?"}
+{"mode":"core","line":"GET /challenge"}
+{"mode":"core","line":"HEAD /api/v1/zk/challenge/popular"}
+{"mode":"core","line":"GET /api/board/%?","refused":true}
+{"mode":"core","line":"PUT /robots.txt/","prefix":"/"}
+{"mode":"core","line":"POST /api/user/me","prefix":"a\\b"}
+{"mode":"core","line":"GET /api/v1%2F/user/%zz","refused":true}
+{"mode":"core","line":"HEAD /api/v1/board//article/WhoAmI/comments"}
+{"mode":"core","line":"GET /favico?%zz"}
+{"mode":"core","line":"HEAD /api/v1/zk/challenge/a%2Fb/?%zz"}
+{"mode":"core","line":"POST //v1/boards/autocomplete","prefix":"/a//b/"}
+{"mode":"core","line":"OPTIONS /x/../setidemail?%zz","route":"/*path","params":[["path","/x/../setidemail"]]}
+{"mode":"core","line":"POST /manifest.json%2F?%zz"}
+{"mode":"core","line":"GET /api/v1x/zk/challenge?a=/../b"}
+{"mode":"core","line":"GET /logo"}
+{"mode":"core","line":"GET /api/v1/zk/link-verify"}
+{"mode":"core","line":"GET /asset-manifest.json","route":"/asset-manifest.json"}
+{"mode":"core","line":"GET /","route":"/"}
+{"mode":"core","line":"GET /manifest.json?a=b","route":"/manifest.json"}
+{"mode":"core","line":"PUT /api/v1/board/popular/articles/bottom"}
+{"mode":"core","line":"PUT /api/account/login"}
+{"mode":"core","line":"OPTIONS /api/v1/zk/challenge/ARTICLES/?","route":"/*path","params":[["path","/api/v1/zk/challenge/ARTICLES/"]]}
+{"mode":"core","line":"HEAD /api/boards?a?b"}
+{"mode":"core","line":"GET /static/?a=b","route":"/static/*filepath","params":[["filepath","/"]]}
+{"mode":"core","line":"HEAD /api/v1/board","prefix":"a\\b"}
+{"mode":"core","line":"POST /api/v1/zk/challenge/%zz/","refused":true}
+{"mode":"core","line":"HEAD /static/a%2Fb?a=/../b","route":"/static/*filepath","params":[["filepath","/a/b"]]}
+{"mode":"core","line":"HEAD /apix/account/login"}
+{"mode":"core","line":"OPTIONS /?a?b","prefix":"/","route":"/*path","params":[["path","/"]]}
+{"mode":"core","line":"GET /api/v1/boards/autocomplete?","route":"/api/v1/boards/autocomplete"}
+{"mode":"core","line":"PUT /api/v1/account/register?%zz","prefix":"/api"}
+{"mode":"core","line":"PUT /sta"}
+{"mode":"core","line":"GET /api/account/register/","status":301,"location":"/api/account/register","body":"<a href=\"/api/account/register\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"GET /user/*x/attemptsetidemail","route":"/user/:user_id/attemptsetidemail","params":[["user_id","*x"]]}
+{"mode":"core","line":"POST /login"}
+{"mode":"core","line":"GET /api/version?a=b","route":"/api/version"}
+{"mode":"core","line":"GET x/api/v1/username","refused":true}
+{"mode":"core","line":"GET /api/account/logout"}
+{"mode":"core","line":"GET /api/oid%2Fc/keys"}
+{"mode":"core","line":"PUT /manifest.json?a=/../b"}
+{"mode":"core","line":"OPTIONS /","route":"/*path","params":[["path","/"]]}
+{"mode":"core","line":"OPTIONS /user/ARTICLES/changeemail?","route":"/*path","params":[["path","/user/ARTICLES/changeemail"]]}
+{"mode":"core","line":"POST /logo192.png","prefix":"/a//b/"}
+{"mode":"core","line":"GET /api/v1/account/attemptlogin?a=b"}
+{"mode":"core","line":"POST /user/../attemptchangeemail"}
+{"mode":"core","line":"GET /api/v1/zk/challenge?a=b"}
+{"mode":"core","line":"HEAD /register/"}
+{"mode":"core","line":"POST /api//?//x"}
+{"mode":"core","line":"HEAD /api/version/?%zz"}
+{"mode":"core","line":"GET /api%","refused":true}
+{"mode":"core","line":"PUT /user/a%20b/setidemail?"}
+{"mode":"core","line":"OPTIONS /api/v1/board/:x/articles?a?b","route":"/*path","params":[["path","/api/v1/board/:x/articles"]]}
+{"mode":"core","line":"PUT /api/account/attemptregister/"}
+{"mode":"core","line":"POST /register?a?b"}
+{"mode":"core","line":"PUT //v1/cls/a;b"}
+{"mode":"core","line":"POST /api/v1/ACCOUNT/refresh","prefix":"a\\b"}
+{"mode":"core","line":"GET /api/account/login?a=b","prefix":"api/"}
+{"mode":"core","line":"OPTIONS /api/","route":"/*path","params":[["path","/api/"]]}
+{"mode":"core","line":"POST /us/../er/a/attemptchangeemail?a=b"}
+{"mode":"core","line":"HEAD /api/board/WhoAmI/articles?%zz"}
+{"mode":"core","line":"HEAD /api/acco?a=b"}
+{"mode":"core","line":"POST /api/v1/user/%2F"}
+{"mode":"core","line":"OPTIONS /api/version?%zz","route":"/*path","params":[["path","/api/version"]]}
+{"mode":"core","line":"HEAD /api//account/attemptregister?a=/../b"}
+{"mode":"core","line":"GET /api/boards/refresh-white-list/?%zz","status":301,"location":"/api/boards/refresh-white-list?%zz","body":"<a href=\"/api/boards/refresh-white-list?%zz\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"PUT /api/account/REFRESH?"}
+{"mode":"core","line":"HEAD /api/v1/user/..?a?b","prefix":"https://evil.example"}
+{"mode":"core","line":"GET /api/boards/refresh-black-list?a?b","route":"/api/boards/refresh-black-list"}
+{"mode":"core","line":"POST /robots.txt"}
+{"mode":"core","line":"POST /api/v1/boards/refresh-black-list?a=/../b"}
+{"mode":"core","line":"OPTIONS /logo512.png","route":"/*path","params":[["path","/logo512.png"]]}
+{"mode":"core","line":"OPTIONS /api/boards/autocomplete","route":"/*path","params":[["path","/api/boards/autocomplete"]]}
+{"mode":"core","line":"GET x/api/v1/cls/*x/?a?b","refused":true}
+{"mode":"core","line":"GET /manifest.json/","prefix":"a\\b","status":301,"location":"ab/ab/manifest.json","body":"<a href=\"ab/ab/manifest.json\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"POST /user/%3Fx/changeemail","prefix":"."}
+{"mode":"core","line":"PUT /a/boards"}
+{"mode":"core","line":"HEAD /api/user/me?a=b"}
+{"mode":"core","line":"GET /?a?b","route":"/"}
+{"mode":"core","line":"POST /api/boards/popular"}
+{"mode":"core","line":"POST /a//b?%zz"}
+{"mode":"core","line":"GET x/api/v1/account/attemptloginx?a?b","refused":true}
+{"mode":"core","line":"OPTIONS /a","route":"/*path","params":[["path","/a"]]}
+{"mode":"core","line":"GET /api/v1/account/register","route":"/api/v1/account/register"}
+{"mode":"core","line":"GET /a/v1/cls/popular?","prefix":"."}
+{"mode":"core","line":"POST /MANIFEST.JSON/"}
+{"mode":"core","line":"OPTIONS /api/boards/refresh-white-list?a=b","route":"/*path","params":[["path","/api/boards/refresh-white-list"]]}
+{"mode":"core","line":"GET /api/v1/cls/"}
+{"mode":"core","line":"GET /api/board/./arti//cle/%zz/comments","prefix":"/../x","refused":true}
+{"mode":"core","line":"GET /issuer-cert/status?//x","route":"/issuer-cert/status"}
+{"mode":"core","line":"POST /?"}
+{"mode":"core","line":"POST /api/v1/account/login/?","status":307,"location":"/api/v1/account/login?"}
+{"mode":"core","line":"OPTIONS /x/v1/class/a/board?%zz","route":"/*path","params":[["path","/x/v1/class/a/board"]]}
+{"mode":"core","line":"GET /api/v1/board/%zz/article/%2F?","refused":true}
+{"mode":"core","line":"GET /api/boards/refresh-white-list/?","status":301,"location":"/api/boards/refresh-white-list?","body":"<a href=\"/api/boards/refresh-white-list?\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"HEAD /api/v1/account/attemptlogin?"}
+{"mode":"core","line":"POST /api/v1/boards/refresh-black-list?a?b"}
+{"mode":"core","line":"OPTIONS /robots.txt","route":"/*path","params":[["path","/robots.txt"]]}
+{"mode":"core","line":"GET /api/v1/clas//s/1/BOARD?a?b"}
+{"mode":"core","line":"POST /api/x/zk/challenge/%E4%B8%AD?a=b"}
+{"mode":"core","line":"HEAD /.well-known/openid-configuration/"}
+{"mode":"core","line":"GET /api/v1/board/%E4%B8%AD?","route":"/api/v1/board/:bid","params":[["bid","中"]]}
+{"mode":"core","line":"GET /?","prefix":".","route":"/"}
+{"mode":"core","line":"HEAD /a//pi/v1/username"}
+{"mode":"core","line":"POST /api%2F/user?//x"}
+{"mode":"core","line":"PUT /api/board/WhoAmI/article/me/?a=b"}
+{"mode":"core","line":"GET /api/v1/boards/autocomplete/","status":301,"location":"/api/v1/boards/autocomplete","body":"<a href=\"/api/v1/boards/autocomplete\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"GET /favicon.ico?a=b","route":"/favicon.ico"}
+{"mode":"core","line":"GET /x/a+b/..?a=b"}
+{"mode":"core","line":"GET /api/board/%E4%B8%AD?a=/../b","route":"/api/board/:bid","params":[["bid","中"]]}
+{"mode":"core","line":"HEAD /ap"}
+{"mode":"core","line":"OPTIONS /challenge","prefix":".","route":"/*path","params":[["path","/challenge"]]}
+{"mode":"core","line":"GET /assets/%2F","route":"/assets/*filepath","params":[["filepath","//"]]}
+{"mode":"core","line":"OPTIONS /.well-known/openid-configuration/","route":"/*path","params":[["path","/.well-known/openid-configuration/"]]}
+{"mode":"core","line":"OPTIONS /api/v1/username","route":"/*path","params":[["path","/api/v1/username"]]}
+{"mode":"core","line":"GET /api/v1/board/me/articles/BOTTOM","params":[["bid","me"]]}
+{"mode":"core","line":"HEAD /user/./resetpassword/"}
+{"mode":"core","line":"GET /api/v1/zk/smt-root/status","route":"/api/v1/zk/smt-root/status"}
+{"mode":"core","line":"POST /API/v1/boards/refresh-white-list/"}
+{"mode":"core","line":"POST %2F/challenge?a?b","refused":true}
+{"mode":"core","line":"GET //v1/user/a+b"}
+{"mode":"core","line":"PUT /api/board/a%20b/articles/bottom?//x"}
+{"mode":"core","line":"OPTIONS /api/board//su","route":"/*path","params":[["path","/api/board//su"]]}
+{"mode":"core","line":"GET /user/../attemptch/angeemail","params":[["user_id",".."]]}
+{"mode":"core","line":"OPTIONS /logo192.png","route":"/*path","params":[["path","/logo192.png"]]}
+{"mode":"core","line":"GET /api/boards","route":"/api/boards"}
+{"mode":"core","line":"POST /api/v1/boa?a=b"}
+{"mode":"core","line":"GET /api/v1/x/register"}
+{"mode":"core","line":"GET /.well-known/openid-configuration","route":"/.well-known/openid-configuration"}
+{"mode":"core","line":"OPTIONS /api/boards/refresh-black-list?%zz","route":"/*path","params":[["path","/api/boards/refresh-black-list"]]}
+{"mode":"core","line":"POST /api/cls/../?//x"}
+{"mode":"core","line":"PUT /api/v1/user/:x?%zz"}
+{"mode":"core","line":"PUT /user/a%2Fb/attemptchangeemail%2F/?a?b","prefix":"/../x"}
+{"mode":"core","line":"POST /api/v1/class/WhoAmI/board?","route":"/api/v1/class/:cls/board","params":[["cls","WhoAmI"]]}
+{"mode":"core","line":"GET ../api/v1/username/","refused":true}
+{"mode":"core","line":"GET /a?%zz"}
+{"mode":"core","line":"POST /api/v1/boards/popular?a=b"}
+{"mode":"core","line":"PUT /user/1/attemptsetidemailx/?a?b"}
+{"mode":"core","line":"POST /user/%2F/changeemail?%zz"}
+{"mode":"core","line":"PUT /api/board/ARTICLES/summary","prefix":"/api"}
+{"mode":"core","line":"GET /api/../WhoA/../mI"}
+{"mode":"core","line":"OPTIONS %2F/api/v1/boards/autocomplete?a=/../b","refused":true}
+{"mode":"core","line":"HEAD /a/boards/refresh-white-list"}
+{"mode":"core","line":"PUT /api/account/register?a=/../b"}
+{"mode":"core","line":"OPTIONS /api/v1/zk/smt-root/status","route":"/*path","params":[["path","/api/v1/zk/smt-root/status"]]}
+{"mode":"core","line":"PUT /apix/v1/boards/refresh-black-list?a=b"}
+{"mode":"core","line":"HEAD /api/board/a/article/me/comments"}
+{"mode":"core","line":"HEAD //?a?b","prefix":"/a b"}
+{"mode":"core","line":"HEAD /api/v1/boards/refresh-black-list?"}
+{"mode":"core","line":"GET /apxi/account/attempt"}
+{"mode":"core","line":"GET /login/?","status":301,"location":"/login?","body":"<a href=\"/login?\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"POST /api/v1/cls/%E4%B8%AD/?//x"}
+{"mode":"core","line":"POST %2F/ap/../i/cls/?a=/../b","refused":true}
+{"mode":"core","line":"GET /api/v1/board/%00/articles/bottom","prefix":"api/","route":"/api/v1/board/:bid/articles/bottom","params":[["bid","\u0000"]]}
+{"mode":"core","line":"PUT /api/v1/board/a%2Fb/articleblocks/%zz","prefix":"//evil.example","refused":true}
+{"mode":"core","line":"GET /manifest.j"}
+{"mode":"core","line":"GET /api/v1/BOARD/a;b/articles"}
+{"mode":"core","line":"HEAD /static/?","route":"/static/*filepath","params":[["filepath","/"]]}
+{"mode":"core","line":"HEAD /api/account/login"}
+{"mode":"core","line":"HEAD /..//robot"}
+{"mode":"core","line":"POST /assets/..?//x"}
+{"mode":"core","line":"GET /../%/changeemail?//x","prefix":"/a//b/","refused":true}
+{"mode":"core","line":"POST /manifest.json?%zz"}
+{"mode":"core","line":"OPTIONS /api/usern/../ame?a=/../b","route":"/*path","params":[["path","/api/usern/../ame"]]}
+{"mode":"core","line":"GET /api/v1/class/popular/board"}
+{"mode":"core","line":"GET /api/boards?%zz","route":"/api/boards"}
+{"mode":"core","line":"GET /api/v1/account/register/?","prefix":"/","status":301,"location":"/api/v1/account/register?","body":"<a href=\"/api/v1/account/register?\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"PUT /api/?//x"}
+{"mode":"core","line":"POST /favicon.ico"}
+{"mode":"core","line":"POST x/api/v1/client/register","prefix":"a\\b","refused":true}
+{"mode":"core","line":"POST /apix/board/%3Fx/articleblocks/%","refused":true}
+{"mode":"core","line":"OPTIONS /api/client/register?a=/../b","route":"/*path","params":[["path","/api/client/register"]]}
+{"mode":"core","line":"GET /assets/","route":"/assets/*filepath","params":[["filepath","/"]]}
+{"mode":"core","line":"GET /api/v1/zk/link-verify?a=/../b"}
+{"mode":"core","line":"GET /","route":"/"}
+{"mode":"core","line":"POST /api/boards/REFRESH-WHITE-LIST","prefix":"https://evil.example"}
+{"mode":"core","line":"HEAD /api/v1/board/a+b/sum/"}
+{"mode":"core","line":"GET /api/b%6Fards/popular","route":"/api/boards/popular"}
+{"mode":"core","line":"GET /api/v1/cls?a=b"}
+{"mode":"core","line":"POST /logo192.png"}
+{"mode":"core","line":"GET /smt-root/status?a=b","prefix":"/a//b/","route":"/smt-root/status"}
+{"mode":"core","line":"POST /?a?b"}
+{"mode":"core","line":"OPTIONS /robots.txt/","route":"/*path","params":[["path","/robots.txt/"]]}
+{"mode":"core","line":"GET /api/v1/board/%zz/summary?%zz","refused":true}
+{"mode":"core","line":"OPTIONS /?%zz","route":"/*path","params":[["path","/"]]}
+{"mode":"core","line":"POST /static%2F/keys"}
+{"mode":"core","line":"GET /api/boardx/ARTICLES/articles/bottom"}
+{"mode":"core","line":"OPTIONS /api/v1%?%zz","refused":true}
+{"mode":"core","line":"HEAD /challenge/%zz/?a=/../b","refused":true}
+{"mode":"core","line":"HEAD /api/account/regist/../er?%zz"}
+{"mode":"core","line":"HEAD //board/*x/articleblocks/me?a=b"}
+{"mode":"core","line":"HEAD /x/boards/popular"}
+{"mode":"core","line":"OPTIONS /api/board/%?a=b","prefix":"/../x","refused":true}
+{"mode":"core","line":"HEAD /api/v1/board/a/articles?a?b"}
+{"mode":"core","line":"POST /robots.txt?a?b"}
+{"mode":"core","line":"POST /api/boards?a=/../b"}
+{"mode":"core","line":"POST /api/user/me?%zz"}
+{"mode":"core","line":"GET /api/v1/version","route":"/api/v1/version"}
+{"mode":"core","line":"OPTIONS /api/account/atte?a=b","route":"/*path","params":[["path","/api/account/atte"]]}
+{"mode":"core","line":"GET /api//oidc/a//b?a?b"}
+{"mode":"core","line":"OPTIONS /api/v1/account/logout","route":"/*path","params":[["path","/api/v1/account/logout"]]}
+{"mode":"core","line":"GET /login?","route":"/login"}
+{"mode":"core","line":"POST /api/username","prefix":"/../x"}
+{"mode":"core","line":"PUT /api/oidc/?a=b"}
+{"mode":"core","line":"GET /a/v1/username/"}
+{"mode":"core","line":"GET /smt-root/s/tatus?//x"}
+{"mode":"core","line":"OPTIONS /manife/st.jsonx?%zz","route":"/*path","params":[["path","/manife/st.jsonx"]]}
+{"mode":"core","line":"GET /api/board/%/artic","refused":true}
+{"mode":"core","line":"GET /user/a+b/attemptchangeemail","route":"/user/:user_id/attemptchangeemail","params":[["user_id","a+b"]]}
+{"mode":"core","line":"GET /api/clientx/register"}
+{"mode":"core","line":"GET /api/account/logout/?","prefix":"api/"}
+{"mode":"core","line":"GET /api/v1/board/me/articles/bott//om?","params":[["bid","me"]]}
+{"mode":"core","line":"HEAD /api/user/ARTICLES","prefix":"/a b"}
+{"mode":"core","line":"POST /index.html"}
+{"mode":"core","line":"POST /?a=b"}
+{"mode":"core","line":"GET /issuer-cert/status?a?b","route":"/issuer-cert/status"}
+{"mode":"core","line":"GET /api/boards/autocomplete?a=/../b","route":"/api/boards/autocomplete"}
+{"mode":"core","line":"OPTIONS /api/class/a%20b/board?//x","route":"/*path","params":[["path","/api/class/a b/board"]]}
+{"mode":"core","line":"GET /api/boards?%zz","route":"/api/boards"}
+{"mode":"core","line":"HEAD /link-verify"}
+{"mode":"core","line":"OPTIONS /api/accou%2Fnt/refresh","route":"/*path","params":[["path","/api/accou/nt/refresh"]]}
+{"mode":"core","line":"GET /link-verify"}
+{"mode":"core","line":"POST /api/c/WhoAmI/"}
+{"mode":"core","line":"POST /api//a;b/articles?"}
+{"mode":"core","line":"GET /api/v1/username","prefix":"/a//b/","route":"/api/v1/username"}
+{"mode":"core","line":"OPTIONS /api/v1/acc/login?a=/../b","route":"/*path","params":[["path","/api/v1/acc/login"]]}
+{"mode":"core","line":"GET /api/client/regist"}
+{"mode":"core","line":"HEAD /logo192.png?a=/../b","route":"/logo192.png"}
+{"mode":"core","line":"OPTIONS /logo192.png?a=b","route":"/*path","params":[["path","/logo192.png"]]}
+{"mode":"core","line":"GET /a/v1/ac"}
+{"mode":"core","line":"PUT /api/boards/refresh-black-list"}
+{"mode":"core","line":"OPTIONS x/logo512.png?a=b","refused":true}
+{"mode":"core","line":"PUT /api/board/%/summary?//x","refused":true}
+{"mode":"core","line":"OPTIONS /static/keys?a=/../b","route":"/*path","params":[["path","/static/keys"]]}
+{"mode":"core","line":"POST /api/board/%E4%B8%AD?a?b"}
+{"mode":"core","line":"POST /"}
+{"mode":"core","line":"GET /api/v1/board/a/articles/bottom?//x","route":"/api/v1/board/:bid/articles/bottom","params":[["bid","a"]]}
+{"mode":"core","line":"PUT /logo5?//x"}
+{"mode":"core","line":"OPTIONS /api/v1/user/WhoAmI","prefix":"a\\b","route":"/*path","params":[["path","/api/v1/user/WhoAmI"]]}
+{"mode":"core","line":"GET /asset-manifes//t.json?a=b","prefix":"/a b"}
+{"mode":"core","line":"GET /logo192.png","route":"/logo192.png"}
+{"mode":"core","line":"GET /api/v1/BOARD/%2F/article/1"}
+{"mode":"core","line":"HEAD /api/cls/%3Fx"}
+{"mode":"core","line":"PUT /api/v1/zk/issuer-cert/status","prefix":"/../x"}
+{"mode":"core","line":"POST /api/boards/refresh-white-l//ist?a=b"}
+{"mode":"core","line":"OPTIONS /link-verify","route":"/*path","params":[["path","/link-verify"]]}
+{"mode":"core","line":"GET /..//zk/challenge/me?"}
+{"mode":"core","line":"GET /api/cls/%zz?","refused":true}
+{"mode":"core","line":"OPTIONS /api/board/a/articleblocks/%E4%B8%AD","prefix":"//evil.example","route":"/*path","params":[["path","/api/board/a/articleblocks/中"]]}
+{"mode":"core","line":"GET /favicon.icox?a=b"}
+{"mode":"core","line":"HEAD /api/v1/zk/challenge/:x?//x"}
+{"mode":"core","line":"GET /inde/../x.html"}
+{"mode":"core","line":"POST /api/v1/zk/link-v?a?b"}
+{"mode":"core","line":"POST /user/WhoAmI/attemptchangeemail"}
+{"mode":"core","line":"GET /logo192.png","route":"/logo192.png"}
+{"mode":"core","line":"GET /a"}
+{"mode":"core","line":"GET /user/%zz/attemptsetidemail?a?b","refused":true}
+{"mode":"core","line":"GET /api/account/logout?a=/../b"}
+{"mode":"core","line":"GET /asse%2Fts/"}
+{"mode":"core","line":"PUT /logo192.png/?a=/../b"}
+{"mode":"core","line":"OPTIONS /api/boards","route":"/*path","params":[["path","/api/boards"]]}
+{"mode":"core","line":"GET /api/board/./articles/bottom?","route":"/api/board/:bid/articles/bottom","params":[["bid","."]]}
+{"mode":"core","line":"GET /api/version?//x","route":"/api/version"}
+{"mode":"core","line":"GET /link-verify/"}
+{"mode":"core","line":"GET /api/v1/boards?%zz","route":"/api/v1/boards"}
+{"mode":"core","line":"GET /static/a","prefix":"/api","route":"/static/*filepath","params":[["filepath","/a"]]}
+{"mode":"core","line":"POST /api//?a=b"}
+{"mode":"core","line":"GET /logo512.png","route":"/logo512.png"}
+{"mode":"core","line":"GET ../api/v1/cls/WhoAmI","refused":true}
+{"mode":"core","line":"GET /api/oidc/a/b","prefix":"https://evil.example","route":"/api/oidc/*path","params":[["path","/a/b"]]}
+{"mode":"core","line":"GET /smt-root/status?a=/../b","route":"/smt-root/status"}
+{"mode":"core","line":"PUT x/api/boards/refresh-black-list","refused":true}
+{"mode":"core","line":"GET ../mani","refused":true}
+{"mode":"core","line":"OPTIONS /api/boards/refresh-black-list?","route":"/*path","params":[["path","/api/boards/refresh-black-list"]]}
+{"mode":"core","line":"POST /.well-known/openid-configuration"}
+{"mode":"core","line":"PUT /api/v1/zk/challenge?"}
+{"mode":"core","line":"POST /api/board/../articles?","prefix":"/api"}
+{"mode":"core","line":"OPTIONS /api/v1/boards?//x","route":"/*path","params":[["path","/api/v1/boards"]]}
+{"mode":"core","line":"GET /static?a?b","status":301,"location":"/static/?a?b","body":"<a href=\"/static/?a?b\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"GET /api/v1/boards/refresh-black-list","route":"/api/v1/boards/refresh-black-list"}
+{"mode":"core","line":"GET /api/v1/zk/link-verify","prefix":"/a//b/"}
+{"mode":"core","line":"GET ///userx/a;b/changeemail?"}
+{"mode":"core","line":"OPTIONS /api/board/%?%zz","refused":true}
+{"mode":"core","line":"PUT /favicon.ic"}
+{"mode":"core","line":"GET /api/v1/class/../board?a?b"}
+{"mode":"core","line":"PUT /api/v1/zk%2F/x/a%2Fb?a=b"}
+{"mode":"core","line":"GET /api/board/%","refused":true}
+{"mode":"core","line":"GET //api/boards/refresh-white-list?a?b"}
+{"mode":"core","line":"HEAD /issuer-cert/status"}
+{"mode":"core","line":"HEAD /smt-root/status?//x"}
+{"mode":"core","line":"GET /api/v1/class/me/board"}
+{"mode":"core","line":"GET /challenge/%E4%B8%AD/?a=/../b","status":301,"location":"/challenge/%E4%B8%AD?a=/../b","body":"<a href=\"/challenge/%E4%B8%AD?a=/../b\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"PUT /api/v1/boards/refresh-black-list","prefix":"/../x"}
+{"mode":"core","line":"PUT /api/v1/zk/issuer-cert/status/?%zz"}
+{"mode":"core","line":"POST /api/v1/x/refresh-black-list?a=/../b"}
+{"mode":"core","line":"GET x/api/v1/class/a;b/board","refused":true}
+{"mode":"core","line":"GET /api/v1/account/refresh"}
+{"mode":"core","line":"POST /api/v1/account/attemptlogin?","prefix":"//evil.example","route":"/api/v1/account/attemptlogin"}
+{"mode":"core","line":"GET /api/v1/?a=/../b","route":"/api/v1/"}
+{"mode":"core","line":"GET /a/../register"}
+{"mode":"core","line":"GET ../api?a=b","refused":true}
+{"mode":"core","line":"GET /api/v1/boar%2Fds/popular?a?b"}
+{"mode":"core","line":"GET /api/v1/account/refresh"}
+{"mode":"core","line":"PUT /api/board/ARTICLES/summary"}
+{"mode":"core","line":"PUT /api/boards/autocomplete?a?b"}
+{"mode":"core","line":"PUT /ap%2Fi/v/username?%zz"}
+{"mode":"core","line":"GET /asset-manifest.json?a=b","route":"/asset-manifest.json"}
+{"mode":"core","line":"GET /user/a;b/attemptsetidemail?a?b","route":"/user/:user_id/attemptsetidemail","params":[["user_id","a;b"]]}
+{"mode":"core","line":"GET /api/board/?a?b","status":301,"location":"/api/board?a?b","body":"<a href=\"/api/board?a?b\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"GET /.well-known/openid-configuration/?","status":301,"location":"/.well-known/openid-configuration?","body":"<a href=\"/.well-known/openid-configuration?\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"PUT /api/v1/version?%zz","prefix":"/a b"}
+{"mode":"core","line":"OPTIONS /api/v1/account/login","route":"/*path","params":[["path","/api/v1/account/login"]]}
+{"mode":"core","line":"GET /static/..","route":"/static/*filepath","params":[["filepath","/.."]]}
+{"mode":"core","line":"HEAD /api/board/..x/articles?a?b"}
+{"mode":"core","line":"POST /apix/board/%00/articles?a=/../b"}
+{"mode":"core","line":"GET /api/v1/board"}
+{"mode":"core","line":"GET /api/v1/class/./board?"}
+{"mode":"core","line":"GET /api/v1/cls/%2F?","status":301,"location":"/api/v1/cls/?","body":"<a href=\"/api/v1/cls/?\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"HEAD /api/v1/account/register"}
+{"mode":"core","line":"POST /smt-root/status?%zz"}
+{"mode":"core","line":"GET /api/us"}
+{"mode":"core","line":"POST /api/v1/cls/a?"}
+{"mode":"core","line":"HEAD /api/board/popular"}
+{"mode":"core","line":"POST /mani/fest.json"}
+{"mode":"core","line":"OPTIONS /logo512.pn/../g?a=/../b","route":"/*path","params":[["path","/logo512.pn/../g"]]}
+{"mode":"core","line":"GET /manifest.json?","route":"/manifest.json"}
+{"mode":"core","line":"GET /api/bo?a=/../b"}
+{"mode":"core","line":"POST /api/v1/account/refresh","route":"/api/v1/account/refresh"}
+{"mode":"core","line":"POST /api/oidc/a%2Fb?a=b","prefix":"api/","route":"/api/oidc/*path","params":[["path","/a/b"]]}
+{"mode":"core","line":"HEAD /..//api/cls/a;b"}
+{"mode":"core","line":"PUT /api/class//board?//x"}
+{"mode":"core","line":"POST /api/board/a%20b/../a/comments/?a=b","prefix":"/api"}
+{"mode":"core","line":"OPTIONS /api/accou/.nt/login?a=/../b","route":"/*path","params":[["path","/api/accou/.nt/login"]]}
+{"mode":"core","line":"HEAD /user/a/attemptsetidemail"}
+{"mode":"core","line":"GET /a/pi/account/attemptregister"}
+{"mode":"core","line":"GET /register?","route":"/register"}
+{"mode":"core","line":"POST /static/..?a=b"}
+{"mode":"core","line":"OPTIONS /asset-mani/fest.json?a?b","route":"/*path","params":[["path","/asset-mani/fest.json"]]}
+{"mode":"core","line":"GET /api/v1/username","route":"/api/v1/username"}
+{"mode":"core","line":"OPTIONS /logo192.png","route":"/*path","params":[["path","/logo192.png"]]}
+{"mode":"core","line":"HEAD /api/v1/?"}
+{"mode":"core","line":"GET /api/account/regi?%zz"}
+{"mode":"core","line":"GET /logo?%zz"}
+{"mode":"core","line":"HEAD /user/%00/reset"}
+{"mode":"core","line":"PUT /api/user/..//me"}
+{"mode":"core","line":"GET /api/boards/popular?a=b","route":"/api/boards/popular"}
+{"mode":"core","line":"POST /issuer-cert/status?//x"}
+{"mode":"core","line":"GET /?//x","route":"/"}
+{"mode":"core","line":"OPTIONS /api/v1/board/%?a=/../b","refused":true}
+{"mode":"core","line":"GET /asset-manifest.json?a=/../b","route":"/asset-manifest.json"}
+{"mode":"core","line":"PUT /api/v1/user/me/?a?b"}
+{"mode":"core","line":"HEAD /api/board/%2F/articleblocks/%E4%B8%AD?%zz"}
+{"mode":"core","line":"PUT /api/v1/acc%6Funt/attemptregister?a?b"}
+{"mode":"core","line":"GET /API/v1/client/register?a?b"}
+{"mode":"core","line":"HEAD /api/account/login?a?b"}
+{"mode":"core","line":"POST /api/v1/client/register?//x","route":"/api/v1/client/register"}
+{"mode":"core","line":"HEAD /api///v1%2F/version?%zz"}
+{"mode":"core","line":"POST /api/account/attemptregister?a=/../b","route":"/api/account/attemptregister"}
+{"mode":"core","line":"GET /api/account/logout?a=/../b","prefix":"/a//b/"}
+{"mode":"core","line":"HEAD /api/version/.?"}
+{"mode":"core","line":"GET /challenge///%3Fx?","params":[["challenge",""]]}
+{"mode":"core","line":"GET /api/v1/version//?a?b"}
+{"mode":"core","line":"OPTIONS /asset-manifest.json?a=/../b","route":"/*path","params":[["path","/asset-manifest.json"]]}
+{"mode":"core","line":"OPTIONS /api/v1/board/a%20b/article/a;b?","route":"/*path","params":[["path","/api/v1/board/a b/article/a;b"]]}
+{"mode":"core","line":"GET /api/v1/zk/chal/.lenge/me?//x","prefix":"/../x"}
+{"mode":"core","line":"PUT /user/*x/changeemail?a=/../b"}
+{"mode":"core","line":"GET /x/1"}
+{"mode":"core","line":"HEAD /user/%00/"}
+{"mode":"core","line":"PUT /","prefix":"/a b"}
+{"mode":"core","line":"GET /api/account/login"}
+{"mode":"core","line":"PUT /api/account/register"}
+{"mode":"core","line":"OPTIONS /api/v1/z%2Fk/challenge?a=/../b","route":"/*path","params":[["path","/api/v1/z/k/challenge"]]}
+{"mode":"core","line":"GET /api/v1/boards/x"}
+{"mode":"core","line":"OPTIONS /?//x","route":"/*path","params":[["path","/"]]}
+{"mode":"core","line":"HEAD /api/v1/zk/link-verify?a=b"}
+{"mode":"core","line":"POST /challenge?a=/../b","prefix":"api/","route":"/challenge"}
+{"mode":"core","line":"POST %2F/index.html?a=/../b","refused":true}
+{"mode":"core","line":"GET /robots"}
+{"mode":"core","line":"GET /api/v1/version%2F?//x","status":301,"location":"/api/v1/version?//x","body":"<a href=\"/api/v1/version?//x\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"GET /api/board/%3Fx/article/*x/comments?a?b","route":"/api/board/:bid/article/:aid/comments","params":[["bid","?x"],["aid","*x"]]}
+{"mode":"core","line":"GET /robots.txt","route":"/robots.txt"}
+{"mode":"core","line":"HEAD /x/stat/../us?"}
+{"mode":"core","line":"POST /a/oidc/a?%zz"}
+{"mode":"core","line":"PUT /api/v1/board/popular/summary"}
+{"mode":"core","line":"GET /logo512.png?//x","route":"/logo512.png"}
+{"mode":"core","line":"GET /api/board/me","route":"/api/board/:bid","params":[["bid","me"]]}
+{"mode":"core","line":"GET /api/account/refresh/?%zz"}
+{"mode":"core","line":"GET /","route":"/"}
+{"mode":"core","line":"POST /robots.txt"}
+{"mode":"core","line":"PUT /smt-root/status"}
+{"mode":"core","line":"OPTIONS /api/v1/account/logout","route":"/*path","params":[["path","/api/v1/account/logout"]]}
+{"mode":"core","line":"POST /api/v1/versio/n?%zz"}
+{"mode":"core","line":"POST ../apxi/v1/user/a+b?a=b","refused":true}
+{"mode":"core","line":"HEAD /api/board/%E4%B8%AD"}
+{"mode":"core","line":"GET /a/b?a=b"}
+{"mode":"core","line":"POST /challeng?a=b"}
+{"mode":"core","line":"PUT /api/v1/version"}
+{"mode":"core","line":"OPTIONS /api/boards/refresh-white-list?","route":"/*path","params":[["path","/api/boards/refresh-white-list"]]}
+{"mode":"core","line":"GET /?","route":"/"}
+{"mode":"core","line":"GET /api//board%2F/:x/ARTICLES/?%zz"}
+{"mode":"core","line":"HEAD /api/oidc/..?%zz"}
+{"mode":"core","line":"POST /api///boardx/%zz/articles/bottom?","refused":true}
+{"mode":"core","line":"POST /assets/a//b"}
+{"mode":"core","line":"PUT /../v1/x/popular/?a=/../b"}
+{"mode":"core","line":"GET /apix/boards/popular?//x"}
+{"mode":"core","line":"GET /axssets/a/?//x"}
+{"mode":"core","line":"GET /asset-manifest.json","route":"/asset-manifest.json"}
+{"mode":"core","line":"GET /api/v/zk/issuer-cert/status?a?b"}
+{"mode":"core","line":"GET /asse//ts/?a=/../b"}
+{"mode":"core","line":"HEAD /api/oidc/a/?a=b","prefix":"/a//b/"}
+{"mode":"core","line":"GET /api/v1/zk/issuer-cert/status","prefix":"//evil.example","route":"/api/v1/zk/issuer-cert/status"}
+{"mode":"core","line":"POST /api/board/%/article/*x/?a=/../b","prefix":"/a//b/","refused":true}
+{"mode":"core","line":"HEAD /api/v1/zk/smt-root/status?","prefix":"/../x"}
+{"mode":"core","line":"GET /user/a%20b/changeemail","route":"/user/:user_id/changeemail","params":[["user_id","a b"]]}
+{"mode":"core","line":"GET /apix/account/login?a?b"}
+{"mode":"core","line":"POST /index.html","prefix":"/a b"}
+{"mode":"core","line":"OPTIONS /api/account/ATTEMPTLOGIN?a?b","prefix":"a\\b","route":"/*path","params":[["path","/api/account/ATTEMPTLOGIN"]]}
+{"mode":"core","line":"GET /api/boards/refresh-white-list?a=b","route":"/api/boards/refresh-white-list"}
+{"mode":"core","line":"GET /user/a%20b/at%2Ftemptchangeemail?//x","params":[["user_id","a b"]]}
+{"mode":"core","line":"POST /keys"}
+{"mode":"core","line":"GET /api/v1/zk/link-verify?//x"}
+{"mode":"core","line":"POST /api/v1%2F/account/register?a?b"}
+{"mode":"core","line":"GET /index.html?a=b","route":"/index.html"}
+{"mode":"core","line":"GET x/challenge?%zz","prefix":".","refused":true}
+{"mode":"core","line":"GET /api/v1/user/me","route":"/api/v1/user/me"}
+{"mode":"core","line":"OPTIONS /api/x/ARTICLES/article/%zz?a=/../b","refused":true}
+{"mode":"core","line":"GET /issue?"}
+{"mode":"core","line":"HEAD /api/v1/zk/smt-root/status/?%zz"}
+{"mode":"core","line":"GET /challenge/%2F/?a=/../b","params":[["challenge",""]]}
+{"mode":"core","line":"GET /api/v1/zk/challenge","prefix":"https://evil.example"}
+{"mode":"core","line":"GET /user/%/attemptchangeemail?a=b","prefix":"/","refused":true}
+{"mode":"core","line":"OPTIONS /robots.txt","route":"/*path","params":[["path","/robots.txt"]]}
+{"mode":"core","line":"GET /api/client/register?a=/../b"}
+{"mode":"core","line":"GET /x/v1/boa"}
+{"mode":"core","line":"GET /api/v1/account/attemptlogin?%zz"}
+{"mode":"core","line":"GET /%2Fissuer-cert/statusx"}
+{"mode":"core","line":"OPTIONS /api/v1/board/../articleblocks/a?a=b","route":"/*path","params":[["path","/api/v1/board/../articleblocks/a"]]}
+{"mode":"core","line":"GET /api/v1/client/register?"}
+{"mode":"core","line":"POST /api/v1/board/%///article/a;b","refused":true}
+{"mode":"core","line":"POST /api/account/regis/ter"}
+{"mode":"core","line":"OPTIONS /api/v1/zk/link-verify?a=/../b","route":"/*path","params":[["path","/api/v1/zk/link-verify"]]}
+{"mode":"core","line":"GET /challenge?%zz"}
+{"mode":"core","line":"HEAD /api/board/popular/article/%?a=/../b","refused":true}
+{"mode":"core","line":"PUT /a/board/./articleblocks/a","prefix":"api/"}
+{"mode":"core","line":"OPTIONS x/issuer-cert//status?","refused":true}
+{"mode":"core","line":"PUT /.well-known/openid-configuration?//x"}
+{"mode":"core","line":"GET /asset-m"}
+{"mode":"core","line":"PUT /api/v1/board/ARTICLES/articles","prefix":"/a b"}
+{"mode":"core","line":"PUT /.well-known/openid-configuration?a?b"}
+{"mode":"core","line":"GET /logo512.png","route":"/logo512.png"}
+{"mode":"core","line":"GET /api/v1/board/WhoAmI?//x","route":"/api/v1/board/:bid","params":[["bid","WhoAmI"]]}
+{"mode":"core","line":"OPTIONS /api/class?//x","route":"/*path","params":[["path","/api/class"]]}
+{"mode":"core","line":"HEAD /api/board/./article/a/commentsx?%zz","prefix":"/"}
+{"mode":"core","line":"GET /.?a=/../b"}
+{"mode":"core","line":"GET /api/v1","prefix":"https://evil.example","status":301,"location":"https/evilexample/api/v1/https/evilexample/api/v1/","body":"<a href=\"https/evilexample/api/v1/https/evilexample/api/v1/\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"POST /user/%zz/resetpassword/","refused":true}
+{"mode":"core","line":"PUT /api/classx/a/board?//x"}
+{"mode":"core","line":"HEAD /api/v1/account/logout"}
+{"mode":"core","line":"GET /api/boardx/%3Fx/articleblocks/?//x"}
+{"mode":"core","line":"GET /api/v1/user/WhoAmI/?a?b","status":301,"location":"/api/v1/user/WhoAmI?a?b","body":"<a href=\"/api/v1/user/WhoAmI?a?b\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"GET /api/account/register?","route":"/api/account/register"}
+{"mode":"core","line":"GET /api/v1/","route":"/api/v1/"}
+{"mode":"core","line":"OPTIONS /api/v1/username?a=/../b","route":"/*path","params":[["path","/api/v1/username"]]}
+{"mode":"core","line":"GET /a/account/login?a=/../b"}
+{"mode":"core","line":"HEAD /api/v1/zk/issuer-cert/status/?a?b"}
+{"mode":"core","line":"POST /api/v1/boards/popular"}
+{"mode":"core","line":"POST /favicon.ico?","prefix":"api/"}
+{"mode":"core","line":"PUT /api/v1/z/link-verify","prefix":"/../x"}
+{"mode":"core","line":"GET x/api/board/*x/art","refused":true}
+{"mode":"core","line":"GET /api/v1/zk%2F/link-verify?a=b"}
+{"mode":"core","line":"OPTIONS /i","route":"/*path","params":[["path","/i"]]}
+{"mode":"core","line":"POST /api/board/a;b/article/popular/comments/"}
+{"mode":"core","line":"PUT /api/client/register/?a?b"}
+{"mode":"core","line":"GET /api/v1/account/attemptlogin?%zz"}
+{"mode":"core","line":"HEAD /api/v1/board/me/article//"}
+{"mode":"core","line":"POST /api/v1/board/me/article/a/comments"}
+{"mode":"core","line":"GET /api/client/register?//x"}
+{"mode":"core","line":"GET /index.html?a=b","route":"/index.html"}
+{"mode":"core","line":"GET /API/v1/boards/refresh-black-list/?a=b","prefix":"//evil.example"}
+{"mode":"core","line":"POST %2F/smt-root/status","refused":true}
+{"mode":"core","line":"POST x/user/:x/attemptsetidemail/","refused":true}
+{"mode":"core","line":"PUT /user/%00/reset/password?//x"}
+{"mode":"core","line":"POST /smt-root/status/"}
+{"mode":"core","line":"GET /manifest.json?","route":"/manifest.json"}
+{"mode":"core","line":"POST /a?"}
+{"mode":"core","line":"GET /api/v1/board/%2F?a=b","status":301,"location":"/api/v1/board/?a=b","body":"<a href=\"/api/v1/board/?a=b\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"GET /api/cls/:x","route":"/api/cls/:clsid","params":[["clsid",":x"]]}
+{"mode":"core","line":"GET /api/?a=b","route":"/api/"}
+{"mode":"core","line":"POST /favicon.ico"}
+{"mode":"core","line":"HEAD /api/v1/bo"}
+{"mode":"core","line":"GET /api/class/a/../"}
+{"mode":"core","line":"GET /api/class/a+b/bo"}
+{"mode":"core","line":"GET /api/accoxunt/attemptlogin?"}
+{"mode":"core","line":"GET /.well-known/openid-configuration?//x","prefix":"/a b","route":"/.well-known/openid-configuration"}
+{"mode":"core","line":"GET /api/v1/client/register"}
+{"mode":"core","line":"PUT /assets/a%2Fb?"}
+{"mode":"core","line":"POST /asset-manifest.json?//x"}
+{"mode":"core","line":"HEAD /ap%2Fi/v1/boards?a=b"}
+{"mode":"core","line":"GET ../api/v1/boards?a=b","refused":true}
+{"mode":"core","line":"GET /logo512.png","route":"/logo512.png"}
+{"mode":"core","line":"GET /user/WhoAmI/attemptchangeemail","route":"/user/:user_id/attemptchangeemail","params":[["user_id","WhoAmI"]]}
+{"mode":"core","line":"GET /api/boards?a?b","route":"/api/boards"}
+{"mode":"core","line":"GET /?a=/../b","route":"/"}
+{"mode":"core","line":"HEAD /api/board/:x/articles/bottom","prefix":"/a//b/"}
+{"mode":"core","line":"HEAD /api/xv1/board/%?a=b","refused":true}
+{"mode":"core","line":"PUT x/api/user/a%20b","refused":true}
+{"mode":"core","line":"POST /api/account/login?a=/../b","route":"/api/account/login"}
+{"mode":"core","line":"OPTIONS x/api/versi%6/Fn?a=b","refused":true}
+{"mode":"core","line":"HEAD /api/user/me?//x","prefix":"/api"}
+{"mode":"core","line":"HEAD /logo192.png/?%zz","status":307,"location":"/logo192.png?%zz"}
+{"mode":"core","line":"POST /api/x/:x/articleblocks/a;b"}
+{"mode":"core","line":"GET /api/v1/user/?","status":301,"location":"/api/v1/user?","body":"<a href=\"/api/v1/user?\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"POST /api/board/."}
+{"mode":"core","line":"HEAD /../v1/account/logout/?%zz"}
+{"mode":"core","line":"POST /api/v1/board/./article/a/comments"}
+{"mode":"core","line":"HEAD /assets/?//x","route":"/assets/*filepath","params":[["filepath","/"]]}
+{"mode":"core","line":"POST /api%2F/v1/boards/p/.opular?a?b"}
+{"mode":"core","line":"GET /robots.txt","route":"/robots.txt"}
+{"mode":"core","line":"GET /api/boards/refresh-black-list","route":"/api/boards/refresh-black-list"}
+{"mode":"core","line":"POST /challenge?","route":"/challenge"}
+{"mode":"core","line":"POST /api/user/me/?a?b"}
+{"mode":"core","line":"GET /api/client/?a?b"}
+{"mode":"core","line":"GET x/api/v1//.zk/smt-root/status?a=/../b","refused":true}
+{"mode":"core","line":"PUT /user/%E4%B8%AD/setidemail?a=/../b"}
+{"mode":"core","line":"GET /challenge"}
+{"mode":"core","line":"POST /api/cls/*x?a?b"}
+{"mode":"core","line":"GET /api/?a=b","route":"/api/"}
+{"mode":"core","line":"GET /regi?//x"}
+{"mode":"core","line":"OPTIONS x/api/v1/boards/refresh-white-list","refused":true}
+{"mode":"core","line":"GET /api/board/a/article/%3Fx/comments","route":"/api/board/:bid/article/:aid/comments","params":[["bid","a"],["aid","?x"]]}
+{"mode":"core","line":"HEAD /robots.txt","route":"/robots.txt"}
+{"mode":"core","line":"POST /api/boards/autocomplete?a?b"}
+{"mode":"core","line":"GET /api/account/logout?//x"}
+{"mode":"core","line":"HEAD /api/v/zk/challenge?a?b"}
+{"mode":"core","line":"POST /API/user/..?%zz"}
+{"mode":"core","line":"POST /api/account/logout?a=/../b","route":"/api/account/logout"}
+{"mode":"core","line":"OPTIONS /issuer-cert/stat","prefix":"/","route":"/*path","params":[["path","/issuer-cert/stat"]]}
+{"mode":"core","line":"GET /challenge/.?a=b","route":"/challenge/:challenge","params":[["challenge","."]]}
+{"mode":"core","line":"OPTIONS /assets/keys?//x","route":"/*path","params":[["path","/assets/keys"]]}
+{"mode":"core","line":"PUT /api/v1/boards/x","prefix":"/api"}
+{"mode":"core","line":"OPTIONS /user/%2F/attemptseti","route":"/*path","params":[["path","/user///attemptseti"]]}
+{"mode":"core","line":"HEAD /logo192.png?","prefix":"/../x","route":"/logo192.png"}
+{"mode":"core","line":"GET /api/user/me/?%zz","status":301,"location":"/api/user/me?%zz","body":"<a href=\"/api/user/me?%zz\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"GET /api/c//ls/%?//x","refused":true}
+{"mode":"core","line":"HEAD /api/v1/zk/issuer-cert/status?a=b"}
+{"mode":"core","line":"GET /api/board/a+b/article/a;b","route":"/api/board/:bid/article/:aid","params":[["bid","a+b"],["aid","a;b"]]}
+{"mode":"core","line":"GET /a/?"}
+{"mode":"core","line":"GET /user/*x","route":"/user/:user_id","params":[["user_id","*x"]]}
+{"mode":"core","line":"OPTIONS /mani?","route":"/*path","params":[["path","/mani"]]}
+{"mode":"core","line":"GET /asset-manifest.json?a=/../b","route":"/asset-manifest.json"}
+{"mode":"core","line":"HEAD /api/v1/boards/x","prefix":"/"}
+{"mode":"core","line":"POST %2F//v1/zk/challenge?a=/../b","refused":true}
+{"mode":"core","line":"PUT /api/boards/autocomplete?a=/../b"}
+{"mode":"core","line":"GET /api/username?a=b","route":"/api/username"}
+{"mode":"core","line":"PUT /asset-manifest.json"}
+{"mode":"core","line":"OPTIONS /us/ARTICLES/setidemail","route":"/*path","params":[["path","/us/ARTICLES/setidemail"]]}
+{"mode":"core","line":"POST /api/board/./articles/bottom?a=b"}
+{"mode":"core","line":"HEAD /api/boards/popular?a=b"}
+{"mode":"core","line":"GET /api/v1/boards?%zz","route":"/api/v1/boards"}
+{"mode":"core","line":"GET /..?"}
+{"mode":"core","line":"GET /register?//x","prefix":"api/","route":"/register"}
+{"mode":"core","line":"HEAD /api/board/a;b/articles/bottom"}
+{"mode":"core","line":"GET /api/board/me?a=b","route":"/api/board/:bid","params":[["bid","me"]]}
+{"mode":"core","line":"GET /api/v1/b%6Fards/refresh-white-list","route":"/api/v1/boards/refresh-white-list"}
+{"mode":"core","line":"GET /api/v1/board/%3Fx","route":"/api/v1/board/:bid","params":[["bid","?x"]]}
+{"mode":"core","line":"POST ../api/v1/?//x","refused":true}
+{"mode":"core","line":"GET /logo192.png","route":"/logo192.png"}
+{"mode":"core","line":"POST /user/WhoAmI/resetpassword?//x"}
+{"mode":"core","line":"OPTIONS /chall","route":"/*path","params":[["path","/chall"]]}
+{"mode":"core","line":"POST /api/v1/account%2F/attemptregister?//x"}
+{"mode":"core","line":"POST ///user/%?%zz","refused":true}
+{"mode":"core","line":"GET x/../%2F/changeemail?a?b","refused":true}
+{"mode":"core","line":"PUT /manifest.json"}
+{"mode":"core","line":"PUT /api/class/1/board?//x"}
+{"mode":"core","line":"PUT /api/v1/board/a;b/articleblocks/%2F","prefix":"a\\b"}
+{"mode":"core","line":"GET /api/cl//board?a=b"}
+{"mode":"core","line":"GET /api/v1/board/a;b/articleblocks/ARTICLES/?a=b","status":301,"location":"/api/v1/board/a;b/articleblocks/ARTICLES?a=b","body":"<a href=\"/api/v1/board/a;b/articleblocks/ARTICLES?a=b\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"OPTIONS /api/v1/board/a%2Fb?//x","route":"/*path","params":[["path","/api/v1/board/a/b"]]}
+{"mode":"core","line":"GET /a/account/login"}
+{"mode":"core","line":"POST /asset-xmanifest.json"}
+{"mode":"core","line":"POST /asset-?//x"}
+{"mode":"core","line":"GET /api/boards/populaxr"}
+{"mode":"core","line":"PUT /user/%3Fx/changeemail/../?//x"}
+{"mode":"core","line":"GET /challexnge/ARTICLES","prefix":"//evil.example"}
+{"mode":"core","line":"GET /api/v1/zk/challenge?//x"}
+{"mode":"core","line":"OPTIONS x/api/user/me?//x","refused":true}
+{"mode":"core","line":"PUT /issuer-cert/status"}
+{"mode":"core","line":"POST /issuer-cert/status?a=/../b"}
+{"mode":"core","line":"GET /api/account/login/?a=/../b"}
+{"mode":"core","line":"HEAD /api/v1/account/refresh"}
+{"mode":"core","line":"GET /api/board/a%2Fb/article/a/comments","prefix":"//evil.example","params":[["bid","a"]]}
+{"mode":"core","line":"POST /api/v1/account/logout?","route":"/api/v1/account/logout"}
+{"mode":"core","line":"POST /api/v1/board/%3Fx/articles/bottom"}
+{"mode":"core","line":"GET /api/v1/zk/challenge"}
+{"mode":"core","line":"HEAD /api/class/:x/board?//x"}
+{"mode":"core","line":"HEAD /api/board/%zz/articles/bottom%2F","refused":true}
+{"mode":"core","line":"GET /smt-root/statusx?a=/../b"}
+{"mode":"core","line":"OPTIONS /static/keys?%zz","route":"/*path","params":[["path","/static/keys"]]}
+{"mode":"core","line":"HEAD /smt-root/status"}
+{"mode":"core","line":"POST /api/v1/boards/refresh-b?"}
+{"mode":"core","line":"PUT //v1/zk/link-verify"}
+{"mode":"core","line":"GET /api/v1/account/register?a=b","route":"/api/v1/account/register"}
+{"mode":"core","line":"GET /api/v1/zk/smt-root/status?//x","route":"/api/v1/zk/smt-root/status"}
+{"mode":"core","line":"GET /api/cls/%","refused":true}
+{"mode":"core","line":"GET /?","route":"/"}
+{"mode":"core","line":"GET /api/v1/account/..?%zz"}
+{"mode":"core","line":"POST /register?","prefix":"a\\b"}
+{"mode":"core","line":"GET /a//pi/../1"}
+{"mode":"core","line":"POST /user//attemptsetidemail?%zz"}
+{"mode":"core","line":"POST /api/client/register?%zz","route":"/api/client/register"}
+{"mode":"core","line":"GET /api//.account/refresh?%zz"}
+{"mode":"core","line":"POST /user/%00/attemptch"}
+{"mode":"core","line":"PUT /api/v1/boards/autocomplete","prefix":"https://evil.example"}
+{"mode":"core","line":"HEAD /api/v1/x/challenge?//x"}
+{"mode":"core","line":"OPTIONS /api/v1/boards/autocomplete?a=/../b","route":"/*path","params":[["path","/api/v1/boards/autocomplete"]]}
+{"mode":"core","line":"POST /ROBOTS.TXT?%zz"}
+{"mode":"core","line":"GET /.well-known/openid-configuration","route":"/.well-known/openid-configuration"}
+{"mode":"core","line":"GET /api/board//summary?a?b","route":"/api/board/:bid/summary","params":[["bid",""]]}
+{"mode":"core","line":"PUT /.well-known/openid-configuration"}
+{"mode":"core","line":"GET /api/v1/board?//x"}
+{"mode":"core","line":"GET /login","route":"/login"}
+{"mode":"core","line":"GET /api/v1/zk/challenge/popular","route":"/api/v1/zk/challenge/:challenge","params":[["challenge","popular"]]}
+{"mode":"core","line":"PUT /api/v1/?a=/../b"}
+{"mode":"core","line":"GET /api/v1/","route":"/api/v1/"}
+{"mode":"core","line":"GET /api/user/me","route":"/api/user/me"}
+{"mode":"core","line":"GET /x/v1/c/%?%zz","refused":true}
+{"mode":"core","line":"GET /api/v1/board/popular","route":"/api/v1/board/:bid","params":[["bid","popular"]]}
+{"mode":"core","line":"POST /api/v1/board/%3Fx/../bottom"}
+{"mode":"core","line":"GET /api/userx/%zz","refused":true}
+{"mode":"core","line":"OPTIONS /api/board/a+b/articleblocks/*x","route":"/*path","params":[["path","/api/board/a+b/articleblocks/*x"]]}
+{"mode":"core","line":"GET /static/a/b?a=b","prefix":"api/","route":"/static/*filepath","params":[["filepath","/a/b"]]}
+{"mode":"core","line":"POST /API/boards/refresh-white-list?a?b"}
+{"mode":"core","line":"GET /logo192.png","route":"/logo192.png"}
+{"mode":"core","line":"HEAD /a/.pi/oidc/a?"}
+{"mode":"core","line":"GET /api/account/logout/"}
+{"mode":"core","line":"POST /api/account/login?a=b","prefix":".","route":"/api/account/login"}
+{"mode":"core","line":"POST /user/%00/attemptsetidemail?//x"}
+{"mode":"core","line":"GET /logo512.png?%zz","route":"/logo512.png"}
+{"mode":"core","line":"PUT /link-verify","prefix":"a\\b"}
+{"mode":"core","line":"POST /api/boards?%zz"}
+{"mode":"core","line":"GET /assets/a%2Fb","route":"/assets/*filepath","params":[["filepath","/a/b"]]}
+{"mode":"core","line":"GET /challenge/popular?a=b","route":"/challenge/:challenge","params":[["challenge","popular"]]}
+{"mode":"core","line":"HEAD x/lo/../gin?//x","prefix":"/","refused":true}
+{"mode":"core","line":"GET /user/*x/setidemail/?a=b","status":301,"location":"/user/%2Ax/setidemail?a=b","body":"<a href=\"/user/%2Ax/setidemail?a=b\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"POST /api/v1/zk/issuer-cert/status?a=b"}
+{"mode":"core","line":"HEAD /api/v1/boards/autoc//omplete?a=b"}
+{"mode":"core","line":"PUT /logo51/../2.png?%zz","prefix":"/a//b/"}
+{"mode":"core","line":"OPTIONS /api/v1/zk/issuer-cert/status?a=/../b","route":"/*path","params":[["path","/api/v1/zk/issuer-cert/status"]]}
+{"mode":"core","line":"OPTIONS /api/v1/user/%zz","refused":true}
+{"mode":"core","line":"GET /api/v1/account/register","route":"/api/v1/account/register"}
+{"mode":"core","line":"POST /api/boards/../"}
+{"mode":"core","line":"PUT /api/v1/account/attemptregister/../","prefix":"/a//b/"}
+{"mode":"core","line":"POST /logo192.png?"}
+{"mode":"core","line":"PUT /login?%zz"}
+{"mode":"core","line":"OPTIONS /API/account/attemptlogin/","route":"/*path","params":[["path","/API/account/attemptlogin/"]]}
+{"mode":"core","line":"POST /api/account/register?%zz"}
+{"mode":"core","line":"POST /register?"}
+{"mode":"core","line":"POST /api/client/register","route":"/api/client/register"}
+{"mode":"core","line":"GET /api/v1/client/register"}
+{"mode":"core","line":"GET x/api/account/logout?//x","prefix":"/../x","refused":true}
+{"mode":"core","line":"GET /api/v1/x","prefix":"/../x"}
+{"mode":"core","line":"POST /user/%/resetpassword?%zz","refused":true}
+{"mode":"core","line":"GET /?//x","route":"/"}
+{"mode":"core","line":"GET /api/v1/account/attemptregister?a=b"}
+{"mode":"core","line":"GET /xapi/v1/username?a?b"}
+{"mode":"core","line":"PUT /api/board/%E4%B8%AD/arti"}
+{"mode":"core","line":"GET /api/account/login"}
+{"mode":"core","line":"GET /.well-known/openid-configuration","route":"/.well-known/openid-configuration"}
+{"mode":"core","line":"POST x///?a?b","refused":true}
+{"mode":"core","line":"PUT /api/v1/client/register","prefix":"a\\b"}
+{"mode":"core","line":"OPTIONS /rob/ots.txt","route":"/*path","params":[["path","/rob/ots.txt"]]}
+{"mode":"core","line":"PUT /api/user/*x/?"}
+{"mode":"core","line":"HEAD /api/v1/zk/smt-root/status?a=b"}
+{"mode":"core","line":"HEAD /api/?a=/../b"}
+{"mode":"core","line":"GET /api/v1/acco%2Funt/logout"}
+{"mode":"core","line":"PUT x/logo512.png?//x","refused":true}
+{"mode":"core","line":"GET /x?a=b"}
+{"mode":"core","line":"PUT /a/v1/boar?a=/../b"}
+{"mode":"core","line":"POST /favicon.ico?","prefix":"a\\b"}
+{"mode":"core","line":"PUT ../statxic/?//x","refused":true}
+{"mode":"core","line":"GET /api/v?%zz"}
+{"mode":"core","line":"GET /API/v1/cls/./1"}
+{"mode":"core","line":"GET /user/%3Fx/resetp?a=b","params":[["user_id","?x"]]}
+{"mode":"core","line":"POST x/api/x/acc?a=/../b","refused":true}
+{"mode":"core","line":"GET /api/v1/user/%2F/?a?b","params":[["username",""]]}
+{"mode":"core","line":"HEAD /robots.txt","route":"/robots.txt"}
+{"mode":"core","line":"GET /api/account/logout%2F"}
+{"mode":"core","line":"GET /api/v1/cls/1?a?b","route":"/api/v1/cls/:clsid","params":[["clsid","1"]]}
+{"mode":"core","line":"GET /robots.txt","route":"/robots.txt"}
+{"mode":"core","line":"GET /api/v1/username?a?b","route":"/api/v1/username"}
+{"mode":"core","line":"PUT /api/user/%00?a?b"}
+{"mode":"core","line":"GET /api/class/:x/board?//x"}
+{"mode":"core","line":"POST /api/v//1/?a=/../b"}
+{"mode":"core","line":"HEAD /api/v1/use"}
+{"mode":"core","line":"GET /static/a//b","route":"/static/*filepath","params":[["filepath","/a//b"]]}
+{"mode":"core","line":"GET /","route":"/"}
+{"mode":"core","line":"OPTIONS x/api/v1/board/:x","prefix":".","refused":true}
+{"mode":"core","line":"PUT /api/class/%/board?//x","refused":true}
+{"mode":"core","line":"HEAD /api%2F/oidc/a//b"}
+{"mode":"core","line":"GET /user/a///resetpassword","params":[["user_id","a"]]}
+{"mode":"core","line":"PUT /api/client/register?a?b"}
+{"mode":"core","line":"GET /api/v1/board/%2F/summary","params":[["bid",""]]}
+{"mode":"core","line":"POST /api/v1/USER/%x00","refused":true}
+{"mode":"core","line":"GET /api/username","route":"/api/username"}
+{"mode":"core","line":"POST /api/v1/boards/refresh-black-l"}
+{"mode":"core","line":"OPTIONS /user/:x/changeemail","route":"/*path","params":[["path","/user/:x/changeemail"]]}
+{"mode":"core","line":"GET /api/v1/b%6Fards/popular","route":"/api/v1/boards/popular"}
+{"mode":"core","line":"POST /api/v1/account/login?a=/../b","route":"/api/v1/account/login"}
+{"mode":"core","line":"POST /user/%zz/attemptch","refused":true}
+{"mode":"core","line":"GET /user/%E4%","prefix":"/api","refused":true}
+{"mode":"core","line":"HEAD /api/v1/boards/refresh-white-list/"}
+{"mode":"core","line":"POST ////board/%zz/article/1?","refused":true}
+{"mode":"core","line":"HEAD /api/v1%2F/zk/issuer-cert/status/?"}
+{"mode":"core","line":"OPTIONS /api/board/%2F/summary","route":"/*path","params":[["path","/api/board///summary"]]}
+{"mode":"core","line":"PUT /logo192.png"}
+{"mode":"core","line":"GET /link-verify?a=b"}
+{"mode":"core","line":"GET /logo192.pngx","prefix":"https://evil.example"}
+{"mode":"core","line":"PUT /api/o//idc/a%2Fb?a=b"}
+{"mode":"core","line":"HEAD /api/oidc/a%2Fb?a?b"}
+{"mode":"core","line":"POST /api/v1/username"}
+{"mode":"core","line":"GET /api/v1/zk/issuer-cert/status?a?b","route":"/api/v1/zk/issuer-cert/status"}
+{"mode":"core","line":"POST /index.html"}
+{"mode":"core","line":"POST /us?//x"}
+{"mode":"core","line":"POST /api/v1/board//article?a=b","prefix":"/"}
+{"mode":"core","line":"POST /api/board/./articles/bottom/"}
+{"mode":"core","line":"OPTIONS /?%zz","route":"/*path","params":[["path","/"]]}
+{"mode":"core","line":"POST /api/v1/usernamex?a=/../b"}
+{"mode":"core","line":"OPTIONS /assets/keys","route":"/*path","params":[["path","/assets/keys"]]}
+{"mode":"core","line":"GET /ap?//x"}
+{"mode":"core","line":"HEAD /api/boards/refresh-black-list?"}
+{"mode":"core","line":"GET /api/v1/board/a%20b/articleblocks/%E4%B8%AD/","status":301,"location":"/api/v1/board/a%20b/articleblocks/%E4%B8%AD","body":"<a href=\"/api/v1/board/a%20b/articleblocks/%E4%B8%AD\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"GET /api/v1/user/popular","route":"/api/v1/user/:username","params":[["username","popular"]]}
+{"mode":"core","line":"PUT //a%20b?//x"}
+{"mode":"core","line":"GET /api/oidc/a/b","route":"/api/oidc/*path","params":[["path","/a/b"]]}
+{"mode":"core","line":"GET /api/version","route":"/api/version"}
+{"mode":"core","line":"OPTIONS /api/accounxt/refresh?//x","route":"/*path","params":[["path","/api/accounxt/refresh"]]}
+{"mode":"core","line":"POST /x/account/logout//?a?b","prefix":"/a//b/"}
+{"mode":"core","line":"POST /robots.txt"}
+{"mode":"core","line":"POST /logo512.png?a=/../b"}
+{"mode":"core","line":"GET /api/v1/account/attemptlogin?%zz"}
+{"mode":"core","line":"POST /API/client/register"}
+{"mode":"core","line":"GET /userx/%E4%B8%AD?//x"}
+{"mode":"core","line":"POST ../api/v1/board/*x/article/WhoAmI","refused":true}
+{"mode":"core","line":"GET /api/boards/autocomplete","route":"/api/boards/autocomplete"}
+{"mode":"core","line":"GET /api/board"}
+{"mode":"core","line":"OPTIONS x/api/oidc?a=b","refused":true}
+{"mode":"core","line":"POST /api/v1/zk/issuer-cert/status/?%zz"}
+{"mode":"core","line":"POST /index.html?%zz"}
+{"mode":"core","line":"GET /issuer-c/../ert/status"}
+{"mode":"core","line":"GET /api/v1/zk/challenge/WhoAmI?a=b","route":"/api/v1/zk/challenge/:challenge","params":[["challenge","WhoAmI"]]}
+{"mode":"core","line":"GET /api/v1/board/../article/me","route":"/api/v1/board/:bid/article/:aid","params":[["bid",".."],["aid","me"]]}
+{"mode":"core","line":"OPTIONS /x","route":"/*path","params":[["path","/x"]]}
+{"mode":"core","line":"GET /API/account/refresh?"}
+{"mode":"core","line":"PUT /user/me/attemptsetidemail"}
+{"mode":"core","line":"POST /favic/.on.ico"}
+{"mode":"core","line":"POST /api/v1/boards/refresh-white-list"}
+{"mode":"core","line":"POST /assets///"}
+{"mode":"core","line":"OPTIONS /api/cls/a%2Fb","route":"/*path","params":[["path","/api/cls/a/b"]]}
+{"mode":"core","line":"POST /api/v1/zk/smt-root/status?//x"}
+{"mode":"core","line":"GET /?a=/../b","prefix":"a\\b","route":"/"}
+{"mode":"core","line":"HEAD /api/account/login?a=b"}
+{"mode":"core","line":"GET /roxbot?"}
+{"mode":"core","line":"POST /favicon.ico/?//x"}
+{"mode":"core","line":"GET /static/a?//x","route":"/static/*filepath","params":[["filepath","/a"]]}
+{"mode":"core","line":"OPTIONS /api/oidc/..?a=b","route":"/*path","params":[["path","/api/oidc/.."]]}
+{"mode":"core","line":"GET /api/v1/zkx/link-verify/"}
+{"mode":"core","line":"PUT /api/account/register/?"}
+{"mode":"core","line":"OPTIONS /api/v1/account/log?a?b","route":"/*path","params":[["path","/api/v1/account/log"]]}
+{"mode":"core","line":"GET /api/v1/zk/challenge"}
+{"mode":"core","line":"POST /api/boards/popular"}
+{"mode":"core","line":"GET /api/ver?"}
+{"mode":"core","line":"POST /api/v1/acc%6Funt/attemptlogin?","route":"/api/v1/account/attemptlogin"}
+{"mode":"core","line":"OPTIONS /?a=/../b","route":"/*path","params":[["path","/"]]}
+{"mode":"core","line":"POST /api/board/ARTICLES/article/a+b/comments?a=/../b","prefix":"/"}
+{"mode":"core","line":"PUT /api/v1/user/a+b"}
+{"mode":"core","line":"GET /api/boards/refresh-black-list/","status":301,"location":"/api/boards/refresh-black-list","body":"<a href=\"/api/boards/refresh-black-list\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"PUT /api/v1/board/a/articleblocks/%?a=/../b","refused":true}
+{"mode":"core","line":"GET x/manifest.json","refused":true}
+{"mode":"core","line":"GET /api/cls/:x","route":"/api/cls/:clsid","params":[["clsid",":x"]]}
+{"mode":"core","line":"GET /link-verify"}
+{"mode":"core","line":"GET /api/board/a%2Fb/articles/bottom/","params":[["bid","a"]]}
+{"mode":"core","line":"OPTIONS /?","route":"/*path","params":[["path","/"]]}
+{"mode":"core","line":"PUT /api/client/register?a=/../b"}
+{"mode":"core","line":"GET /api/v1/board/a%2Fb/articles/bottom?//x","params":[["bid","a"]]}
+{"mode":"core","line":"PUT /api/v1/board/*x/summary"}
+{"mode":"core","line":"HEAD /api/v1/account/register/"}
+{"mode":"core","line":"GET /api/oidc/a//b","route":"/api/oidc/*path","params":[["path","/a//b"]]}
+{"mode":"core","line":"PUT /api/./v1/client/register"}
+{"mode":"core","line":"GET /api/v1/account/logout?%zz"}
+{"mode":"core","line":"HEAD /logo512.png?a?b","route":"/logo512.png"}
+{"mode":"core","line":"HEAD x/api/x/a%20b/article/%E4%B8%AD/comments","refused":true}
+{"mode":"core","line":"GET /asset-manifest.json?//x","route":"/asset-manifest.json"}
+{"mode":"core","line":"HEAD /api/boards/autocompl/../ete?%zz"}
+{"mode":"core","line":"HEAD /api/v1/board/./artic?%zz"}
+{"mode":"core","line":"GET /logo512.png","route":"/logo512.png"}
+{"mode":"core","line":"POST /api/v1/boards/autocomplete?a?b","prefix":"."}
+{"mode":"core","line":"PUT /api/oidc/../?a?b"}
+{"mode":"core","line":"GET /api/v1/boards%2F","status":301,"location":"/api/v1/boards","body":"<a href=\"/api/v1/boards\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"OPTIONS /./api%2F/board/%E4%B8%AD?%zz","route":"/*path","params":[["path","/./api//board/中"]]}
+{"mode":"core","line":"GET /api/v1/board/.s","route":"/api/v1/board/:bid","params":[["bid",".s"]]}
+{"mode":"core","line":"HEAD /api/v1/user/popular?%zz"}
+{"mode":"core","line":"OPTIONS /api/account/logout?%zz","prefix":"api/","route":"/*path","params":[["path","/api/account/logout"]]}
+{"mode":"core","line":"GET /api/b/.oard//summary?a=b"}
+{"mode":"core","line":"POST /user/*x/setidemail?a?b"}
+{"mode":"core","line":"GET /api/v1/class/a;b/board?"}
+{"mode":"core","line":"PUT /api/class/%3Fx/board?a=/../b"}
+{"mode":"core","line":"POST /api/v1/zk/challenge","route":"/api/v1/zk/challenge"}
+{"mode":"core","line":"POST /favicon.ico?a=/../b"}
+{"mode":"core","line":"OPTIONS /asset-manifest.json","route":"/*path","params":[["path","/asset-manifest.json"]]}
+{"mode":"core","line":"GET /api/v1/board/a/article/:x/comments?a=b","route":"/api/v1/board/:bid/article/:aid/comments","params":[["bid","a"],["aid",":x"]]}
+{"mode":"core","line":"PUT x/favicon%2F.ico?a?b","refused":true}
+{"mode":"core","line":"OPTIONS /?a=b","route":"/*path","params":[["path","/"]]}
+{"mode":"core","line":"OPTIONS /api/v1/user/me?//x","route":"/*path","params":[["path","/api/v1/user/me"]]}
+{"mode":"core","line":"GET /robots.txt?a?b","prefix":"/../x","route":"/robots.txt"}
+{"mode":"core","line":"PUT /?a?b"}
+{"mode":"core","line":"GET /api/v1/account/login/"}
+{"mode":"core","line":"POST /api/v1/BOA?//x"}
+{"mode":"core","line":"OPTIONS /api/v1/boards/popular","route":"/*path","params":[["path","/api/v1/boards/popular"]]}
+{"mode":"core","line":"GET /asset-manifest.json?//x","route":"/asset-manifest.json"}
+{"mode":"core","line":"HEAD /api/v1/cls/a%20b"}
+{"mode":"core","line":"POST /smt-root/status?//x"}
+{"mode":"core","line":"GET /user/WhoAmI?a=/../b","route":"/user/:user_id","params":[["user_id","WhoAmI"]]}
+{"mode":"core","line":"POST /asset-manifest.json"}
+{"mode":"core","line":"POST /api/boards/autocomplete"}
+{"mode":"core","line":"GET /assets/","route":"/assets/*filepath","params":[["filepath","/"]]}
+{"mode":"core","line":"GET /api/b","prefix":"/api"}
+{"mode":"core","line":"POST /api/account/refresh?%zz","route":"/api/account/refresh"}
+{"mode":"core","line":"GET /smt-root/status","route":"/smt-root/status"}
+{"mode":"core","line":"PUT /api/v1/boar?a=/../b"}
+{"mode":"core","line":"GET /?","route":"/"}
+{"mode":"core","line":"POST /"}
+{"mode":"core","line":"GET /user/popular/resetpassword","route":"/user/:user_id/resetpassword","params":[["user_id","popular"]]}
+{"mode":"core","line":"GET /","route":"/"}
+{"mode":"core","line":"PUT /robots.txt"}
+{"mode":"core","line":"PUT /api/v1/client/register/?"}
+{"mode":"core","line":"GET ../api/oidc/..","prefix":".","refused":true}
+{"mode":"core","line":"HEAD /api/v1/cls/%?//x","refused":true}
+{"mode":"core","line":"POST /user/a%2Fb/setidemail/"}
+{"mode":"core","line":"GET /favicon.ico/","status":301,"location":"/favicon.ico","body":"<a href=\"/favicon.ico\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"POST x/user/./change/email?a=/../b","refused":true}
+{"mode":"core","line":"GET /register/?a=b","status":301,"location":"/register?a=b","body":"<a href=\"/register?a=b\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"GET /link/../-verify?"}
+{"mode":"core","line":"HEAD /user/a/changeemail?a=b"}
+{"mode":"core","line":"POST /api/oidc/..//?//x","route":"/api/oidc/*path","params":[["path","/..//"]]}
+{"mode":"core","line":"POST /asset-manifest.json?"}
+{"mode":"core","line":"GET /api/account/attemptlogin?"}
+{"mode":"core","line":"GET /api/v1/boards/popular/","status":301,"location":"/api/v1/boards/popular","body":"<a href=\"/api/v1/boards/popular\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"PUT /api/v?//x"}
+{"mode":"core","line":"GET /api/","route":"/api/"}
+{"mode":"core","line":"POST /api/v1/board//article/%2Fa/comments?"}
+{"mode":"core","line":"OPTIONS /user/a%2Fb?a=/../b","route":"/*path","params":[["path","/user/a/b"]]}
+{"mode":"core","line":"POST /api/v1/boards/refresh-black-list"}
+{"mode":"core","line":"POST /api/board/WhoAmI/articles"}
+{"mode":"core","line":"OPTIONS /favicon.ico?%zz","prefix":".","route":"/*path","params":[["path","/favicon.ico"]]}
+{"mode":"core","line":"GET /api/boards/refresh-white-list?%zz","route":"/api/boards/refresh-white-list"}
+{"mode":"core","line":"HEAD /api/account/attemptregister?a=b","prefix":"https://evil.example"}
+{"mode":"core","line":"POST /user/%E4%B8%AD/resetpassword","prefix":"/a b"}
+{"mode":"core","line":"GET /api/use"}
+{"mode":"core","line":"GET /api/v1/user/%2F/?a=b","prefix":"/../x","params":[["username",""]]}
+{"mode":"core","line":"PUT /api/v1/b%6Fards/popular?%zz"}
+{"mode":"core","line":"OPTIONS /manifest.json?a=/../b","route":"/*path","params":[["path","/manifest.json"]]}
+{"mode":"core","line":"OPTIONS /register?a=b","route":"/*path","params":[["path","/register"]]}
+{"mode":"core","line":"HEAD /issuer-cer?//x"}
+{"mode":"core","line":"GET /link-verify?"}
+{"mode":"core","line":"GET /..?a=b"}
+{"mode":"core","line":"HEAD /api/v1/zk/link-verify","prefix":"/api"}
+{"mode":"core","line":"POST /a?%zz"}
+{"mode":"core","line":"GET /api/v1/board/%3Fx","prefix":"api/","route":"/api/v1/board/:bid","params":[["bid","?x"]]}
+{"mode":"core","line":"POST /favicon.ico?%zz"}
+{"mode":"core","line":"GET /api/board/./articles/bottom","route":"/api/board/:bid/articles/bottom","params":[["bid","."]]}
+{"mode":"core","line":"GET /smt-root/status","route":"/smt-root/status"}
+{"mode":"core","line":"PUT /api/boards/popular"}
+{"mode":"core","line":"POST /user/%00/setidemail"}
+{"mode":"core","line":"GET /api/board/WhoAmI/article/:x/comments","route":"/api/board/:bid/article/:aid/comments","params":[["bid","WhoAmI"],["aid",":x"]]}
+{"mode":"core","line":"GET /api///v1/boards/refresh-black-list"}
+{"mode":"core","line":"OPTIONS /api/v1/version?a?b","route":"/*path","params":[["path","/api/v1/version"]]}
+{"mode":"core","line":"GET /api/c/lient/register"}
+{"mode":"core","line":"GET /api/v1/account/logout/"}
+{"mode":"core","line":"HEAD /api/class/a%20b/board?"}
+{"mode":"core","line":"PUT /"}
+{"mode":"core","line":"GET /api/v1/boards/refresh-white-list","prefix":"/../x","route":"/api/v1/boards/refresh-white-list"}
+{"mode":"core","line":"PUT /api/boards/autocomplete?"}
+{"mode":"core","line":"POST /issu//er-cert/status?a=/../b"}
+{"mode":"core","line":"GET ../api/v1/board/WhoAmI/articles","refused":true}
+{"mode":"core","line":"HEAD /login"}
+{"mode":"core","line":"HEAD /logo192.png","route":"/logo192.png"}
+{"mode":"core","line":"PUT /.well-known/openid-c?a=b"}
+{"mode":"core","line":"PUT /api/v1/bo?//x","prefix":"https://evil.example"}
+{"mode":"core","line":"GET /asset-manifest.json","route":"/asset-manifest.json"}
+{"mode":"core","line":"POST /a?a=/../b"}
+{"mode":"core","line":"PUT /manifest.json?"}
+{"mode":"core","line":"GET ///challenge/a"}
+{"mode":"core","line":"GET /api/account/attemptregister"}
+{"mode":"core","line":"POST /logo512.png?"}
+{"mode":"core","line":"PUT /a/oidc/keys/"}
+{"mode":"core","line":"POST /api/account/register?%zz"}
+{"mode":"core","line":"GET /api/v1/boards/refresh-black-list/","status":301,"location":"/api/v1/boards/refresh-black-list","body":"<a href=\"/api/v1/boards/refresh-black-list\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"POST /link-verify?a?b","route":"/link-verify"}
+{"mode":"core","line":"GET /s"}
+{"mode":"core","line":"PUT /api/v1/?a?b"}
+{"mode":"core","line":"GET /api/v1/board//articles/bottom/","status":301,"location":"/api/v1/board/articles/bottom","body":"<a href=\"/api/v1/board/articles/bottom\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"GET /logo512.png","route":"/logo512.png"}
+{"mode":"core","line":"HEAD /api/v1/client/register?"}
+{"mode":"core","line":"HEAD /api/v1/board/%zz/summary?a=/../b","refused":true}
+{"mode":"core","line":"GET /api/v1/board/.?","route":"/api/v1/board/:bid","params":[["bid","."]]}
+{"mode":"core","line":"GET /api/v1/","route":"/api/v1/"}
+{"mode":"core","line":"OPTIONS /api/v","route":"/*path","params":[["path","/api/v"]]}
+{"mode":"core","line":"OPTIONS /api/v1/?a?b","route":"/*path","params":[["path","/api/v1/"]]}
+{"mode":"core","line":"POST /api/board/./ARTICLEBLOCKS/ARTICLES?%zz"}
+{"mode":"core","line":"PUT /api/v1x/board/a/summary?%zz"}
+{"mode":"core","line":"GET /api/v1/account/attemptregister?"}
+{"mode":"core","line":"GET /api/boards","route":"/api/boards"}
+{"mode":"core","line":"POST /api/boards/refresh-blac/../k-list"}
+{"mode":"core","line":"HEAD /api/board/a%2Fb/articleblocks/ARTICLES/?%zz"}
+{"mode":"core","line":"POST /api/v1/user/a%20b?a=b"}
+{"mode":"core","line":"GET /api/accoun//t/attemptregister?a=/../b","prefix":"/"}
+{"mode":"core","line":"GET /x/boards/refresh-black-list?%zz"}
+{"mode":"core","line":"HEAD /asset-manifest.json/?","status":307,"location":"/asset-manifest.json?"}
+{"mode":"core","line":"GET /api/v1/zk/link-verify?"}
+{"mode":"core","line":"GET /api/boards/popular?%zz","prefix":"/a b","route":"/api/boards/popular"}
+{"mode":"core","line":"PUT /api/v1/zk/challenge?%zz"}
+{"mode":"core","line":"GET /robots.txt","prefix":"/","route":"/robots.txt"}
+{"mode":"core","line":"GET /api/board/%2F/article/*x?a=b","params":[["bid",""]]}
+{"mode":"core","line":"HEAD /k?a?b","prefix":"/api"}
+{"mode":"core","line":"GET /challenge/a%20b?a=/../b","prefix":"https://evil.example","route":"/challenge/:challenge","params":[["challenge","a b"]]}
+{"mode":"core","line":"PUT /api/v1/account/?a=/../b"}
+{"mode":"core","line":"GET /api/v1/username/","status":301,"location":"/api/v1/username","body":"<a href=\"/api/v1/username\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"PUT /assets/a?a=b"}
+{"mode":"core","line":"PUT /api/v?//x"}
+{"mode":"core","line":"GET /chal/a;b?"}
+{"mode":"core","line":"HEAD /api/version/?%zz"}
+{"mode":"core","line":"POST /cha/.llenge"}
+{"mode":"core","line":"GET /","route":"/"}
+{"mode":"core","line":"HEAD //../api/board/%zz/articles/bottom?a?b","refused":true}
+{"mode":"core","line":"POST /manifest.json/?//x"}
+{"mode":"core","line":"POST /logo512/.png?a=b"}
+{"mode":"core","line":"GET /login","route":"/login"}
+{"mode":"core","line":"GET /lo","prefix":"a\\b"}
+{"mode":"core","line":"GET /logo512.png","route":"/logo512.png"}
+{"mode":"core","line":"GET /api/v1/username","route":"/api/v1/username"}
+{"mode":"core","line":"OPTIONS /api/v1/board/WhoAmI/articleblocks/%zz?a?b","refused":true}
+{"mode":"core","line":"PUT /user/1/attemptsetidemail?a=/../b"}
+{"mode":"core","line":"POST /api/../logout?"}
+{"mode":"core","line":"POST /api/v1/username?"}
+{"mode":"core","line":"HEAD /robots.txt","prefix":"//evil.example","route":"/robots.txt"}
+{"mode":"core","line":"PUT /?//x"}
+{"mode":"core","line":"GET /manifest.json/","status":301,"location":"/manifest.json","body":"<a href=\"/manifest.json\">Moved Permanently</a>.\n\n"}
+{"mode":"core","line":"OPTIONS /smt-root/status?a=b","route":"/*path","params":[["path","/smt-root/status"]]}
+{"mode":"core","line":"OPTIONS /api/board/a+b/summary?a=b","route":"/*path","params":[["path","/api/board/a+b/summary"]]}
+{"mode":"core","line":"GET /l/.ogo192.png?a=b"}
+{"mode":"core","line":"GET /api/user?a=b"}
+{"mode":"core","line":"OPTIONS /api/boards/popular/","route":"/*path","params":[["path","/api/boards/popular/"]]}
+{"mode":"core","line":"PUT /user/a%/2Fb/resetpassword","refused":true}
+{"mode":"core","line":"GET /assets/a//b?","route":"/assets/*filepath","params":[["filepath","/a//b"]]}
+{"mode":"core","line":"GET /api/board/../articles/bottom?a?b","route":"/api/board/:bid/articles/bottom","params":[["bid",".."]]}
+{"mode":"core","line":"GET /api/account/attemptregister/?"}
+{"mode":"core","line":"GET /assets/a%2Fb?%zz","route":"/assets/*filepath","params":[["filepath","/a/b"]]}
+{"mode":"core","line":"PUT /api/v1/b?//x","prefix":"/../x"}
+{"mode":"core","line":"GET /user/1/attemptsetidemail","route":"/user/:user_id/attemptsetidemail","params":[["user_id","1"]]}
+{"mode":"core","line":"POST /api/board/me/article/a%20b/comments"}
+{"mode":"core","line":"POST /api/v1/board/%zz/?%zz","refused":true}
+{"mode":"core","line":"OPTIONS /logo","route":"/*path","params":[["path","/logo"]]}
+{"mode":"core","line":"POST /api/username/?a=/../b"}
+{"mode":"core","line":"GET /api/board/%2F/summary?a=/../b","params":[["bid",""]]}
+{"mode":"core","line":"HEAD /.well-known/openid-configuration"}
+{"mode":"core","line":"GET /api/v1/account/?%zz"}
+{"mode":"core","line":"POST /ind/../ex.html?%zz"}
+{"mode":"core","line":"OPTIONS /link-v?//x","route":"/*path","params":[["path","/link-v"]]}
+{"mode":"core","line":"HEAD /api/v1/account/attemptlogin?a=/../b"}
+{"mode":"core","line":"GET /api/boards/refresh-black-li/../st?%zz","prefix":"/../x"}
+{"mode":"core","line":"POST ../static//?a?b","refused":true}
+{"mode":"core","line":"HEAD /smt-root/statu/s?a=/../b"}
+{"mode":"core","line":"PUT /api/v1/boards/autocomplete/?"}
+{"mode":"core","line":"GET /api/boards/autocomplete?%zz","prefix":"a\\b","route":"/api/boards/autocomplete"}
+{"mode":"core","line":"PUT /ap/.i//board/a+b/summary?"}
+{"mode":"core","line":"GET /api/v1/client/register?%zz"}
+{"mode":"core","line":"POST /..//a/user/me"}
+{"mode":"core","line":"OPTIONS /api/board/%E4%B8%AD/article/:x/comments","route":"/*path","params":[["path","/api/board/中/article/:x/comments"]]}
+{"mode":"core","line":"PUT /user/a;b/attemptchangeemail?//x","prefix":"https://evil.example"}
+{"mode":"all guest","line":"POST /api/board%2F/./articleblocks/a;b/?a=/../b","prefix":"/../x"}
+{"mode":"all guest","line":"GET /api/board/.?a=/../b","route":"/api/board/:bid","params":[["bid","."]]}
+{"mode":"all guest","line":"GET /api/board/%E4%B8%AD/article/%zz/comments","refused":true}
+{"mode":"all guest","line":"GET /api/board/a%2Fb/article/a;b/comments","params":[["bid","a"]]}
+{"mode":"all guest","line":"GET /register?%zz","prefix":".","route":"/register"}
+{"mode":"all guest","line":"OPTIONS /user/popular%2F/resetpassword?a=/../b","route":"/*path","params":[["path","/user/popular//resetpassword"]]}
+{"mode":"all guest","line":"OPTIONS .","refused":true}
+{"mode":"all guest","line":"POST /api/board/a;b/summary"}
+{"mode":"all guest","line":"OPTIONS /user/%/setidemail?a=/../b","refused":true}
+{"mode":"all guest","line":"GET /api/board/1/summary/","status":301,"location":"/api/board/1/summary","body":"<a href=\"/api/board/1/summary\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"GET /api/boards/popular","route":"/api/boards/popular"}
+{"mode":"all guest","line":"HEAD /user/1/changeemail?//x"}
+{"mode":"all guest","line":"PUT /api/boa","prefix":"/../x"}
+{"mode":"all guest","line":"GET /user/WhoAmI/resetpassword","route":"/user/:user_id/resetpassword","params":[["user_id","WhoAmI"]]}
+{"mode":"all guest","line":"POST /x/"}
+{"mode":"all guest","line":"GET /api/boards/refresh-white-list","route":"/api/boards/refresh-white-list"}
+{"mode":"all guest","line":"GET ///"}
+{"mode":"all guest","line":"GET /logo512.png","route":"/logo512.png"}
+{"mode":"all guest","line":"GET /api/userid","route":"/api/userid"}
+{"mode":"all guest","line":"POST /robots.txt"}
+{"mode":"all guest","line":"PUT //../?a=/../b"}
+{"mode":"all guest","line":"HEAD /logo192.png?a=b","route":"/logo192.png"}
+{"mode":"all guest","line":"HEAD /api/board/ARTICLES/article/%00"}
+{"mode":"all guest","line":"PUT /?%zz"}
+{"mode":"all guest","line":"GET /api/board/%2F/articles/bottom/?a=/../b","params":[["bid",""]]}
+{"mode":"all guest","line":"GET /user/WhoAmI/attemptchangeemail?a?b","prefix":".","route":"/user/:user_id/attemptchangeemail","params":[["user_id","WhoAmI"]]}
+{"mode":"all guest","line":"PUT /axpi/userid?%zz"}
+{"mode":"all guest","line":"PUT /user/me/attemptch?","prefix":"."}
+{"mode":"all guest","line":"POST /api/board/me/articles/bottom"}
+{"mode":"all guest","line":"POST /favicon.ico?a?b"}
+{"mode":"all guest","line":"HEAD /api/"}
+{"mode":"all guest","line":"GET /user/a%2Fb?a=/../b","params":[["user_id","a"]]}
+{"mode":"all guest","line":"GET /logo192.png?//x","route":"/logo192.png"}
+{"mode":"all guest","line":"GET /asset-manifest.json?%zz","route":"/asset-manifest.json"}
+{"mode":"all guest","line":"PUT /user/a;b/resetpassword?a?b"}
+{"mode":"all guest","line":"GET /static/","route":"/static/*filepath","params":[["filepath","/"]]}
+{"mode":"all guest","line":"PUT /manifest.json?a=/../b"}
+{"mode":"all guest","line":"GET /favicon.ico?a=b","route":"/favicon.ico"}
+{"mode":"all guest","line":"GET /api/board/a%20b/summary%2F","status":301,"location":"/api/board/a%20b/summary","body":"<a href=\"/api/board/a%20b/summary\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"POST /register?//x"}
+{"mode":"all guest","line":"GET /user/%3Fx/resetp/assword","params":[["user_id","?x"]]}
+{"mode":"all guest","line":"GET /user/%?","refused":true}
+{"mode":"all guest","line":"GET /","route":"/"}
+{"mode":"all guest","line":"GET /asset-manifest.json?a=b","route":"/asset-manifest.json"}
+{"mode":"all guest","line":"GET /api/userid?","route":"/api/userid"}
+{"mode":"all guest","line":"HEAD %2F/favicon.ico","refused":true}
+{"mode":"all guest","line":"GET /api/version","prefix":"//evil.example","route":"/api/version"}
+{"mode":"all guest","line":"GET /user/%00/setidemail","route":"/user/:user_id/setidemail","params":[["user_id","\u0000"]]}
+{"mode":"all guest","line":"GET /api/boards/refresh-white-list/","status":301,"location":"/api/boards/refresh-white-list","body":"<a href=\"/api/boards/refresh-white-list\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"HEAD /static/..?//x","route":"/static/*filepath","params":[["filepath","/.."]]}
+{"mode":"all guest","line":"GET /api/boards/refresh-white-list","route":"/api/boards/refresh-white-list"}
+{"mode":"all guest","line":"PUT /user/a%2Fb?a=b"}
+{"mode":"all guest","line":"GET /logo192.png","route":"/logo192.png"}
+{"mode":"all guest","line":"GET /api/userid?%zz","route":"/api/userid"}
+{"mode":"all guest","line":"OPTIONS /api/..","route":"/*path","params":[["path","/api/.."]]}
+{"mode":"all guest","line":"OPTIONS /robots.txt","prefix":".","route":"/*path","params":[["path","/robots.txt"]]}
+{"mode":"all guest","line":"PUT /register?"}
+{"mode":"all guest","line":"OPTIONS /user/ARTICLES/changeemail","prefix":"https://evil.example","route":"/*path","params":[["path","/user/ARTICLES/changeemail"]]}
+{"mode":"all guest","line":"HEAD /favicon.ico/","status":307,"location":"/favicon.ico"}
+{"mode":"all guest","line":"POST /api/board/%3Fx"}
+{"mode":"all guest","line":"GET /x?//x"}
+{"mode":"all guest","line":"POST ../api/board/%00/articles/bottom?%zz","refused":true}
+{"mode":"all guest","line":"GET /user/:x/resetpassword?a=b","route":"/user/:user_id/resetpassword","params":[["user_id",":x"]]}
+{"mode":"all guest","line":"GET /assets//?a?b","route":"/assets/*filepath","params":[["filepath","//"]]}
+{"mode":"all guest","line":"POST /..//static/a//b?a=b","prefix":"a\\b"}
+{"mode":"all guest","line":"POST /register?%zz"}
+{"mode":"all guest","line":"GET /api/version?%zz","route":"/api/version"}
+{"mode":"all guest","line":"GET /api/boards/popular?a=/../b","route":"/api/boards/popular"}
+{"mode":"all guest","line":"OPTIONS /manifest.json?a?b","route":"/*path","params":[["path","/manifest.json"]]}
+{"mode":"all guest","line":"GET /assets/","route":"/assets/*filepath","params":[["filepath","/"]]}
+{"mode":"all guest","line":"HEAD /api/boards/popular"}
+{"mode":"all guest","line":"POST /api/bo"}
+{"mode":"all guest","line":"POST /favicon.ico"}
+{"mode":"all guest","line":"POST /login/?//x"}
+{"mode":"all guest","line":"HEAD /user/%3Fx/resetpassword"}
+{"mode":"all guest","line":"POST /logo192.png?a?b"}
+{"mode":"all guest","line":"OPTIONS /l?//x","route":"/*path","params":[["path","/l"]]}
+{"mode":"all guest","line":"POST /user/./changeemail/?a=/../b"}
+{"mode":"all guest","line":"OPTIONS /api/boards/refresh-white-list","route":"/*path","params":[["path","/api/boards/refresh-white-list"]]}
+{"mode":"all guest","line":"GET /asset-manifest.json/","status":301,"location":"/asset-manifest.json","body":"<a href=\"/asset-manifest.json\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"GET /assets/a%2Fb?%zz","route":"/assets/*filepath","params":[["filepath","/a/b"]]}
+{"mode":"all guest","line":"GET /api/user//id?%zz"}
+{"mode":"all guest","line":"POST /assets/?//x"}
+{"mode":"all guest","line":"GET /user/WhoAmI/attemptchangeemail","route":"/user/:user_id/attemptchangeemail","params":[["user_id","WhoAmI"]]}
+{"mode":"all guest","line":"HEAD /index.html/?//x"}
+{"mode":"all guest","line":"POST /static/a%2Fb?a?b"}
+{"mode":"all guest","line":"GET /asset-manifest.json?a=/../b","route":"/asset-manifest.json"}
+{"mode":"all guest","line":"POST %2F/api/board/1/article/./?a=b","refused":true}
+{"mode":"all guest","line":"OPTIONS /asset-manifest.json?%zz","route":"/*path","params":[["path","/asset-manifest.json"]]}
+{"mode":"all guest","line":"GET /user/./rexsetpassword?a?b","params":[["user_id","."]]}
+{"mode":"all guest","line":"GET /l%6Fgo512.png?","route":"/logo512.png"}
+{"mode":"all guest","line":"POST /..?a=b"}
+{"mode":"all guest","line":"GET /user/%00/setidemail?a=/../b","route":"/user/:user_id/setidemail","params":[["user_id","\u0000"]]}
+{"mode":"all guest","line":"POST /r"}
+{"mode":"all guest","line":"GET /api/board/popular/article/%E4%B8%AD?a?b","route":"/api/board/:bid/article/:aid","params":[["bid","popular"],["aid","中"]]}
+{"mode":"all guest","line":"POST ../static/..?a=/../b","refused":true}
+{"mode":"all guest","line":"POST /static/a/"}
+{"mode":"all guest","line":"GET /asset-manifest.json","route":"/asset-manifest.json"}
+{"mode":"all guest","line":"POST /x"}
+{"mode":"all guest","line":"GET /user/%3Fx/CHANGEEMAIL","params":[["user_id","?x"]]}
+{"mode":"all guest","line":"GET /logo512.png","route":"/logo512.png"}
+{"mode":"all guest","line":"GET /api/board/a/articles/","status":301,"location":"/api/board/a/articles","body":"<a href=\"/api/board/a/articles\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"HEAD /user/a%2Fb/resetpassword/","prefix":"a\\b"}
+{"mode":"all guest","line":"PUT /api/","prefix":"/../x"}
+{"mode":"all guest","line":"OPTIONS /api/version","route":"/*path","params":[["path","/api/version"]]}
+{"mode":"all guest","line":"POST /api/board/:x"}
+{"mode":"all guest","line":"PUT /favicon.ico?a=/../b"}
+{"mode":"all guest","line":"GET /user/a%2Fb/attemptsetidemail","params":[["user_id","a"]]}
+{"mode":"all guest","line":"GET /api/boards/popularx?"}
+{"mode":"all guest","line":"GET /user/%2F/attemptsetidemail?a=b","params":[["user_id",""]]}
+{"mode":"all guest","line":"POST /api/boards/po/../pular?a=/../b"}
+{"mode":"all guest","line":"GET /u%2Fser/%/attemptchangeemail","refused":true}
+{"mode":"all guest","line":"POST /robots.txt"}
+{"mode":"all guest","line":"GET /api/version?","route":"/api/version"}
+{"mode":"all guest","line":"GET /ass/../et-manifest.json?","prefix":"."}
+{"mode":"all guest","line":"GET /api/userid/?%zz","status":301,"location":"/api/userid?%zz","body":"<a href=\"/api/userid?%zz\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"GET /robots.txt","route":"/robots.txt"}
+{"mode":"all guest","line":"HEAD /api/board/%2F/articles?"}
+{"mode":"all guest","line":"POST /logo192.png"}
+{"mode":"all guest","line":"GET /static/a/b?%zz","route":"/static/*filepath","params":[["filepath","/a/b"]]}
+{"mode":"all guest","line":"GET /user/a;b?","prefix":"/../x","route":"/user/:user_id","params":[["user_id","a;b"]]}
+{"mode":"all guest","line":"GET /index.html","prefix":"api/","route":"/index.html"}
+{"mode":"all guest","line":"HEAD /logo192.png?//x","route":"/logo192.png"}
+{"mode":"all guest","line":"PUT /api/board/a%20b/article/%/comments/","refused":true}
+{"mode":"all guest","line":"POST /asset-manifest.json?//x"}
+{"mode":"all guest","line":"HEAD /"}
+{"mode":"all guest","line":"POST /logo512.png?a=/../b","prefix":"https://evil.example"}
+{"mode":"all guest","line":"POST /api/use/?%zz"}
+{"mode":"all guest","line":"GET /api/board/%2F?a=/../b","status":301,"location":"/api/board/?a=/../b","body":"<a href=\"/api/board/?a=/../b\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"GET /mani?"}
+{"mode":"all guest","line":"GET /favicon.ico/?","status":301,"location":"/favicon.ico?","body":"<a href=\"/favicon.ico?\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"POST /api/boards/popular"}
+{"mode":"all guest","line":"GET /manifest.json","route":"/manifest.json"}
+{"mode":"all guest","line":"GET /logo512.png?","route":"/logo512.png"}
+{"mode":"all guest","line":"HEAD /api/board/%3Fx/articles/bottom"}
+{"mode":"all guest","line":"GET /api/userid","route":"/api/userid"}
+{"mode":"all guest","line":"POST /regis?a?b"}
+{"mode":"all guest","line":"GET /user/%00/changeemail/?a?b","prefix":"a\\b","status":301,"location":"ab/user/%00/ab/user/%00/changeemail?a?b","body":"<a href=\"ab/user/%00/ab/user/%00/changeemail?a?b\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"PUT /logo512.png/"}
+{"mode":"all guest","line":"HEAD /asse/.ts/keys?a=b"}
+{"mode":"all guest","line":"PUT /api/us/.erid?//x","prefix":"a\\b"}
+{"mode":"all guest","line":"PUT /login?a?b","prefix":"https://evil.example"}
+{"mode":"all guest","line":"OPTIONS /logo192.png%2F?a=b","route":"/*path","params":[["path","/logo192.png/"]]}
+{"mode":"all guest","line":"PUT /api//"}
+{"mode":"all guest","line":"PUT ../static/a%2Fb","prefix":"/api","refused":true}
+{"mode":"all guest","line":"HEAD /static/a%2Fb","route":"/static/*filepath","params":[["filepath","/a/b"]]}
+{"mode":"all guest","line":"GET /asset-manifest.json","route":"/asset-manifest.json"}
+{"mode":"all guest","line":"GET /favicon.ico","route":"/favicon.ico"}
+{"mode":"all guest","line":"PUT /api/boards/REFRESH-WHITE-LIST"}
+{"mode":"all guest","line":"GET /api/board/%00/su/.mmary","params":[["bid","\u0000"]]}
+{"mode":"all guest","line":"POST /assets/.."}
+{"mode":"all guest","line":"OPTIONS /user/*x/changeemail?","route":"/*path","params":[["path","/user/*x/changeemail"]]}
+{"mode":"all guest","line":"GET /api/board/../summ//ary","params":[["bid",".."]]}
+{"mode":"all guest","line":"GET /api/board/a;b","route":"/api/board/:bid","params":[["bid","a;b"]]}
+{"mode":"all guest","line":"OPTIONS /user/./rese?","route":"/*path","params":[["path","/user/./rese"]]}
+{"mode":"all guest","line":"GET /asset-manifest.json?","route":"/asset-manifest.json"}
+{"mode":"all guest","line":"OPTIONS /user/a%20b/attemptsetidemail/?%zz","route":"/*path","params":[["path","/user/a b/attemptsetidemail/"]]}
+{"mode":"all guest","line":"OPTIONS /..","route":"/*path","params":[["path","/.."]]}
+{"mode":"all guest","line":"GET /logo192.png?a=/../b","route":"/logo192.png"}
+{"mode":"all guest","line":"GET /favicon.ico","route":"/favicon.ico"}
+{"mode":"all guest","line":"GET /logo512.png","route":"/logo512.png"}
+{"mode":"all guest","line":"POST /favicon.ico"}
+{"mode":"all guest","line":"GET /logo192.png","route":"/logo192.png"}
+{"mode":"all guest","line":"POST /api/board/a%20b?"}
+{"mode":"all guest","line":"GET /login?%zz","route":"/login"}
+{"mode":"all guest","line":"GET /api/?//x","prefix":"https://evil.example","route":"/api/"}
+{"mode":"all guest","line":"HEAD /api/board/./article/WhoA%2FmI/comments?//x"}
+{"mode":"all guest","line":"GET /static/a%2Fb?a?b","route":"/static/*filepath","params":[["filepath","/a/b"]]}
+{"mode":"all guest","line":"POST /api/board/*x/summary"}
+{"mode":"all guest","line":"HEAD /robots.txt/","status":307,"location":"/robots.txt"}
+{"mode":"all guest","line":"GET /static/a/b?//x","route":"/static/*filepath","params":[["filepath","/a/b"]]}
+{"mode":"all guest","line":"OPTIONS /logo192.png","route":"/*path","params":[["path","/logo192.png"]]}
+{"mode":"all guest","line":"POST /xlogo192.png?a?b"}
+{"mode":"all guest","line":"GET /logo192.png?","route":"/logo192.png"}
+{"mode":"all guest","line":"GET /api/board/../articles/?a?b","status":301,"location":"/api/articles?a?b","body":"<a href=\"/api/articles?a?b\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"GET ../api%2F/board/ARTIC/../LES/article/%2F/comments","refused":true}
+{"mode":"all guest","line":"POST /api/?a=b"}
+{"mode":"all guest","line":"OPTIONS /favicon.ico?//x","route":"/*path","params":[["path","/favicon.ico"]]}
+{"mode":"all guest","line":"GET /api/boards%2F/popu"}
+{"mode":"all guest","line":"GET x/api/boards/refresh-white-list","prefix":"//evil.example","refused":true}
+{"mode":"all guest","line":"GET /user/../attemptsetidemail/?a?b","status":301,"location":"/attemptsetidemail?a?b","body":"<a href=\"/attemptsetidemail?a?b\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"GET /lo?a=/../b"}
+{"mode":"all guest","line":"POST /static/a/?%zz"}
+{"mode":"all guest","line":"OPTIONS /api/xUSERID?","route":"/*path","params":[["path","/api/xUSERID"]]}
+{"mode":"all guest","line":"GET /api//","status":301,"location":"/api/","body":"<a href=\"/api/\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"OPTIONS /api/box/%/articles/bottom","prefix":"/a//b/","refused":true}
+{"mode":"all guest","line":"POST /robots./.txt%2F"}
+{"mode":"all guest","line":"HEAD /logo192.png","route":"/logo192.png"}
+{"mode":"all guest","line":"OPTIONS /api/version","route":"/*path","params":[["path","/api/version"]]}
+{"mode":"all guest","line":"GET /manifest.json?","prefix":".","route":"/manifest.json"}
+{"mode":"all guest","line":"GET /api/boards/refresh-white-list?a=/../b","route":"/api/boards/refresh-white-list"}
+{"mode":"all guest","line":"PUT /in?a=b"}
+{"mode":"all guest","line":"GET /static/a","route":"/static/*filepath","params":[["filepath","/a"]]}
+{"mode":"all guest","line":"POST /manifest.json?//x"}
+{"mode":"all guest","line":"GET //%00/rese/../tpassword"}
+{"mode":"all guest","line":"GET /apix/board/1/x?//x"}
+{"mode":"all guest","line":"PUT /a%2Fb"}
+{"mode":"all guest","line":"GET /logo512.p/../ng"}
+{"mode":"all guest","line":"PUT /api//../boards/refresh-white-list?a?b"}
+{"mode":"all guest","line":"POST /user/1"}
+{"mode":"all guest","line":"GET /api/boards/refresh-white-list?a?b","route":"/api/boards/refresh-white-list"}
+{"mode":"all guest","line":"PUT /l%6Fgin?a=/../b"}
+{"mode":"all guest","line":"POST /api/board/*x/article/%3Fx?%zz","prefix":"api/"}
+{"mode":"all guest","line":"PUT /api/"}
+{"mode":"all guest","line":"GET /user/"}
+{"mode":"all guest","line":"PUT /logo19%2F2.png"}
+{"mode":"all guest","line":"HEAD x/USER/popular/resetpassword?a?b","refused":true}
+{"mode":"all guest","line":"POST /logo192.png?a?b"}
+{"mode":"all guest","line":"POST /api/userid?a?b"}
+{"mode":"all guest","line":"GET /robots.txt/","status":301,"location":"/robots.txt","body":"<a href=\"/robots.txt\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"GET /api/board/popular/article/a%2Fb/comments?a=b","prefix":"/","params":[["bid","popular"],["aid","a"]]}
+{"mode":"all guest","line":"GET /api/board/:x/articles/bottom?a=/../b","route":"/api/board/:bid/articles/bottom","params":[["bid",":x"]]}
+{"mode":"all guest","line":"POST /a//b"}
+{"mode":"all guest","line":"GET /user/a/setidemail?a=/../b","prefix":"https://evil.example","route":"/user/:user_id/setidemail","params":[["user_id","a"]]}
+{"mode":"all guest","line":"HEAD /api/version/?"}
+{"mode":"all guest","line":"GET /manifest.json?a?b","route":"/manifest.json"}
+{"mode":"all guest","line":"GET //../"}
+{"mode":"all guest","line":"GET /assets/a//b/","route":"/assets/*filepath","params":[["filepath","/a//b/"]]}
+{"mode":"all guest","line":"GET /assets/a","route":"/assets/*filepath","params":[["filepath","/a"]]}
+{"mode":"all guest","line":"GET /static/a","route":"/static/*filepath","params":[["filepath","/a"]]}
+{"mode":"all guest","line":"PUT /api/board/%","refused":true}
+{"mode":"all guest","line":"GET /logo512.png?a=/../b","route":"/logo512.png"}
+{"mode":"all guest","line":"HEAD /api/boards/refresh-black-list?a=/../b"}
+{"mode":"all guest","line":"GET /static//?a?b","route":"/static/*filepath","params":[["filepath","//"]]}
+{"mode":"all guest","line":"PUT /..?"}
+{"mode":"all guest","line":"HEAD /favicon.ico?a?b","route":"/favicon.ico"}
+{"mode":"all guest","line":"PUT /../userid/../?a=/../b","prefix":"."}
+{"mode":"all guest","line":"GET /robots.txt","route":"/robots.txt"}
+{"mode":"all guest","line":"PUT /user/a%20b/attemptsetidemail"}
+{"mode":"all guest","line":"HEAD /api/board/%3Fx/article/WhoAmI/comments?a=/../b","prefix":"a\\b"}
+{"mode":"all guest","line":"PUT /static/a/b?%zz"}
+{"mode":"all guest","line":"GET /login?//x","prefix":"api/","route":"/login"}
+{"mode":"all guest","line":"OPTIONS /manifexst.json","route":"/*path","params":[["path","/manifexst.json"]]}
+{"mode":"all guest","line":"GET /api/board/a%2Fb/articles/","params":[["bid","a"]]}
+{"mode":"all guest","line":"GET /user/%/%2Fchangeemail?","refused":true}
+{"mode":"all guest","line":"HEAD /api/boards/popular/"}
+{"mode":"all guest","line":"GET /assets/../?%zz","prefix":"https://evil.example","route":"/assets/*filepath","params":[["filepath","/../"]]}
+{"mode":"all guest","line":"GET //?a=b","status":301,"location":"/?a=b","body":"<a href=\"/?a=b\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"OPTIONS /login","route":"/*path","params":[["path","/login"]]}
+{"mode":"all guest","line":"POST /user/a+b/attemptchangeemail?%zz"}
+{"mode":"all guest","line":"GET /MANIFEST.JSON"}
+{"mode":"all guest","line":"OPTIONS /index.ht%2Fml","route":"/*path","params":[["path","/index.ht/ml"]]}
+{"mode":"all guest","line":"PUT /api/board/popular/article/1"}
+{"mode":"all guest","line":"HEAD /api/b/.oard/%zz?a=/../b","refused":true}
+{"mode":"all guest","line":"GET /user/./setidemail","prefix":"api/","route":"/user/:user_id/setidemail","params":[["user_id","."]]}
+{"mode":"all guest","line":"OPTIONS /manifest.json?%zz","route":"/*path","params":[["path","/manifest.json"]]}
+{"mode":"all guest","line":"PUT /user/a%2Fb/attemptsetidemail"}
+{"mode":"all guest","line":"POST /"}
+{"mode":"all guest","line":"OPTIONS /robots.txt?a=b","route":"/*path","params":[["path","/robots.txt"]]}
+{"mode":"all guest","line":"GET %2F/user/:x/setidemail/?%zz","refused":true}
+{"mode":"all guest","line":"GET x/favicon.icox?","refused":true}
+{"mode":"all guest","line":"POST /logo19%2F2.png"}
+{"mode":"all guest","line":"OPTIONS x/x/%3Fx/changeemail?a?b","refused":true}
+{"mode":"all guest","line":"GET /logo192.png/","status":301,"location":"/logo192.png","body":"<a href=\"/logo192.png\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"POST /api/boards/refresh-white-list?a=b"}
+{"mode":"all guest","line":"POST /api/board/%E4%B8%AD/article/a+b/comments/?"}
+{"mode":"all guest","line":"OPTIONS /favicon.ico?a=b","route":"/*path","params":[["path","/favicon.ico"]]}
+{"mode":"all guest","line":"POST /user//resetpassword"}
+{"mode":"all guest","line":"GET /asset-manifest.json/?%zz","status":301,"location":"/asset-manifest.json?%zz","body":"<a href=\"/asset-manifest.json?%zz\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"GET /login?//x","route":"/login"}
+{"mode":"all guest","line":"POST /apix/BOARD/*x/summary?"}
+{"mode":"all guest","line":"HEAD /manifest.json/","status":307,"location":"/manifest.json"}
+{"mode":"all guest","line":"POST /manifest.json?a?b"}
+{"mode":"all guest","line":"POST /user/a%20b?a=/../b"}
+{"mode":"all guest","line":"OPTIONS /favicon.ico?a=b","route":"/*path","params":[["path","/favicon.ico"]]}
+{"mode":"all guest","line":"OPTIONS /as","route":"/*path","params":[["path","/as"]]}
+{"mode":"all guest","line":"POST /as/.sets/a%2Fb"}
+{"mode":"all guest","line":"GET /favicon.ico?a?b","prefix":".","route":"/favicon.ico"}
+{"mode":"all guest","line":"POST /?"}
+{"mode":"all guest","line":"POST /api/board/popular/summary"}
+{"mode":"all guest","line":"GET /api/boards/refresh-white-list?//x","route":"/api/boards/refresh-white-list"}
+{"mode":"all guest","line":"GET /api/userid","route":"/api/userid"}
+{"mode":"all guest","line":"GET /api/userid","route":"/api/userid"}
+{"mode":"all guest","line":"GET /user/a;b/resetpassword","route":"/user/:user_id/resetpassword","params":[["user_id","a;b"]]}
+{"mode":"all guest","line":"OPTIONS /api/board/%2F/articles/bottom","route":"/*path","params":[["path","/api/board///articles/bottom"]]}
+{"mode":"all guest","line":"GET /asset-manifest.json?a?b","route":"/asset-manifest.json"}
+{"mode":"all guest","line":"HEAD /logo512.png/","status":307,"location":"/logo512.png"}
+{"mode":"all guest","line":"POST /favicon.ico?"}
+{"mode":"all guest","line":"GET /static/..?a?b","route":"/static/*filepath","params":[["filepath","/.."]]}
+{"mode":"all guest","line":"GET /robots.txt?a?b","prefix":"/api","route":"/robots.txt"}
+{"mode":"all guest","line":"GET /a/board/:x/articlebl%6Fcks/a;b"}
+{"mode":"all guest","line":"GET /re?","prefix":"/../x"}
+{"mode":"all guest","line":"OPTIONS /register?//x","route":"/*path","params":[["path","/register"]]}
+{"mode":"all guest","line":"GET /assets/a//b","route":"/assets/*filepath","params":[["filepath","/a//b"]]}
+{"mode":"all guest","line":"POST /api/?//x"}
+{"mode":"all guest","line":"HEAD /robots.txt/?a=/../b","status":307,"location":"/robots.txt?a=/../b"}
+{"mode":"all guest","line":"HEAD /logo192.p%2Fng"}
+{"mode":"all guest","line":"GET /manifest.json?a=/../b","route":"/manifest.json"}
+{"mode":"all guest","line":"PUT /api/board/.?a=/../b"}
+{"mode":"all guest","line":"GET /asset-manifest.json?a?b","route":"/asset-manifest.json"}
+{"mode":"all guest","line":"GET /user/../resetpassword","prefix":"/a//b/","route":"/user/:user_id/resetpassword","params":[["user_id",".."]]}
+{"mode":"all guest","line":"HEAD /login"}
+{"mode":"all guest","line":"PUT /reg?a=/../b"}
+{"mode":"all guest","line":"HEAD /index.html?a=/../b"}
+{"mode":"all guest","line":"HEAD //","prefix":"/../x"}
+{"mode":"all guest","line":"OPTIONS /api/boards/refresh-black-list?a=/../b","route":"/*path","params":[["path","/api/boards/refresh-black-list"]]}
+{"mode":"all guest","line":"GET /api/boar?"}
+{"mode":"all guest","line":"HEAD /robots.txt","route":"/robots.txt"}
+{"mode":"all guest","line":"GET /?a=b","route":"/"}
+{"mode":"all guest","line":"PUT /logo512.png/","prefix":"https://evil.example"}
+{"mode":"all guest","line":"HEAD ///a/article/ARTICLES"}
+{"mode":"all guest","line":"POST /favicon//.ico?a=b"}
+{"mode":"all guest","line":"GET /logo512.png?a?b","route":"/logo512.png"}
+{"mode":"all guest","line":"PUT /api/board/./summary","prefix":"/a//b/"}
+{"mode":"all guest","line":"GET /user/%/..//setidemail","prefix":".","refused":true}
+{"mode":"all guest","line":"HEAD /assets/a%2Fb/?a=/../b","route":"/assets/*filepath","params":[["filepath","/a/b/"]]}
+{"mode":"all guest","line":"PUT /user/:x/setidemail?a=b","prefix":"/../x"}
+{"mode":"all guest","line":"GET /api/board/%/summary","prefix":"/../x","refused":true}
+{"mode":"all guest","line":"GET /?a=/../b","route":"/"}
+{"mode":"all guest","line":"PUT /manifest.json?a?b"}
+{"mode":"all guest","line":"GET /api?a?b","status":301,"location":"/api/?a?b","body":"<a href=\"/api/?a?b\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"GET /x/a/"}
+{"mode":"all guest","line":"OPTIONS /static/","prefix":"/a//b/","route":"/*path","params":[["path","/static/"]]}
+{"mode":"all guest","line":"POST /login"}
+{"mode":"all guest","line":"PUT /f/avicon.ico?a?b"}
+{"mode":"all guest","line":"GET //?%zz","status":301,"location":"/?%zz","body":"<a href=\"/?%zz\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"PUT /logo192.png?a?b","prefix":"/api"}
+{"mode":"all guest","line":"PUT /user/a;b/changeemail?a=b"}
+{"mode":"all guest","line":"GET /api/version","route":"/api/version"}
+{"mode":"all guest","line":"GET /api/board/x%zz/article/%zz","refused":true}
+{"mode":"all guest","line":"GET /assets/a/","route":"/assets/*filepath","params":[["filepath","/a/"]]}
+{"mode":"all guest","line":"OPTIONS /?","route":"/*path","params":[["path","/"]]}
+{"mode":"all guest","line":"PUT /a%2Fb?a=b"}
+{"mode":"all guest","line":"PUT /api/version?a=b"}
+{"mode":"all guest","line":"HEAD /login?a=b"}
+{"mode":"all guest","line":"OPTIONS /logo192.png","route":"/*path","params":[["path","/logo192.png"]]}
+{"mode":"all guest","line":"POST /api/userid?","prefix":"/../x"}
+{"mode":"all guest","line":"HEAD /user/%zz/attemptchangeemail","prefix":"/","refused":true}
+{"mode":"all guest","line":"GET /api/boards/refresh-white-list?a?b","route":"/api/boards/refresh-white-list"}
+{"mode":"all guest","line":"GET /user/me/ch/.angeemail","prefix":"/api","params":[["user_id","me"]]}
+{"mode":"all guest","line":"PUT /logo512.png"}
+{"mode":"all guest","line":"OPTIONS /api","prefix":"/../x","route":"/*path","params":[["path","/api"]]}
+{"mode":"all guest","line":"GET /static/..//?%zz","route":"/static/*filepath","params":[["filepath","/..//"]]}
+{"mode":"all guest","line":"POST /index.html?%zz"}
+{"mode":"all guest","line":"GET /api/board/a%20b/article/a;b","prefix":"https://evil.example","route":"/api/board/:bid/article/:aid","params":[["bid","a b"],["aid","a;b"]]}
+{"mode":"all guest","line":"POST /api/boa/refresh-black-list"}
+{"mode":"all guest","line":"PUT /index.html/?a=b"}
+{"mode":"all guest","line":"OPTIONS /index.html?","route":"/*path","params":[["path","/index.html"]]}
+{"mode":"all guest","line":"GET /asset-manifest.json?//x","route":"/asset-manifest.json"}
+{"mode":"all guest","line":"OPTIONS /user/a/changeemail%2F?a=b","prefix":"/","route":"/*path","params":[["path","/user/a/changeemail/"]]}
+{"mode":"all guest","line":"GET /..?"}
+{"mode":"all guest","line":"GET /x/boards/refresh-white-list"}
+{"mode":"all guest","line":"POST /api/board/a%2Fb/","prefix":"https://evil.example"}
+{"mode":"all guest","line":"HEAD ../api/board/./xarticle/%3Fx","refused":true}
+{"mode":"all guest","line":"GET /api/userid","prefix":"/","route":"/api/userid"}
+{"mode":"all guest","line":"GET /api/boards/refresh-black-list","route":"/api/boards/refresh-black-list"}
+{"mode":"all guest","line":"POST /favico/n.ico"}
+{"mode":"all guest","line":"PUT /user/me/changeemail"}
+{"mode":"all guest","line":"GET /user/./..?a?b","params":[["user_id","."]]}
+{"mode":"all guest","line":"GET /robots.txt?%zz","route":"/robots.txt"}
+{"mode":"all guest","line":"GET /robots.txt?//x","route":"/robots.txt"}
+{"mode":"all guest","line":"POST /assets%2F//?//x","prefix":"."}
+{"mode":"all guest","line":"GET /api/b"}
+{"mode":"all guest","line":"GET %2F/user/%zz/changeemail","refused":true}
+{"mode":"all guest","line":"GET /api/x/1/articl/e/..?"}
+{"mode":"all guest","line":"PUT /user/ARTICLES/chan//geemail?"}
+{"mode":"all guest","line":"OPTIONS /favicon.ic%2Fo?a=/../b","route":"/*path","params":[["path","/favicon.ic/o"]]}
+{"mode":"all guest","line":"POST /static/a%2//Fb?//x","refused":true}
+{"mode":"all guest","line":"GET /register?a=b","prefix":"/../x","route":"/register"}
+{"mode":"all guest","line":"GET /user/a/attemptsetidemail","route":"/user/:user_id/attemptsetidemail","params":[["user_id","a"]]}
+{"mode":"all guest","line":"GET x/a%2Fb?a=/../b","refused":true}
+{"mode":"all guest","line":"GET /logo512.png/","status":301,"location":"/logo512.png","body":"<a href=\"/logo512.png\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"POST /user/a;b"}
+{"mode":"all guest","line":"GET /logo512.png?a=/../b","route":"/logo512.png"}
+{"mode":"all guest","line":"PUT //favicon.icox?a?b"}
+{"mode":"all guest","line":"POST /index.html?a=b"}
+{"mode":"all guest","line":"HEAD /logo192.png?a?b","route":"/logo192.png"}
+{"mode":"all guest","line":"POST /x/userid?%zz"}
+{"mode":"all guest","line":"HEAD /logo512.png?//x","route":"/logo512.png"}
+{"mode":"all guest","line":"PUT /api/board/a?a=b"}
+{"mode":"all guest","line":"OPTIONS /stat","route":"/*path","params":[["path","/stat"]]}
+{"mode":"all guest","line":"GET /api/board/%2F/article/..?a?b","params":[["bid",""]]}
+{"mode":"all guest","line":"GET /logo512.png?a?b","route":"/logo512.png"}
+{"mode":"all guest","line":"POST /api/board/ARTICLES/article/a%20b/comments"}
+{"mode":"all guest","line":"GET /api/version/","prefix":"a\\b","status":301,"location":"ab/api/ab/api/version","body":"<a href=\"ab/api/ab/api/version\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"POST /logo192.pn/.g"}
+{"mode":"all guest","line":"GET /../board/%/ARTICLE/1/comments?%zz","refused":true}
+{"mode":"all guest","line":"POST /index.html"}
+{"mode":"all guest","line":"GET /api/board/%zz/a?%zz","refused":true}
+{"mode":"all guest","line":"GET /user/%/changeemail?a=b","refused":true}
+{"mode":"all guest","line":"GET /a/?%zz"}
+{"mode":"all guest","line":"GET /api/version?%zz","route":"/api/version"}
+{"mode":"all guest","line":"GET /logo512.png","route":"/logo512.png"}
+{"mode":"all guest","line":"GET /api/board/?a=b","status":301,"location":"/api/board?a=b","body":"<a href=\"/api/board?a=b\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"GET x/api/board/a+b","refused":true}
+{"mode":"all guest","line":"GET //?a=/../b","status":301,"location":"/?a=/../b","body":"<a href=\"/?a=/../b\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"POST /register/"}
+{"mode":"all guest","line":"GET /api//","status":301,"location":"/api/","body":"<a href=\"/api/\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"GET /user/../xattemptsetidemail","params":[["user_id",".."]]}
+{"mode":"all guest","line":"POST ../api/board/./article//.%?a=b","refused":true}
+{"mode":"all guest","line":"GET /user/%00/setidemail/","status":301,"location":"/user/%00/setidemail","body":"<a href=\"/user/%00/setidemail\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"POST /?%zz"}
+{"mode":"all guest","line":"GET /logo192.png","route":"/logo192.png"}
+{"mode":"all guest","line":"POST /us/../er/%3Fx","prefix":"/"}
+{"mode":"all guest","line":"POST /api/board/a%20b/summary?//x"}
+{"mode":"all guest","line":"POST /asset-m"}
+{"mode":"all guest","line":"GET /api/x/%00/summary"}
+{"mode":"all guest","line":"POST /api/board/%00/articles/bottom"}
+{"mode":"all guest","line":"GET x/api/board/%zz","prefix":"api/","refused":true}
+{"mode":"all guest","line":"POST /logo512.png","prefix":"/a b"}
+{"mode":"all guest","line":"PUT /api/version?a?b"}
+{"mode":"all guest","line":"OPTIONS /user/popular/changeemail/","route":"/*path","params":[["path","/user/popular/changeemail/"]]}
+{"mode":"all guest","line":"POST //api/version?%zz"}
+{"mode":"all guest","line":"PUT /rob"}
+{"mode":"all guest","line":"HEAD /api/boards/refresh-white?a=b"}
+{"mode":"all guest","line":"GET /robots.txt?//x","route":"/robots.txt"}
+{"mode":"all guest","line":"GET /../version"}
+{"mode":"all guest","line":"GET %2F/assets/a/b/?//x","refused":true}
+{"mode":"all guest","line":"GET /api/userid","route":"/api/userid"}
+{"mode":"all guest","line":"GET /logo192.pxng?a=b"}
+{"mode":"all guest","line":"OPTIONS /asset-manifest.json?a=/../b","route":"/*path","params":[["path","/asset-manifest.json"]]}
+{"mode":"all guest","line":"GET /..//"}
+{"mode":"all guest","line":"GET /api/board/?a=/../b","status":301,"location":"/api/board?a=/../b","body":"<a href=\"/api/board?a=/../b\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"GET /","route":"/"}
+{"mode":"all guest","line":"POST /user/me/attemptsetidemail?a?b"}
+{"mode":"all guest","line":"OPTIONS /assets?//x","route":"/*path","params":[["path","/assets"]]}
+{"mode":"all guest","line":"OPTIONS /manxifest.json","route":"/*path","params":[["path","/manxifest.json"]]}
+{"mode":"all guest","line":"GET /favicon.ico?a=/../b","route":"/favicon.ico"}
+{"mode":"all guest","line":"GET /?%zz","route":"/"}
+{"mode":"all guest","line":"GET /user/:x/changeemaxil?//x","params":[["user_id",":x"]]}
+{"mode":"all guest","line":"GET /a%2Fb"}
+{"mode":"all guest","line":"GET /api/use//rid","prefix":"a\\b"}
+{"mode":"all guest","line":"GET /manifest.json","route":"/manifest.json"}
+{"mode":"all guest","line":"PUT /static/?a?b"}
+{"mode":"all guest","line":"GET /l%6Fgo192.png?a?b","prefix":"//evil.example","route":"/logo192.png"}
+{"mode":"all guest","line":"GET %2F/robots.txt?%zz","refused":true}
+{"mode":"all guest","line":"POST /login"}
+{"mode":"all guest","line":"POST /asset-manifest.json?a=/../b"}
+{"mode":"all guest","line":"PUT /"}
+{"mode":"all guest","line":"GET /favicon.ico","route":"/favicon.ico"}
+{"mode":"all guest","line":"GET /api/board/me/article/../comments?%zz","prefix":".","route":"/api/board/:bid/article/:aid/comments","params":[["bid","me"],["aid",".."]]}
+{"mode":"all guest","line":"OPTIONS /user/a%2Fb","route":"/*path","params":[["path","/user/a/b"]]}
+{"mode":"all guest","line":"POST /user/popular/attemptchangeemail?a=/../b","prefix":"//evil.example"}
+{"mode":"all guest","line":"GET /api/userid?%zz","route":"/api/userid"}
+{"mode":"all guest","line":"OPTIONS /index.html/?a=/../b","prefix":"//evil.example","route":"/*path","params":[["path","/index.html/"]]}
+{"mode":"all guest","line":"GET /api/board/a+b/articleblocks/:x?%zz","route":"/api/board/:bid/articleblocks/:aid","params":[["bid","a+b"],["aid",":x"]]}
+{"mode":"all guest","line":"GET /user/*x/resetpassword?","route":"/user/:user_id/resetpassword","params":[["user_id","*x"]]}
+{"mode":"all guest","line":"PUT /man"}
+{"mode":"all guest","line":"PUT /api/boards/popular?a=/../b"}
+{"mode":"all guest","line":"PUT /api/boards/refresh-black-list"}
+{"mode":"all guest","line":"POST /user/*x/attemptsetidemail?a?b","prefix":"a\\b"}
+{"mode":"all guest","line":"GET /asset-manifest.json?//x","route":"/asset-manifest.json"}
+{"mode":"all guest","line":"GET /api/version","route":"/api/version"}
+{"mode":"all guest","line":"POST /api/boards/refresh-black-list"}
+{"mode":"all guest","line":"HEAD /api/board/me?a=/../b"}
+{"mode":"all guest","line":"OPTIONS /manifest.json/?a=/../b","route":"/*path","params":[["path","/manifest.json/"]]}
+{"mode":"all guest","line":"GET x/api/boards/popular","refused":true}
+{"mode":"all guest","line":"POST /api//boards/refresh-white-list"}
+{"mode":"all guest","line":"GET /","route":"/"}
+{"mode":"all guest","line":"GET /x"}
+{"mode":"all guest","line":"POST //a/b?"}
+{"mode":"all guest","line":"GET /robots.txt?a=b","route":"/robots.txt"}
+{"mode":"all guest","line":"GET /api/BOARD/a/article/.?a=/../b","prefix":"//evil.example"}
+{"mode":"all guest","line":"GET /user/WhoAmI/setidemail","route":"/user/:user_id/setidemail","params":[["user_id","WhoAmI"]]}
+{"mode":"all guest","line":"GET /static/a%2Fb/?a=/../b","route":"/static/*filepath","params":[["filepath","/a/b/"]]}
+{"mode":"all guest","line":"GET /static/a/?a=/../b","route":"/static/*filepath","params":[["filepath","/a/"]]}
+{"mode":"all guest","line":"POST /a/b?"}
+{"mode":"all guest","line":"OPTIONS /?a?b","route":"/*path","params":[["path","/"]]}
+{"mode":"all guest","line":"GET /api/boards/refresh-black-list","route":"/api/boards/refresh-black-list"}
+{"mode":"all guest","line":"POST /api/board/%3Fx/summary?a=/../b"}
+{"mode":"all guest","line":"HEAD /user/me/resetpassword?a=/../b"}
+{"mode":"all guest","line":"PUT ../api/board/%?","prefix":"/api","refused":true}
+{"mode":"all guest","line":"POST /static/keys"}
+{"mode":"all guest","line":"PUT /favicon.ico?"}
+{"mode":"all guest","line":"HEAD /logo192.png","route":"/logo192.png"}
+{"mode":"all guest","line":"HEAD /robots.txt?a=b","route":"/robots.txt"}
+{"mode":"all guest","line":"GET /?","route":"/"}
+{"mode":"all guest","line":"GET /logo192.png/","status":301,"location":"/logo192.png","body":"<a href=\"/logo192.png\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"OPTIONS /assets/a%2Fb/?a=/../b","route":"/*path","params":[["path","/assets/a/b/"]]}
+{"mode":"all guest","line":"OPTIONS /register","route":"/*path","params":[["path","/register"]]}
+{"mode":"all guest","line":"HEAD /login?a=b"}
+{"mode":"all guest","line":"GET /asset-manifest.json","route":"/asset-manifest.json"}
+{"mode":"all guest","line":"PUT x/api/boards/popular","refused":true}
+{"mode":"all guest","line":"PUT /static/a/"}
+{"mode":"all guest","line":"PUT /robots.txt"}
+{"mode":"all guest","line":"POST /logo192.png","prefix":"/api"}
+{"mode":"all guest","line":"GET /assetsx/keys?a?b"}
+{"mode":"all guest","line":"PUT /login?a=b"}
+{"mode":"all guest","line":"OPTIONS /api/boards/refresh-white-list/","route":"/*path","params":[["path","/api/boards/refresh-white-list/"]]}
+{"mode":"all guest","line":"OPTIONS /logo192.png/","route":"/*path","params":[["path","/logo192.png/"]]}
+{"mode":"all guest","line":"HEAD /index.html"}
+{"mode":"all guest","line":"OPTIONS /register","route":"/*path","params":[["path","/register"]]}
+{"mode":"all guest","line":"POST /manifest/../.json"}
+{"mode":"all guest","line":"POST /logo192.png?a=b"}
+{"mode":"all guest","line":"GET /favicon.ico/?%zz","status":301,"location":"/favicon.ico?%zz","body":"<a href=\"/favicon.ico?%zz\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"HEAD /user//resetpassword?%zz"}
+{"mode":"all guest","line":"POST /api/boards/popular?a=/../b"}
+{"mode":"all guest","line":"PUT /api/board/%E4%B8%AD/articles/bottom?%zz"}
+{"mode":"all guest","line":"GET /api/b%6Fard/ARTICLES/art//comments","params":[["bid","ARTICLES"]]}
+{"mode":"all guest","line":"PUT /api/version"}
+{"mode":"all guest","line":"POST /api/"}
+{"mode":"all guest","line":"PUT /register"}
+{"mode":"all guest","line":"PUT /favicon.ico?a=b"}
+{"mode":"all guest","line":"POST /favicon.ico"}
+{"mode":"all guest","line":"POST /./"}
+{"mode":"all guest","line":"OPTIONS /API/board/popular?a=b","route":"/*path","params":[["path","/API/board/popular"]]}
+{"mode":"all guest","line":"GET /api/board/WhoAmI/ar%2Fticles/bottom","params":[["bid","WhoAmI"]]}
+{"mode":"all guest","line":"PUT /api/board/popular/articleblocks/a%20b","prefix":"/api"}
+{"mode":"all guest","line":"GET /index.html","route":"/index.html"}
+{"mode":"all guest","line":"GET x/asset-manifest.json","refused":true}
+{"mode":"all guest","line":"GET /logi?"}
+{"mode":"all guest","line":"GET /.//?a?b"}
+{"mode":"all guest","line":"POST /api/userid"}
+{"mode":"all guest","line":"GET /REGISTER?//x"}
+{"mode":"all guest","line":"GET /api/boards/REFRESH-WHITE-LIST"}
+{"mode":"all guest","line":"GET /manifest.json?a?b","route":"/manifest.json"}
+{"mode":"all guest","line":"POST /"}
+{"mode":"all guest","line":"POST /favicon.ico"}
+{"mode":"all guest","line":"GET /a"}
+{"mode":"all guest","line":"HEAD /api/ver//sion?"}
+{"mode":"all guest","line":"HEAD /api/userid?//x"}
+{"mode":"all guest","line":"GET /favicon.ico?a=b","route":"/favicon.ico"}
+{"mode":"all guest","line":"GET /api/boards/popular","route":"/api/boards/popular"}
+{"mode":"all guest","line":"GET /api/version","route":"/api/version"}
+{"mode":"all guest","line":"HEAD /asset-manifest.json","route":"/asset-manifest.json"}
+{"mode":"all guest","line":"GET /user/./attemptc?a=/../b","params":[["user_id","."]]}
+{"mode":"all guest","line":"GET /api/board/../articles/bottom?%zz","route":"/api/board/:bid/articles/bottom","params":[["bid",".."]]}
+{"mode":"all guest","line":"GET /user/%2F/","params":[["user_id",""]]}
+{"mode":"all guest","line":"PUT /assets/a//"}
+{"mode":"all guest","line":"GET /assets%2F/a/b?","route":"/assets/*filepath","params":[["filepath","//a/b"]]}
+{"mode":"all guest","line":"GET /ass/a/b?"}
+{"mode":"all guest","line":"POST /user/.?a=/../b"}
+{"mode":"all guest","line":"OPTIONS /api/boards/REFRESH-WHITE-LIST?a?b","route":"/*path","params":[["path","/api/boards/REFRESH-WHITE-LIST"]]}
+{"mode":"all guest","line":"GET /register","route":"/register"}
+{"mode":"all guest","line":"PUT /ind/../ex.html"}
+{"mode":"all guest","line":"GET /lo%2Fgin"}
+{"mode":"all guest","line":"GET /logo512.pn/../g?%zz"}
+{"mode":"all guest","line":"HEAD /logo192.png","route":"/logo192.png"}
+{"mode":"all guest","line":"GET /r"}
+{"mode":"all guest","line":"POST /api/bo/popular/summary?a=/../b"}
+{"mode":"all guest","line":"GET /logo192.p/../ng?a=b"}
+{"mode":"all guest","line":"GET /logo192.png","route":"/logo192.png"}
+{"mode":"all guest","line":"GET /x/board/a/articles/bottom?%zz"}
+{"mode":"all guest","line":"GET /api/?//x","route":"/api/"}
+{"mode":"all guest","line":"GET /logo5/"}
+{"mode":"all guest","line":"POST /login?a=/../b"}
+{"mode":"all guest","line":"HEAD /favicon.ico?","route":"/favicon.ico"}
+{"mode":"all guest","line":"POST /logo192.png","prefix":"api/"}
+{"mode":"all guest","line":"HEAD /a?%zz"}
+{"mode":"all guest","line":"HEAD /api/board//article/%?%zz","refused":true}
+{"mode":"all guest","line":"GET /user//%2F/changeemail","params":[["user_id",""]]}
+{"mode":"all guest","line":"POST /api/"}
+{"mode":"all guest","line":"HEAD /asset-manifest?%zz"}
+{"mode":"all guest","line":"OPTIONS /asset-manifest.json","route":"/*path","params":[["path","/asset-manifest.json"]]}
+{"mode":"all guest","line":"GET /axpi/board/%2F/article/a/comments?//x"}
+{"mode":"all guest","line":"OPTIONS x/","refused":true}
+{"mode":"all guest","line":"GET /..?"}
+{"mode":"all guest","line":"POST /api%2F/boards/refrxesh-black-list?a?b"}
+{"mode":"all guest","line":"GET /user/%?a=/../b","refused":true}
+{"mode":"all guest","line":"POST /user/a%20b"}
+{"mode":"all guest","line":"POST /api/"}
+{"mode":"all guest","line":"HEAD /assets%2F/a/b?","route":"/assets/*filepath","params":[["filepath","//a/b"]]}
+{"mode":"all guest","line":"OPTIONS /api/boards/..?%zz","route":"/*path","params":[["path","/api/boards/.."]]}
+{"mode":"all guest","line":"OPTIONS /api/boards/refresh?","route":"/*path","params":[["path","/api/boards/refresh"]]}
+{"mode":"all guest","line":"GET /index.html","route":"/index.html"}
+{"mode":"all guest","line":"GET /api/userid?%zz","route":"/api/userid"}
+{"mode":"all guest","line":"POST /asset-manifest.js/.on"}
+{"mode":"all guest","line":"GET /api/board/me/article/%/./comments?a=b","refused":true}
+{"mode":"all guest","line":"OPTIONS /asset-manifest.json?a=/../b","route":"/*path","params":[["path","/asset-manifest.json"]]}
+{"mode":"all guest","line":"GET /static/?//x","route":"/static/*filepath","params":[["filepath","/"]]}
+{"mode":"all guest","line":"POST /user/a;b/changeemail?a=/../b","prefix":"//evil.example"}
+{"mode":"all guest","line":"POST /user/%2F/setidemail?%zz"}
+{"mode":"all guest","line":"GET /logo512.png","prefix":"//evil.example","route":"/logo512.png"}
+{"mode":"all guest","line":"POST /api/vers//ion"}
+{"mode":"all guest","line":"POST /user/a%20//b?"}
+{"mode":"all guest","line":"GET /static//?","prefix":"/a b","route":"/static/*filepath","params":[["filepath","//"]]}
+{"mode":"all guest","line":"PUT /user/a;b/attemptchangeemail?//x"}
+{"mode":"all guest","line":"GET /userx/./attemptsetidemail?%zz"}
+{"mode":"all guest","line":"POST /asset-manifest.json"}
+{"mode":"all guest","line":"GET /register?%zz","route":"/register"}
+{"mode":"all guest","line":"GET /logo512.png/?a=b","status":301,"location":"/logo512.png?a=b","body":"<a href=\"/logo512.png?a=b\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"POST /favi/.con.ico"}
+{"mode":"all guest","line":"GET /index.html?a?b","route":"/index.html"}
+{"mode":"all guest","line":"GET /manifest.j//son","prefix":"/../x"}
+{"mode":"all guest","line":"GET /manifest.json?%zz","route":"/manifest.json"}
+{"mode":"all guest","line":"GET /api/board/%2F/articles/bottom","params":[["bid",""]]}
+{"mode":"all guest","line":"OPTIONS /user/popular/changeemail?//x","route":"/*path","params":[["path","/user/popular/changeemail"]]}
+{"mode":"all guest","line":"POST /api/boards/refresh-black-list","prefix":"//evil.example"}
+{"mode":"all guest","line":"POST /favicon.ico"}
+{"mode":"all guest","line":"GET /assets/","route":"/assets/*filepath","params":[["filepath","/"]]}
+{"mode":"all guest","line":"GET /robots.txt","route":"/robots.txt"}
+{"mode":"all guest","line":"GET /logo192.pngx"}
+{"mode":"all guest","line":"GET /user/me/setidemail?a=b","route":"/user/:user_id/setidemail","params":[["user_id","me"]]}
+{"mode":"all guest","line":"PUT /assets/a/"}
+{"mode":"all guest","line":"PUT %2F/api/board/me/article/a%20b/comments?%zz","refused":true}
+{"mode":"all guest","line":"PUT /manifest.json/"}
+{"mode":"all guest","line":"GET /api/board/../articlebl","params":[["bid",".."]]}
+{"mode":"all guest","line":"GET /logo512.png","route":"/logo512.png"}
+{"mode":"all guest","line":"OPTIONS /api/board/me/article/%3Fx","route":"/*path","params":[["path","/api/board/me/article/?x"]]}
+{"mode":"all guest","line":"PUT //board/../article/a/comments?%zz"}
+{"mode":"all guest","line":"GET /register?a=/../b","route":"/register"}
+{"mode":"all guest","line":"POST /asset-manifest.json?a=/../b","prefix":"a\\b"}
+{"mode":"all guest","line":"POST /assets///"}
+{"mode":"all guest","line":"PUT /us","prefix":"/"}
+{"mode":"all guest","line":"PUT x/user/./attemptsetidemail?a?b","prefix":"https://evil.example","refused":true}
+{"mode":"all guest","line":"POST /user//...?a?b"}
+{"mode":"all guest","line":"POST /manifest.json"}
+{"mode":"all guest","line":"GET /user/%3Fx/","status":301,"location":"/user/%3Fx","body":"<a href=\"/user/%3Fx\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"GET /manifest.json?a=/../b","route":"/manifest.json"}
+{"mode":"all guest","line":"POST /logo512.png?a=b"}
+{"mode":"all guest","line":"GET /index.html?","route":"/index.html"}
+{"mode":"all guest","line":"PUT /user/ARTICLES/changeemail?a=/../b"}
+{"mode":"all guest","line":"GET /favicon.ico?","route":"/favicon.ico"}
+{"mode":"all guest","line":"PUT ../manifest.json","refused":true}
+{"mode":"all guest","line":"OPTIONS x/user/me/changeemail?//x","prefix":"https://evil.example","refused":true}
+{"mode":"all guest","line":"PUT /user/%00/resetpassword?a=b"}
+{"mode":"all guest","line":"OPTIONS /favicon.ico/?","prefix":"a\\b","route":"/*path","params":[["path","/favicon.ico/"]]}
+{"mode":"all guest","line":"PUT /api/board/1/article//comments?"}
+{"mode":"all guest","line":"PUT /apix/board/a%20b/article/%/?a=b","refused":true}
+{"mode":"all guest","line":"POST /?a?b"}
+{"mode":"all guest","line":"POST /"}
+{"mode":"all guest","line":"GET /api/userid?a?b","route":"/api/userid"}
+{"mode":"all guest","line":"GET /user/ARTICLES?//x","route":"/user/:user_id","params":[["user_id","ARTICLES"]]}
+{"mode":"all guest","line":"POST x/../?a=b","refused":true}
+{"mode":"all guest","line":"OPTIONS /asset-manifest.json?a=b","prefix":"/../x","route":"/*path","params":[["path","/asset-manifest.json"]]}
+{"mode":"all guest","line":"OPTIONS %2F/asset-manifest.json","prefix":"/api","refused":true}
+{"mode":"all guest","line":"PUT /register"}
+{"mode":"all guest","line":"GET /ap","prefix":"a\\b"}
+{"mode":"all guest","line":"PUT /manifest.json"}
+{"mode":"all guest","line":"OPTIONS /robots.txtx?%zz","route":"/*path","params":[["path","/robots.txtx"]]}
+{"mode":"all guest","line":"OPTIONS %2F/api/userid","refused":true}
+{"mode":"all guest","line":"POST /manife"}
+{"mode":"all guest","line":"GET /robots."}
+{"mode":"all guest","line":"PUT /favi//con.ico?%zz"}
+{"mode":"all guest","line":"GET /api/board/%/article/a%20b/comments?//x","refused":true}
+{"mode":"all guest","line":"GET /logo512.png?","route":"/logo512.png"}
+{"mode":"all guest","line":"GET /user/WhoAmI?a?b","route":"/user/:user_id","params":[["user_id","WhoAmI"]]}
+{"mode":"all guest","line":"OPTIONS /asset-manifest.json/","route":"/*path","params":[["path","/asset-manifest.json/"]]}
+{"mode":"all guest","line":"GET /api/board/%3Fx/summary?a?b","route":"/api/board/:bid/summary","params":[["bid","?x"]]}
+{"mode":"all guest","line":"GET /logo192.png?%zz","route":"/logo192.png"}
+{"mode":"all guest","line":"HEAD /user/a+b/changeemail?"}
+{"mode":"all guest","line":"HEAD /apxi/board/../article/:x?a=b","prefix":"/a//b/"}
+{"mode":"all guest","line":"POST /user/a;b/resetpassword"}
+{"mode":"all guest","line":"OPTIONS /logo512.png?","prefix":"/../x","route":"/*path","params":[["path","/logo512.png"]]}
+{"mode":"all guest","line":"OPTIONS /static/a%2Fb?","route":"/*path","params":[["path","/static/a/b"]]}
+{"mode":"all guest","line":"PUT /static/keys/"}
+{"mode":"all guest","line":"PUT /fav/icon.ico?a?b"}
+{"mode":"all guest","line":"GET /favicon.ico?%zz","route":"/favicon.ico"}
+{"mode":"all guest","line":"GET /user/?a=/../b"}
+{"mode":"all guest","line":"GET /api/board/../article/%?a?b","prefix":"//evil.example","refused":true}
+{"mode":"all guest","line":"GET /static/keys/?","route":"/static/*filepath","params":[["filepath","/keys/"]]}
+{"mode":"all guest","line":"PUT /api/boa/../rd/a+b?"}
+{"mode":"all guest","line":"GET /api/","route":"/api/"}
+{"mode":"all guest","line":"GET /api/?a=b","route":"/api/"}
+{"mode":"all guest","line":"GET /api/","route":"/api/"}
+{"mode":"all guest","line":"GET /","route":"/"}
+{"mode":"all guest","line":"GET /api%2F/version"}
+{"mode":"all guest","line":"GET /asset-manifest.json","route":"/asset-manifest.json"}
+{"mode":"all guest","line":"GET /static//?a?b","route":"/static/*filepath","params":[["filepath","//"]]}
+{"mode":"all guest","line":"PUT /api///?%zz"}
+{"mode":"all guest","line":"HEAD /x/?%zz"}
+{"mode":"all guest","line":"GET /api/board/me/article/./comments","route":"/api/board/:bid/article/:aid/comments","params":[["bid","me"],["aid","."]]}
+{"mode":"all guest","line":"HEAD /asset-manifest.json","route":"/asset-manifest.json"}
+{"mode":"all guest","line":"POST /user/a/changeemail?a?b"}
+{"mode":"all guest","line":"GET /static/%2F..","route":"/static/*filepath","params":[["filepath","//.."]]}
+{"mode":"all guest","line":"GET /robots.txt","route":"/robots.txt"}
+{"mode":"all guest","line":"GET /api/board//article/ARTICLES/comments","prefix":"a\\b","route":"/api/board/:bid/article/:aid/comments","params":[["bid",""],["aid","ARTICLES"]]}
+{"mode":"all guest","line":"POST /../?//x","prefix":"a\\b"}
+{"mode":"all guest","line":"PUT /favicon.ico"}
+{"mode":"all guest","line":"POST /favicon.ico?a=/../b"}
+{"mode":"all guest","line":"GET /logo192.png","route":"/logo192.png"}
+{"mode":"all guest","line":"OPTIONS /favicon.ico/?//x","prefix":"/api","route":"/*path","params":[["path","/favicon.ico/"]]}
+{"mode":"all guest","line":"POST /robots.txt?a=/../b"}
+{"mode":"all guest","line":"POST /login?"}
+{"mode":"all guest","line":"GET /api/board/a;b/articleblocks/*x","route":"/api/board/:bid/articleblocks/:aid","params":[["bid","a;b"],["aid","*x"]]}
+{"mode":"all guest","line":"GET /api/boa/popular/?a=/../b"}
+{"mode":"all guest","line":"GET /manifest?%zz"}
+{"mode":"all guest","line":"GET /api/boards/refresh-white-list","route":"/api/boards/refresh-white-list"}
+{"mode":"all guest","line":"GET /index.html","route":"/index.html"}
+{"mode":"all guest","line":"PUT /api/board/./articles"}
+{"mode":"all guest","line":"GET /manifest.json","route":"/manifest.json"}
+{"mode":"all guest","line":"GET /%2Fstatic/a//b?%zz","prefix":"api/"}
+{"mode":"all guest","line":"GET /robots.txt?//x","route":"/robots.txt"}
+{"mode":"all guest","line":"POST /register?%zz"}
+{"mode":"all guest","line":"GET /asset-manifest.json","route":"/asset-manifest.json"}
+{"mode":"all guest","line":"GET /api?a=b","status":301,"location":"/api/?a=b","body":"<a href=\"/api/?a=b\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"POST /api/x/%","refused":true}
+{"mode":"all guest","line":"POST /assets/..?a?b"}
+{"mode":"all guest","line":"POST /api/board/*x/articles/bottom?//x"}
+{"mode":"all guest","line":"PUT /assets/keys/?a=b"}
+{"mode":"all guest","line":"POST /ind/ex.html?//x"}
+{"mode":"all guest","line":"GET /user/:x/setidemail/?","status":301,"location":"/user/:x/setidemail?","body":"<a href=\"/user/:x/setidemail?\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"PUT /api/board/WhoAm?//x"}
+{"mode":"all guest","line":"GET %2F/api/board/a%2F?%zz","refused":true}
+{"mode":"all guest","line":"GET /logo192.png?%zz","route":"/logo192.png"}
+{"mode":"all guest","line":"HEAD /assets/a","route":"/assets/*filepath","params":[["filepath","/a"]]}
+{"mode":"all guest","line":"GET //../api/board/1/articleblocks/%?%zz","refused":true}
+{"mode":"all guest","line":"GET /asset-manifest.json?//x","prefix":"a\\b","route":"/asset-manifest.json"}
+{"mode":"all guest","line":"HEAD /userx/a+b/attemptsetidemail/"}
+{"mode":"all guest","line":"GET /user/%00/attemptsetidemail?a?b","route":"/user/:user_id/attemptsetidemail","params":[["user_id","\u0000"]]}
+{"mode":"all guest","line":"POST /favi/con.ico?%zz"}
+{"mode":"all guest","line":"HEAD /api/board/a/articles?a=b"}
+{"mode":"all guest","line":"GET /","route":"/"}
+{"mode":"all guest","line":"GET /?a=b","route":"/"}
+{"mode":"all guest","line":"GET /manifest.json/","status":301,"location":"/manifest.json","body":"<a href=\"/manifest.json\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"POST /api/./?a?b"}
+{"mode":"all guest","line":"GET %2F/api/board/a+b/articles/bottom","refused":true}
+{"mode":"all guest","line":"GET /favicon.ico?a=b","route":"/favicon.ico"}
+{"mode":"all guest","line":"GET /user/a%2Fb/setidemail?a?b","params":[["user_id","a"]]}
+{"mode":"all guest","line":"POST /api/USERID?%zz"}
+{"mode":"all guest","line":"POST /register"}
+{"mode":"all guest","line":"POST /st%2Fatic/a?a?b"}
+{"mode":"all guest","line":"POST /robots.txt/?a=b"}
+{"mode":"all guest","line":"PUT /user/:x/setidema/../il?"}
+{"mode":"all guest","line":"POST /api/board/a/articles"}
+{"mode":"all guest","line":"HEAD /api/board/%E4%B8%AD/articles/bottom%2F"}
+{"mode":"all guest","line":"PUT /?"}
+{"mode":"all guest","line":"GET /manifest.json","prefix":"a\\b","route":"/manifest.json"}
+{"mode":"all guest","line":"GET /api/userid","route":"/api/userid"}
+{"mode":"all guest","line":"GET /user/%3Fx/setidemail","route":"/user/:user_id/setidemail","params":[["user_id","?x"]]}
+{"mode":"all guest","line":"GET /a//b?//x"}
+{"mode":"all guest","line":"OPTIONS /api/boards/refresh-white-list","route":"/*path","params":[["path","/api/boards/refresh-white-list"]]}
+{"mode":"all guest","line":"HEAD /user/"}
+{"mode":"all guest","line":"OPTIONS ///","prefix":".","route":"/*path","params":[["path","///"]]}
+{"mode":"all guest","line":"GET /inde%2Fx.html","prefix":"/"}
+{"mode":"all guest","line":"PUT /api/board/:x/article/a%20b"}
+{"mode":"all guest","line":"PUT /static/a%2Fb"}
+{"mode":"all guest","line":"GET /user/popular/attemptsetidemail/?//x","status":301,"location":"/user/popular/attemptsetidemail?//x","body":"<a href=\"/user/popular/attemptsetidemail?//x\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"POST /ap","prefix":"/a b"}
+{"mode":"all guest","line":"PUT /manifest.json/?//x"}
+{"mode":"all guest","line":"GET /api/board/a+b/art?a?b","prefix":"/api","params":[["bid","a+b"]]}
+{"mode":"all guest","line":"HEAD /manife?"}
+{"mode":"all guest","line":"POST /static/a//b","prefix":"/api"}
+{"mode":"all guest","line":"POST /api/userid?a=b"}
+{"mode":"all guest","line":"POST /static/a/b?"}
+{"mode":"all guest","line":"GET /static/a//b?a=b","route":"/static/*filepath","params":[["filepath","/a//b"]]}
+{"mode":"all guest","line":"OPTIONS /logo192.png","route":"/*path","params":[["path","/logo192.png"]]}
+{"mode":"all guest","line":"GET /logo192.png","route":"/logo192.png"}
+{"mode":"all guest","line":"GET //","status":301,"location":"/","body":"<a href=\"/\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"GET /?a=b","route":"/"}
+{"mode":"all guest","line":"GET /logo512.png?a?b","route":"/logo512.png"}
+{"mode":"all guest","line":"GET /api/board/%E4%B8%AD/?%zz","status":301,"location":"/api/board/%E4%B8%AD?%zz","body":"<a href=\"/api/board/%E4%B8%AD?%zz\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"HEAD /api/board/%2F/article/%2F/comments/?a=/../b"}
+{"mode":"all guest","line":"GET /manifest.json","route":"/manifest.json"}
+{"mode":"all guest","line":"HEAD /register?","prefix":"/../x"}
+{"mode":"all guest","line":"HEAD /s"}
+{"mode":"all guest","line":"GET /asset-manifest.json?a=/../b","route":"/asset-manifest.json"}
+{"mode":"all guest","line":"POST /manifest.json/"}
+{"mode":"all guest","line":"POST /api/boards/refresh-black-list?a=/../b"}
+{"mode":"all guest","line":"GET /api/board//article//comments?//x","route":"/api/board/:bid/article/:aid/comments","params":[["bid",""],["aid",""]]}
+{"mode":"all guest","line":"POST /register/"}
+{"mode":"all guest","line":"GET /api/userid?a=b","prefix":"api/","route":"/api/userid"}
+{"mode":"all guest","line":"POST /logo512.png?a=b"}
+{"mode":"all guest","line":"GET /","route":"/"}
+{"mode":"all guest","line":"PUT /asset-manifest.json?%zz"}
+{"mode":"all guest","line":"POST /user/a;b/changeemail"}
+{"mode":"all guest","line":"POST /a%2Fb?a?b"}
+{"mode":"all guest","line":"HEAD /manifest.json?a=/../b","route":"/manifest.json"}
+{"mode":"all guest","line":"POST /robots.txt?"}
+{"mode":"all guest","line":"HEAD /manife/st.json"}
+{"mode":"all guest","line":"PUT /asset-manifest.json?a?b"}
+{"mode":"all guest","line":"GET /API//?//x"}
+{"mode":"all guest","line":"POST /logo512.png/"}
+{"mode":"all guest","line":"GET /api/board/me/article/%E4%B8%AD?","route":"/api/board/:bid/article/:aid","params":[["bid","me"],["aid","中"]]}
+{"mode":"all guest","line":"HEAD /api/boards/refresh-white-list?"}
+{"mode":"all guest","line":"GET /static//?a=/../b","route":"/static/*filepath","params":[["filepath","//"]]}
+{"mode":"all guest","line":"GET /api/board/./articles/bottom?%zz","route":"/api/board/:bid/articles/bottom","params":[["bid","."]]}
+{"mode":"all guest","line":"GET /api/board/%3Fx/summary%2F?%zz","status":301,"location":"/api/board/%3Fx/summary?%zz","body":"<a href=\"/api/board/%3Fx/summary?%zz\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"GET /manifest.json","route":"/manifest.json"}
+{"mode":"all guest","line":"PUT /x/?a?b"}
+{"mode":"all guest","line":"GET /user/%zz/resetpassword?a=b","refused":true}
+{"mode":"all guest","line":"HEAD /manifest.json","route":"/manifest.json"}
+{"mode":"all guest","line":"GET /api/boa/popular?"}
+{"mode":"all guest","line":"GET /api/board/popular/article/a/comments","route":"/api/board/:bid/article/:aid/comments","params":[["bid","popular"],["aid","a"]]}
+{"mode":"all guest","line":"HEAD /?%zz"}
+{"mode":"all guest","line":"POST /login/"}
+{"mode":"all guest","line":"POST /api//boards/refresh-white-list?a=b"}
+{"mode":"all guest","line":"GET /asset-manifest.json?%zz","route":"/asset-manifest.json"}
+{"mode":"all guest","line":"GET /api/x/a+b/articles%2F?//x"}
+{"mode":"all guest","line":"POST /api/board/:x/article/.?"}
+{"mode":"all guest","line":"POST /api/board/*x?//x"}
+{"mode":"all guest","line":"HEAD /api/board//articleblocks/%2F"}
+{"mode":"all guest","line":"GET /api/boa/.rds/popular?"}
+{"mode":"all guest","line":"POST /keys?a=/../b"}
+{"mode":"all guest","line":"HEAD /user/./setid//email?a?b"}
+{"mode":"all guest","line":"GET /user/./resetpassword%2F/?a=b","params":[["user_id","."]]}
+{"mode":"all guest","line":"GET /api/board/a/articles/bottom","route":"/api/board/:bid/articles/bottom","params":[["bid","a"]]}
+{"mode":"all guest","line":"GET /api/boardx//article/ARTICLES/comments?%zz","prefix":"a\\b"}
+{"mode":"all guest","line":"GET /api/boards/popular","prefix":"/a//b/","route":"/api/boards/popular"}
+{"mode":"all guest","line":"GET /api/userid/","prefix":"/a//b/","status":301,"location":"/a/b/api/userid","body":"<a href=\"/a/b/api/userid\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"PUT /api/board/a;b//bottom?a=b"}
+{"mode":"all guest","line":"POST /keys?a=/../b"}
+{"mode":"all guest","line":"GET /asset-manifest.jsonx/"}
+{"mode":"all guest","line":"POST %2F/login","prefix":"https://evil.example","refused":true}
+{"mode":"all guest","line":"GET /api/board/*x/?","status":301,"location":"/api/board/%2Ax?","body":"<a href=\"/api/board/%2Ax?\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"GET /asset-manifest.json?a=b","route":"/asset-manifest.json"}
+{"mode":"all guest","line":"POST /asset-manifest.json"}
+{"mode":"all guest","line":"POST /logo512.png?"}
+{"mode":"all guest","line":"GET ///api/?//x"}
+{"mode":"all guest","line":"GET /favicon.ico?a=b","prefix":"/a//b/","route":"/favicon.ico"}
+{"mode":"all guest","line":"GET /static/a?a?b","route":"/static/*filepath","params":[["filepath","/a"]]}
+{"mode":"all guest","line":"GET //../api/userid"}
+{"mode":"all guest","line":"POST /"}
+{"mode":"all guest","line":"POST /user/%2F/attem//ptchangeemail"}
+{"mode":"all guest","line":"OPTIONS /api/../refresh-","route":"/*path","params":[["path","/api/../refresh-"]]}
+{"mode":"all guest","line":"PUT /l?%zz"}
+{"mode":"all guest","line":"POST %2F/favicon.ico%2F","prefix":"/a//b/","refused":true}
+{"mode":"all guest","line":"GET /.."}
+{"mode":"all guest","line":"HEAD /"}
+{"mode":"all guest","line":"GET /x/bo"}
+{"mode":"all guest","line":"GET /api/","route":"/api/"}
+{"mode":"all guest","line":"POST /api/board/ARTICLES/articleblo?a=/../b","prefix":"/a b"}
+{"mode":"all guest","line":"GET /api/x/popular/articles/bottom"}
+{"mode":"all guest","line":"GET /api/userid","route":"/api/userid"}
+{"mode":"all guest","line":"GET /manifest.json?%zz","route":"/manifest.json"}
+{"mode":"all guest","line":"OPTIONS /log/.o5?a=b","route":"/*path","params":[["path","/log/.o5"]]}
+{"mode":"all guest","line":"HEAD /favicon.ico/?//x","prefix":"//evil.example","status":307,"location":"/evilexample/favicon.ico?//x"}
+{"mode":"all guest","line":"GET /USER/a/changeemail?a=b"}
+{"mode":"all guest","line":"GET /xrobots.txt%2F","prefix":"/a//b/"}
+{"mode":"all guest","line":"GET /favicon.ico?a=b","route":"/favicon.ico"}
+{"mode":"all guest","line":"POST /index.html?"}
+{"mode":"all guest","line":"GET /asset-manifest.json/","prefix":"/../x","status":301,"location":"/x/asset-manifest.json","body":"<a href=\"/x/asset-manifest.json\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"GET /user/%3Fx/setidemail","prefix":"/a b","route":"/user/:user_id/setidemail","params":[["user_id","?x"]]}
+{"mode":"all guest","line":"POST /user/ARTICLES/attemptsetidemail?a=/../b"}
+{"mode":"all guest","line":"OPTIONS ..?a=b","refused":true}
+{"mode":"all guest","line":"HEAD /user/%3Fx/changeemail/"}
+{"mode":"all guest","line":"POST /index.html"}
+{"mode":"all guest","line":"OPTIONS /robots.txt/","route":"/*path","params":[["path","/robots.txt/"]]}
+{"mode":"all guest","line":"POST /f/avicon.ico"}
+{"mode":"all guest","line":"PUT /static/a//b"}
+{"mode":"all guest","line":"OPTIONS /static/a/b","route":"/*path","params":[["path","/static/a/b"]]}
+{"mode":"all guest","line":"POST /user/a%20b/changeemail"}
+{"mode":"all guest","line":"OPTIONS /api/.././article/me/comments","route":"/*path","params":[["path","/api/.././article/me/comments"]]}
+{"mode":"all guest","line":"POST /manifest.json?%zz"}
+{"mode":"all guest","line":"PUT /api/boards/refresh-black-list"}
+{"mode":"all guest","line":"POST /us/er/a/attemptchangeemail"}
+{"mode":"all guest","line":"GET /asset-manifest.json/","status":301,"location":"/asset-manifest.json","body":"<a href=\"/asset-manifest.json\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"PUT /lo"}
+{"mode":"all guest","line":"POST /api/x/a/articles/bottom?//x"}
+{"mode":"all guest","line":"PUT /favicon.ico?a=/../b"}
+{"mode":"all guest","line":"OPTIONS /api/","prefix":"api/","route":"/*path","params":[["path","/api/"]]}
+{"mode":"all guest","line":"POST /regist?"}
+{"mode":"all guest","line":"GET /api/boards/refresh-black-list","route":"/api/boards/refresh-black-list"}
+{"mode":"all guest","line":"GET x/login","refused":true}
+{"mode":"all guest","line":"GET /asset-manifest.json?a=/../b","route":"/asset-manifest.json"}
+{"mode":"all guest","line":"GET /user/1/setidemail?//x","route":"/user/:user_id/setidemail","params":[["user_id","1"]]}
+{"mode":"all guest","line":"GET /logo192.png","route":"/logo192.png"}
+{"mode":"all guest","line":"OPTIONS /api/boards/refresh-white-list?%zz","route":"/*path","params":[["path","/api/boards/refresh-white-list"]]}
+{"mode":"all guest","line":"GET /user/%00/attemptchangeemail/?a=b","status":301,"location":"/user/%00/attemptchangeemail?a=b","body":"<a href=\"/user/%00/attemptchangeemail?a=b\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"HEAD /api/boards/refresh-black-list?a?b"}
+{"mode":"all guest","line":"GET /api/board/%zz/articles?%zz","refused":true}
+{"mode":"all guest","line":"GET /manifest.json","route":"/manifest.json"}
+{"mode":"all guest","line":"OPTIONS /api/BOARD/%2F/articleblocks/popular?//x","route":"/*path","params":[["path","/api/BOARD///articleblocks/popular"]]}
+{"mode":"all guest","line":"POST /lo?a=/../b"}
+{"mode":"all guest","line":"GET /static/?//x","prefix":"https://evil.example","route":"/static/*filepath","params":[["filepath","/"]]}
+{"mode":"all guest","line":"POST /api?a=/../b"}
+{"mode":"all guest","line":"HEAD /api/boards/refresh-black-list?%zz"}
+{"mode":"all guest","line":"GET /api/boards/..?%zz"}
+{"mode":"all guest","line":"GET /./user/a+b/resetpassword"}
+{"mode":"all guest","line":"GET /api/board/WhoAmI/article/%?a=b","refused":true}
+{"mode":"all guest","line":"POST /user/ARTICLES/attemptsetidemail"}
+{"mode":"all guest","line":"GET /user/%00/changeemail%2F?","status":301,"location":"/user/%00/changeemail?","body":"<a href=\"/user/%00/changeemail?\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"GET /robots.txt?a=/../b","route":"/robots.txt"}
+{"mode":"all guest","line":"OPTIONS x/manifest.json?","refused":true}
+{"mode":"all guest","line":"HEAD /api/userid/"}
+{"mode":"all guest","line":"OPTIONS /ass/a//b/?a?b","route":"/*path","params":[["path","/ass/a//b/"]]}
+{"mode":"all guest","line":"GET /user/a;b/setidemail?a=b","route":"/user/:user_id/setidemail","params":[["user_id","a;b"]]}
+{"mode":"all guest","line":"OPTIONS /api/boards/refresh-black-list?%zz","route":"/*path","params":[["path","/api/boards/refresh-black-list"]]}
+{"mode":"all guest","line":"HEAD /favicon.ico?","route":"/favicon.ico"}
+{"mode":"all guest","line":"GET /","route":"/"}
+{"mode":"all guest","line":"HEAD /user/./setidemail"}
+{"mode":"all guest","line":"HEAD /api/board/po"}
+{"mode":"all guest","line":"GET /api/board/a%2Fb/articles/bottom?a=b","prefix":"a\\b","params":[["bid","a"]]}
+{"mode":"all guest","line":"POST /register/?a?b"}
+{"mode":"all guest","line":"OPTIONS /api/boards/refresh-white-list/?//x","route":"/*path","params":[["path","/api/boards/refresh-white-list/"]]}
+{"mode":"all guest","line":"GET //%E4%B8%AD/changeemail?//x"}
+{"mode":"all guest","line":"GET /robots.txt?","route":"/robots.txt"}
+{"mode":"all guest","line":"PUT /asset-manifest.json/"}
+{"mode":"all guest","line":"HEAD /robots.txt?a=b","route":"/robots.txt"}
+{"mode":"all guest","line":"GET /","prefix":"/a//b/","route":"/"}
+{"mode":"all guest","line":"GET /asset-manifest.json?%zz","route":"/asset-manifest.json"}
+{"mode":"all guest","line":"POST /?a=/../b"}
+{"mode":"all guest","line":"GET /static/a","route":"/static/*filepath","params":[["filepath","/a"]]}
+{"mode":"all guest","line":"GET /api/board/../articleblocks/:x","route":"/api/board/:bid/articleblocks/:aid","params":[["bid",".."],["aid",":x"]]}
+{"mode":"all guest","line":"OPTIONS /api/board/a/articleblocks/me/?a=/../b","prefix":"//evil.example","route":"/*path","params":[["path","/api/board/a/articleblocks/me/"]]}
+{"mode":"all guest","line":"GET //user/%00/changeemail?a=b","prefix":"."}
+{"mode":"all guest","line":"HEAD /user/a+b/attemptchangeemail?a?b"}
+{"mode":"all guest","line":"POST /a?//x"}
+{"mode":"all guest","line":"OPTIONS /api/board//articleblocks/a?a=/../b","route":"/*path","params":[["path","/api/board//articleblocks/a"]]}
+{"mode":"all guest","line":"POST /user/*x/attemptchangeemail?a?b","prefix":"/../x"}
+{"mode":"all guest","line":"GET /favicon.ico?a?b","route":"/favicon.ico"}
+{"mode":"all guest","line":"GET /api/board/a%20b/articles?a=/../b","route":"/api/board/:bid/articles","params":[["bid","a b"]]}
+{"mode":"all guest","line":"GET /index.html?%zz","route":"/index.html"}
+{"mode":"all guest","line":"HEAD /assets","status":307,"location":"/assets/"}
+{"mode":"all guest","line":"HEAD /favicon","prefix":"//evil.example"}
+{"mode":"all guest","line":"PUT /asset-manifest.json?a=b"}
+{"mode":"all guest","line":"OPTIONS /robots.txt","route":"/*path","params":[["path","/robots.txt"]]}
+{"mode":"all guest","line":"GET /asset-manifest.json?a=b","route":"/asset-manifest.json"}
+{"mode":"all guest","line":"GET /user/1/attemptc/hangeemail","params":[["user_id","1"]]}
+{"mode":"all guest","line":"POST /asset-manifest.json?"}
+{"mode":"all guest","line":"POST /api/board/a;b/article?a=b"}
+{"mode":"all guest","line":"GET /user/%/resetpassword/?a=/../b","refused":true}
+{"mode":"all guest","line":"POST /user/a;b/"}
+{"mode":"all guest","line":"POST /api/board/%3Fx/article/?a=b"}
+{"mode":"all guest","line":"GET /manifest.j"}
+{"mode":"all guest","line":"PUT //?a=b","prefix":"."}
+{"mode":"all guest","line":"GET /api/board/a/articles/bottom/","status":301,"location":"/api/board/a/articles/bottom","body":"<a href=\"/api/board/a/articles/bottom\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"GET /favicon.icxo?a=/../b"}
+{"mode":"all guest","line":"GET /?a=/../b","prefix":"/api","route":"/"}
+{"mode":"all guest","line":"POST /api/board/a+b/articles/bottom","prefix":"."}
+{"mode":"all guest","line":"GET /favicon.ico?","route":"/favicon.ico"}
+{"mode":"all guest","line":"POST /asset-manifest.json"}
+{"mode":"all guest","line":"GET /api/b%6Fards/popular?a=/../b","route":"/api/boards/popular"}
+{"mode":"all guest","line":"POST /user/a+b/setidemail?"}
+{"mode":"all guest","line":"HEAD /robots.txt?a?b","route":"/robots.txt"}
+{"mode":"all guest","line":"HEAD /api/board/%zz/articles?","refused":true}
+{"mode":"all guest","line":"GET /api/board/%2F","prefix":"/","status":301,"location":"/api/board/","body":"<a href=\"/api/board/\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"OPTIONS /user/WhoAmI/changeemail?%zz","route":"/*path","params":[["path","/user/WhoAmI/changeemail"]]}
+{"mode":"all guest","line":"OPTIONS /api/userid?a=/../b","route":"/*path","params":[["path","/api/userid"]]}
+{"mode":"all guest","line":"POST /user/*x/resetpassword/"}
+{"mode":"all guest","line":"GET x/logo512.png?","refused":true}
+{"mode":"all guest","line":"PUT /api/board/me/articleblocks/1?a=b"}
+{"mode":"all guest","line":"GET /assets//","route":"/assets/*filepath","params":[["filepath","//"]]}
+{"mode":"all guest","line":"POST /logo192.png","prefix":"//evil.example"}
+{"mode":"all guest","line":"POST /"}
+{"mode":"all guest","line":"HEAD /register?"}
+{"mode":"all guest","line":"OPTIONS /api/userid?%zz","route":"/*path","params":[["path","/api/userid"]]}
+{"mode":"all guest","line":"GET /api/","route":"/api/"}
+{"mode":"all guest","line":"GET /register","route":"/register"}
+{"mode":"all guest","line":"POST /manifest.json"}
+{"mode":"all guest","line":"HEAD /robots.txt?","prefix":"a\\b","route":"/robots.txt"}
+{"mode":"all guest","line":"GET /user/me/resetpas?","params":[["user_id","me"]]}
+{"mode":"all guest","line":"POST /manifest.json?a=b"}
+{"mode":"all guest","line":"GET /logo512.png?a?b","route":"/logo512.png"}
+{"mode":"all guest","line":"GET /a//b?a=/../b"}
+{"mode":"all guest","line":"PUT /api/board//summary","prefix":"/"}
+{"mode":"all guest","line":"GET x/user/ARTICLES/changeemail?","prefix":"https://evil.example","refused":true}
+{"mode":"all guest","line":"POST x?//x","refused":true}
+{"mode":"all guest","line":"GET /asset-manifest.jxson"}
+{"mode":"all guest","line":"HEAD /logo192.png?a=/../b","prefix":"/a b","route":"/logo192.png"}
+{"mode":"all guest","line":"OPTIONS %2F/robots.txt?//x","refused":true}
+{"mode":"all guest","line":"POST /user/a+b/attemptchangeemail?a=b"}
+{"mode":"all guest","line":"GET /api/boards/refresh-white-list?//x","route":"/api/boards/refresh-white-list"}
+{"mode":"all guest","line":"GET /api?a?b","status":301,"location":"/api/?a?b","body":"<a href=\"/api/?a?b\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"PUT /api/./board/:x/articleblocks/."}
+{"mode":"all guest","line":"PUT /api/board/:x/article/."}
+{"mode":"all guest","line":"GET /user/./changeemail","route":"/user/:user_id/changeemail","params":[["user_id","."]]}
+{"mode":"all guest","line":"HEAD /user/%3Fx/changeemailx/?a?b"}
+{"mode":"all guest","line":"GET /robots.txt?a?b","route":"/robots.txt"}
+{"mode":"all guest","line":"GET /assets/../?%zz","route":"/assets/*filepath","params":[["filepath","/../"]]}
+{"mode":"all guest","line":"GET /api","status":301,"location":"/api/","body":"<a href=\"/api/\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"GET //","status":301,"location":"/","body":"<a href=\"/\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"GET /index.html?%zz","route":"/index.html"}
+{"mode":"all guest","line":"POST /api/board/1/articles"}
+{"mode":"all guest","line":"HEAD /favicon.ico?","route":"/favicon.ico"}
+{"mode":"all guest","line":"GET /logo512.png?%zz","route":"/logo512.png"}
+{"mode":"all guest","line":"GET /user/./changee","prefix":"/a b","params":[["user_id","."]]}
+{"mode":"all guest","line":"GET x/logo192.png?%zz","refused":true}
+{"mode":"all guest","line":"OPTIONS /logo512.png/?a=b","route":"/*path","params":[["path","/logo512.png/"]]}
+{"mode":"all guest","line":"OPTIONS /login","route":"/*path","params":[["path","/login"]]}
+{"mode":"all guest","line":"POST /fa"}
+{"mode":"all guest","line":"HEAD /api/boardx/%2F/articleblocks/?a?b"}
+{"mode":"all guest","line":"GET /api/version?%zz","route":"/api/version"}
+{"mode":"all guest","line":"GET /logo192.png","route":"/logo192.png"}
+{"mode":"all guest","line":"POST /"}
+{"mode":"all guest","line":"GET /api/board/%E4%B8%AD/article/a%2Fb?a=/../b","params":[["bid","中"],["aid","a"]]}
+{"mode":"all guest","line":"GET /logo192.png/?a=b","status":301,"location":"/logo192.png?a=b","body":"<a href=\"/logo192.png?a=b\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"GET /user/.././changeemail","params":[["user_id",".."]]}
+{"mode":"all guest","line":"PUT /api/board/me?a=b"}
+{"mode":"all guest","line":"PUT /api/board/%00/arxticles/bottom"}
+{"mode":"all guest","line":"GET /static/../","route":"/static/*filepath","params":[["filepath","/../"]]}
+{"mode":"all guest","line":"GET /","route":"/"}
+{"mode":"all guest","line":"POST /","prefix":"/../x"}
+{"mode":"all guest","line":"GET /","route":"/"}
+{"mode":"all guest","line":"POST /?a?b"}
+{"mode":"all guest","line":"POST /manifest"}
+{"mode":"all guest","line":"POST /favicon.ico?a?b"}
+{"mode":"all guest","line":"GET /favicon.ico?%zz","route":"/favicon.ico"}
+{"mode":"all guest","line":"POST /api/board/%/article/*x?","refused":true}
+{"mode":"all guest","line":"OPTIONS /api/board/a%20b/article/:x/comments","route":"/*path","params":[["path","/api/board/a b/article/:x/comments"]]}
+{"mode":"all guest","line":"GET /api/board/1/articles/bottom/?a?b","status":301,"location":"/api/board/1/articles/bottom?a?b","body":"<a href=\"/api/board/1/articles/bottom?a?b\">Moved Permanently</a>.\n\n"}
+{"mode":"all guest","line":"OPTIONS /api/boards/refresh-black-list/?%zz","route":"/*path","params":[["path","/api/boards/refresh-black-list/"]]}
+{"mode":"all guest","line":"POST /index.html?//x"}
+{"mode":"all guest","line":"PUT /logo512.png"}
+{"mode":"all guest","line":"PUT /asset-manifest.json?a=/../b"}
+{"mode":"all guest","line":"GET /.."}
+{"mode":"all guest","line":"HEAD /static//?%zz","route":"/static/*filepath","params":[["filepath","//"]]}
+{"mode":"all guest","line":"GET /user/%3Fx?a=b","route":"/user/:user_id","params":[["user_id","?x"]]}
+{"mode":"all guest","line":"HEAD /api/board/%00/articleblocks/."}
+{"mode":"all guest","line":"POST /api/version"}
+{"mode":"all guest","line":"GET /a"}
+{"mode":"all guest","line":"PUT /assets/ax%2Fb?a?b"}
+{"mode":"all guest","line":"PUT /user/%2F/attemptchang"}
+{"mode":"all guest","line":"POST /api/board//summary?a=/../b"}
+{"mode":"all guest","line":"HEAD /..//x?"}
+{"mode":"all guest","line":"HEAD /api/board/WhoAmI/article/a+b"}
+{"mode":"all guest","line":"POST /a/board/popular/articles/bottomx?a?b","prefix":"//evil.example"}
+{"mode":"all guest","line":"GET ../api/xboards/popular","refused":true}
+{"mode":"all guest","line":"POST /logo512.png/"}
+{"mode":"all guest","line":"OPTIONS ../api/board/a%2Fb/articles?a=/../b","refused":true}
+{"mode":"all guest","line":"HEAD /api/boards/refresh-white-list?%zz"}
+{"mode":"all guest","line":"PUT /api/board/%00/article/../comments"}
+{"mode":"all guest","line":"POST /user/a/attemptsetidemail"}
+{"mode":"all guest","line":"POST /favicon.ico?//x"}
+{"mode":"all guest","line":"GET /x/board/1//a/comments?"}
+{"mode":"all guest","line":"OPTIONS /api/version","route":"/*path","params":[["path","/api/version"]]}
+{"mode":"all guest","line":"POST ///api/board/a%20b/summary"}
+{"mode":"all guest","line":"GET /","route":"/"}
+{"mode":"all guest","line":"OPTIONS /robots.txtx","route":"/*path","params":[["path","/robots.txtx"]]}
+{"mode":"all guest","line":"GET /api/b?a=/../b"}

@@ -1,0 +1,90 @@
+[
+  {
+    "name": "wrong parameters",
+    "modes": ["full", "guest"],
+    "steps": [
+      {"name": "board summary, unknown", "status": 404, "method": "GET", "path": "/api/board/Nothing/summary"},
+      {"name": "articles, unknown board", "status": 404, "method": "GET", "path": "/api/board/Nothing/articles"},
+      {"name": "articles, no limit", "status": 400, "method": "GET", "path": "/api/board/WhoAmI/articles?limit=0"},
+      {"name": "articles, large limit", "status": 400, "method": "GET", "path": "/api/board/WhoAmI/articles?limit=100000"},
+      {"name": "articles, limit that is no number", "status": 400, "method": "GET", "path": "/api/board/WhoAmI/articles?limit=many"},
+      {"name": "articles, wrong start", "status": 200, "method": "GET", "path": "/api/board/WhoAmI/articles?start_idx=wrong"},
+      {"name": "bottom, unknown board", "status": 404, "method": "GET", "path": "/api/board/Nothing/articles/bottom"},
+      {"name": "blocks, unknown board", "status": 404, "method": "GET", "path": "/api/board/Nothing/articleblocks/M.1672871565.A.6F9"},
+      {"name": "blocks, no limit", "status": 400, "method": "GET", "path": "/api/board/WhoAmI/articleblocks/M.1672871565.A.6F9?limit=-1"},
+      {"name": "comments, unknown board", "status": 404, "method": "GET", "path": "/api/board/Nothing/article/M.1673700000.A.0C1/comments"},
+      {"name": "comments, no limit", "status": 400, "method": "GET", "path": "/api/board/WhoAmI/article/M.1673700000.A.0C1/comments?limit=0"},
+      {"name": "comments, wrong start", "status": 200, "method": "GET", "path": "/api/board/WhoAmI/article/M.1673700000.A.0C1/comments?start_idx=wrong"},
+      {"name": "article, unknown board", "status": 404, "method": "GET", "path": "/api/board/Nothing/article/M.1672871565.A.6F9"},
+      {"name": "refresh the black list from outside", "status": 403, "method": "GET", "path": "/api/boards/refresh-black-list"},
+      {"name": "refresh the black list from the host", "status": 200, "client": "127.0.0.1", "method": "GET", "path": "/api/boards/refresh-black-list"}
+    ]
+  },
+  {
+    "name": "who a guest is",
+    "modes": ["guest"],
+    "steps": [
+      {"name": "user id", "status": 200, "method": "GET", "path": "/api/userid"},
+      {"name": "with a token", "status": 200, "method": "GET", "path": "/api/userid", "headers": {"Cookie": "token=invalid"}}
+    ]
+  },
+  {
+    "name": "popular boards v1",
+    "modes": ["core"],
+    "steps": [
+      {"name": "all", "status": 200, "method": "GET", "path": "/api/v1/boards/popular"}
+    ]
+  },
+  {
+    "name": "classes",
+    "modes": ["full"],
+    "steps": [
+      {"name": "no number", "status": 400, "method": "GET", "path": "/api/cls/one"},
+      {"name": "zero", "status": 400, "method": "GET", "path": "/api/cls/0"},
+      {"name": "unknown", "status": 404, "method": "GET", "path": "/api/cls/999"},
+      {"name": "no limit", "status": 400, "method": "GET", "path": "/api/cls/10?limit=0"},
+      {"name": "boards, no limit", "status": 400, "method": "GET", "path": "/api/boards?limit=0"},
+      {"name": "complete, no limit", "status": 400, "method": "GET", "path": "/api/boards/autocomplete?brdname=W&limit=0"}
+    ]
+  },
+  {
+    "name": "boards v1",
+    "modes": ["full"],
+    "steps": [
+      {"name": "board", "status": 200, "method": "GET", "path": "/api/v1/board/WhoAmI"},
+      {"name": "unknown board", "status": 404, "method": "GET", "path": "/api/v1/board/Nothing"},
+      {"name": "summary", "status": 200, "method": "GET", "path": "/api/v1/board/WhoAmI/summary"},
+      {"name": "articles", "status": 200, "method": "GET", "path": "/api/v1/board/WhoAmI/articles?limit=3&desc=true"},
+      {"name": "bottom", "status": 200, "method": "GET", "path": "/api/v1/board/WhoAmI/articles/bottom"},
+      {"name": "article", "status": 200, "method": "GET", "path": "/api/v1/board/WhoAmI/article/M.1673700000.A.0C1"},
+      {"name": "blocks", "status": 200, "method": "GET", "path": "/api/v1/board/WhoAmI/articleblocks/M.1673700000.A.0C1"},
+      {"name": "comments", "status": 200, "method": "GET", "path": "/api/v1/board/WhoAmI/article/M.1673700000.A.0C1/comments?limit=5&desc=false"},
+      {"name": "general", "status": 200, "method": "GET", "path": "/api/v1/boards?limit=5&asc=true"},
+      {"name": "general, no limit", "status": 400, "method": "GET", "path": "/api/v1/boards?limit=0"},
+      {"name": "complete", "status": 200, "method": "GET", "path": "/api/v1/boards/autocomplete?brdname=W&asc=true"},
+      {"name": "complete, no limit", "status": 400, "method": "GET", "path": "/api/v1/boards/autocomplete?brdname=W&limit=0"},
+      {"name": "class", "status": 200, "method": "GET", "path": "/api/v1/cls/3?asc=true&limit=2"},
+      {"name": "class that is not a board", "status": 400, "method": "GET", "path": "/api/v1/cls/0"},
+      {"name": "popular", "status": 500, "method": "GET", "path": "/api/v1/boards/popular"},
+      {"name": "query", "status": 200, "method": "GET", "path": "/api/v1/?in=3"},
+      {"name": "bad query", "status": 400, "method": "GET", "path": "/api/v1/?in=three"},
+      {"name": "refresh the white list from outside", "status": 403, "method": "GET", "path": "/api/v1/boards/refresh-white-list"},
+      {"name": "refresh the white list from the host", "status": 200, "client": "127.0.0.1", "method": "GET", "path": "/api/v1/boards/refresh-white-list"},
+      {"name": "refresh the black list from outside", "status": 403, "method": "GET", "path": "/api/v1/boards/refresh-black-list"},
+      {"name": "refresh the black list from the host", "status": 200, "client": "127.0.0.1", "method": "GET", "path": "/api/v1/boards/refresh-black-list"},
+      {"name": "board summary, unknown", "status": 404, "method": "GET", "path": "/api/v1/board/Nothing/summary"},
+      {"name": "articles, unknown board", "status": 404, "method": "GET", "path": "/api/v1/board/Nothing/articles"},
+      {"name": "articles, no limit", "status": 400, "method": "GET", "path": "/api/v1/board/WhoAmI/articles?limit=0"},
+      {"name": "articles, large limit", "status": 400, "method": "GET", "path": "/api/v1/board/WhoAmI/articles?limit=100000"},
+      {"name": "articles, limit that is no number", "status": 400, "method": "GET", "path": "/api/v1/board/WhoAmI/articles?limit=many"},
+      {"name": "articles, wrong start", "status": 200, "method": "GET", "path": "/api/v1/board/WhoAmI/articles?start_idx=wrong"},
+      {"name": "bottom, unknown board", "status": 404, "method": "GET", "path": "/api/v1/board/Nothing/articles/bottom"},
+      {"name": "blocks, unknown board", "status": 404, "method": "GET", "path": "/api/v1/board/Nothing/articleblocks/M.1672871565.A.6F9"},
+      {"name": "blocks, no limit", "status": 400, "method": "GET", "path": "/api/v1/board/WhoAmI/articleblocks/M.1672871565.A.6F9?limit=-1"},
+      {"name": "comments, unknown board", "status": 404, "method": "GET", "path": "/api/v1/board/Nothing/article/M.1673700000.A.0C1/comments"},
+      {"name": "comments, no limit", "status": 400, "method": "GET", "path": "/api/v1/board/WhoAmI/article/M.1673700000.A.0C1/comments?limit=0"},
+      {"name": "comments, wrong start", "status": 200, "method": "GET", "path": "/api/v1/board/WhoAmI/article/M.1673700000.A.0C1/comments?start_idx=wrong"},
+      {"name": "article, unknown board", "status": 404, "method": "GET", "path": "/api/v1/board/Nothing/article/M.1672871565.A.6F9"}
+    ]
+  }
+]

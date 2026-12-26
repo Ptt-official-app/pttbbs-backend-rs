@@ -1,0 +1,2113 @@
+{
+ "secrets": {
+  "email_token": "dSNXJr_FQDbQGCKj20et4S_u4WWD9nTzBf-Vs-_Ddvk",
+  "lock_token": "1798185165230618340",
+  "callback_secret": "JcSHCbf1RRaF7X013elv5A"
+ },
+ "mongo": {
+  "access_token": [
+   {
+    "access_token": "<測試> & \"\\\u2028",
+    "user_id": "SYSOP",
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    }
+   }
+  ],
+  "article": [
+   {
+    "baid": "1_board:content",
+    "aid": "content",
+    "bid": "1_board",
+    "bbs": "批踢踢實業坊",
+    "content": [
+     [
+      {
+       "utf8": "<測試> & \"\\\u2028",
+       "big5": {
+        "$binary": {
+         "base64": "tPo=",
+         "subType": "00"
+        }
+       },
+       "dbcs": {
+        "$binary": {
+         "base64": "",
+         "subType": "00"
+        }
+       },
+       "dbcsstr": "dbcs",
+       "color0": {
+        "f": {
+         "$numberInt": "30"
+        },
+        "b": {
+         "$numberInt": "47"
+        },
+        "k": false,
+        "h": true,
+        "r": false
+       },
+       "color1": {
+        "f": {
+         "$numberInt": "37"
+        },
+        "b": {
+         "$numberInt": "40"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       }
+      },
+      {
+       "utf8": "",
+       "big5": null,
+       "dbcs": null,
+       "dbcsstr": "",
+       "color0": {
+        "f": {
+         "$numberInt": "0"
+        },
+        "b": {
+         "$numberInt": "0"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       },
+       "color1": {
+        "f": {
+         "$numberInt": "0"
+        },
+        "b": {
+         "$numberInt": "0"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       }
+      }
+     ],
+     [],
+     null
+    ],
+    "content_id": "",
+    "content_md5": "md5",
+    "content_prefix": [],
+    "content_update_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    },
+    "host": "臺灣",
+    "ip": "127.0.0.1",
+    "signature_dbcs": {
+     "$binary": {
+      "base64": "",
+      "subType": "00"
+     }
+    },
+    "signature_md5": "signature",
+    "content_mtime_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    },
+    "first_comments_last_time_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    },
+    "first_comments_md5": "first",
+    "first_comments_update_nano_ts": {
+     "$numberLong": "1234567890123456790"
+    },
+    "rank": {
+     "$numberInt": "-2"
+    },
+    "rank_to_update_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    },
+    "comments_update_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    },
+    "n_comments": {
+     "$numberInt": "0"
+    }
+   },
+   {
+    "bid": "1_board",
+    "aid": "deleted",
+    "baid": "1_board:deleted",
+    "class": "閒聊",
+    "create_time_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    },
+    "full_title": "Fw: [閒聊] ab",
+    "is_bottom": true,
+    "mode": {
+     "$numberInt": "2"
+    },
+    "money": {
+     "$numberInt": "4"
+    },
+    "mtime_nano_ts": {
+     "$numberLong": "1234567890123456790"
+    },
+    "n_comments": {
+     "$numberInt": "5"
+    },
+    "owner": "SYSOP",
+    "pttidx": "1234567890@deleted",
+    "rank": {
+     "$numberInt": "6"
+    },
+    "recommend": {
+     "$numberInt": "3"
+    },
+    "subject_type": {
+     "$numberInt": "2"
+    },
+    "title": "ab",
+    "title_regex": [
+     "a",
+     "b",
+     "ab"
+    ],
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456790"
+    },
+    "deleted": true
+   },
+   {
+    "baid": "1_board:summary",
+    "aid": "summary",
+    "bid": "1_board",
+    "class": "閒聊",
+    "create_time_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    },
+    "full_title": "Fw: [閒聊] ab",
+    "is_bottom": true,
+    "mode": {
+     "$numberInt": "2"
+    },
+    "money": {
+     "$numberInt": "4"
+    },
+    "mtime_nano_ts": {
+     "$numberLong": "1234567890123456790"
+    },
+    "n_comments": {
+     "$numberInt": "5"
+    },
+    "owner": "SYSOP",
+    "pttidx": "1234567890@summary",
+    "rank": {
+     "$numberInt": "6"
+    },
+    "recommend": {
+     "$numberInt": "3"
+    },
+    "subject_type": {
+     "$numberInt": "2"
+    },
+    "title": "ab",
+    "title_regex": [
+     "a",
+     "b",
+     "ab"
+    ],
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    }
+   },
+   {
+    "bid": "1_board",
+    "aid": "whole",
+    "baid": "1_board:whole",
+    "bbs": "批踢踢實業坊",
+    "class": "測試",
+    "comments_update_nano_ts": {
+     "$numberLong": "1234567890123456797"
+    },
+    "content": [
+     [
+      {
+       "utf8": "<測試> & \"\\\u2028",
+       "big5": {
+        "$binary": {
+         "base64": "tPo=",
+         "subType": "00"
+        }
+       },
+       "dbcs": {
+        "$binary": {
+         "base64": "",
+         "subType": "00"
+        }
+       },
+       "dbcsstr": "dbcs",
+       "color0": {
+        "f": {
+         "$numberInt": "30"
+        },
+        "b": {
+         "$numberInt": "47"
+        },
+        "k": false,
+        "h": true,
+        "r": false
+       },
+       "color1": {
+        "f": {
+         "$numberInt": "37"
+        },
+        "b": {
+         "$numberInt": "40"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       }
+      },
+      {
+       "utf8": "",
+       "big5": null,
+       "dbcs": null,
+       "dbcsstr": "",
+       "color0": {
+        "f": {
+         "$numberInt": "0"
+        },
+        "b": {
+         "$numberInt": "0"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       },
+       "color1": {
+        "f": {
+         "$numberInt": "0"
+        },
+        "b": {
+         "$numberInt": "0"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       }
+      }
+     ],
+     [],
+     null
+    ],
+    "content_id": "content",
+    "content_md5": "md5",
+    "content_mtime_nano_ts": {
+     "$numberLong": "1234567890123456792"
+    },
+    "content_prefix": [
+     [
+      {
+       "utf8": "<測試> & \"\\\u2028",
+       "big5": {
+        "$binary": {
+         "base64": "tPo=",
+         "subType": "00"
+        }
+       },
+       "dbcs": {
+        "$binary": {
+         "base64": "",
+         "subType": "00"
+        }
+       },
+       "dbcsstr": "dbcs",
+       "color0": {
+        "f": {
+         "$numberInt": "30"
+        },
+        "b": {
+         "$numberInt": "47"
+        },
+        "k": false,
+        "h": true,
+        "r": false
+       },
+       "color1": {
+        "f": {
+         "$numberInt": "37"
+        },
+        "b": {
+         "$numberInt": "40"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       }
+      },
+      {
+       "utf8": "",
+       "big5": null,
+       "dbcs": null,
+       "dbcsstr": "",
+       "color0": {
+        "f": {
+         "$numberInt": "0"
+        },
+        "b": {
+         "$numberInt": "0"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       },
+       "color1": {
+        "f": {
+         "$numberInt": "0"
+        },
+        "b": {
+         "$numberInt": "0"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       }
+      }
+     ]
+    ],
+    "content_update_nano_ts": {
+     "$numberLong": "1234567890123456793"
+    },
+    "create_time_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    },
+    "deleted": true,
+    "filename": "M.1234567890.A.ABC",
+    "first_comments_last_time_nano_ts": {
+     "$numberLong": "1234567890123456794"
+    },
+    "first_comments_md5": "first",
+    "first_comments_update_nano_ts": {
+     "$numberLong": "1234567890123456795"
+    },
+    "full_title": "Re: [測試] <測試> & \"\\\u2028",
+    "host": "臺灣",
+    "ip": "127.0.0.1",
+    "is_bottom": true,
+    "mode": {
+     "$numberInt": "255"
+    },
+    "money": {
+     "$numberLong": "1099511627776"
+    },
+    "mtime_nano_ts": {
+     "$numberLong": "1234567890123456790"
+    },
+    "n_comments": {
+     "$numberInt": "7"
+    },
+    "owner": "SYSOP",
+    "pttidx": "1234567890@whole",
+    "rank": {
+     "$numberInt": "-9"
+    },
+    "rank_to_update_nano_ts": {
+     "$numberLong": "1234567890123456799"
+    },
+    "rank_update_nano_ts": {
+     "$numberLong": "1234567890123456800"
+    },
+    "recommend": {
+     "$numberInt": "-100"
+    },
+    "signature_dbcs": {
+     "$binary": {
+      "base64": "LS0KtPo=",
+      "subType": "00"
+     }
+    },
+    "signature_md5": "signature",
+    "subject_type": {
+     "$numberInt": "4"
+    },
+    "title": "<測試> & \"\\\u2028",
+    "title_regex": [
+     "測",
+     "試"
+    ],
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456791"
+    },
+    "version": {
+     "$numberInt": "1"
+    }
+   }
+  ],
+  "board": [
+   {
+    "bid": "1_whole",
+    "bms": [
+     "SYSOP",
+     "test"
+    ],
+    "brdname": "Brdname 測試",
+    "chesscountry": {
+     "$numberInt": "7"
+    },
+    "class": "Category 測試",
+    "deleted": true,
+    "end_gamble_nano_ts": {
+     "$numberLong": "1234567890123456814"
+    },
+    "fast_recommend_pause_nano_ts": {
+     "$numberLong": "1234567890123456815"
+    },
+    "flag": {
+     "$numberLong": "2147483653"
+    },
+    "is_aligned_comment": true,
+    "is_angel_anony": true,
+    "is_anony": true,
+    "is_bm_mask_content": true,
+    "is_board_member_only_post": true,
+    "is_cooldown": true,
+    "is_default_anony": true,
+    "is_group_board": true,
+    "is_guest_post": true,
+    "is_hide": true,
+    "is_ip_log_comment": true,
+    "is_no_boo": true,
+    "is_no_comment": true,
+    "is_no_credit": true,
+    "is_no_reply": true,
+    "is_no_self_del_post": true,
+    "is_no_stats": true,
+    "is_over_18": true,
+    "is_over_18_update_nano_ts": {
+     "$numberLong": "1234567890123456825"
+    },
+    "is_popular": true,
+    "is_post_mask": true,
+    "is_sym_link": true,
+    "is_vote_board": true,
+    "is_warn_eol": true,
+    "last_post_time_nano_ts": {
+     "$numberLong": "1234567890123456800"
+    },
+    "last_set_time_nano_ts": {
+     "$numberLong": "1234567890123456810"
+    },
+    "lemmy_id": {
+     "$numberInt": "58"
+    },
+    "lemmy_update_ns": {
+     "$numberLong": "1234567890123456848"
+    },
+    "nuser": {
+     "$numberInt": "8"
+    },
+    "parent": "1_board",
+    "perm": {
+     "$numberLong": "2147483653"
+    },
+    "post_expire": {
+     "$numberInt": "-2147483648"
+    },
+    "post_limit_bad_post": {
+     "$numberInt": "16"
+    },
+    "post_limit_logins": {
+     "$numberInt": "14"
+    },
+    "post_tmpl": [
+     true,
+     false
+    ],
+    "post_type": [
+     "a",
+     "<測試> & \"\\\u2028"
+    ],
+    "pttbid": {
+     "$numberInt": "-2147483648"
+    },
+    "pttgid": {
+     "$numberInt": "-2147483648"
+    },
+    "pttidxclass": "IdxByClass 測試",
+    "pttidxname": "IdxByName 測試",
+    "the_type": "BoardType 測試",
+    "title": "<測試> & \"\\\u2028",
+    "total": {
+     "$numberLong": "1099511627776"
+    },
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456817"
+    },
+    "update_time_nano_ts": {
+     "$numberLong": "1234567890123456801"
+    },
+    "version": {
+     "$numberInt": "1"
+    },
+    "vote": {
+     "$numberInt": "-18"
+    },
+    "vote_limit_bad_post": {
+     "$numberInt": "-15"
+    },
+    "vote_limit_logins": {
+     "$numberInt": "13"
+    },
+    "vtime_nano_ts": {
+     "$numberLong": "1234567890123456808"
+    }
+   },
+   {
+    "bid": "2_summary",
+    "bms": [],
+    "brdname": "summary",
+    "class": "Category 測試",
+    "flag": {
+     "$numberLong": "2147483653"
+    },
+    "is_aligned_comment": true,
+    "is_angel_anony": true,
+    "is_anony": true,
+    "is_bm_mask_content": true,
+    "is_board_member_only_post": true,
+    "is_cooldown": true,
+    "is_default_anony": true,
+    "is_group_board": true,
+    "is_guest_post": true,
+    "is_hide": true,
+    "is_ip_log_comment": true,
+    "is_no_boo": true,
+    "is_no_comment": true,
+    "is_no_credit": true,
+    "is_no_reply": true,
+    "is_no_self_del_post": true,
+    "is_no_stats": true,
+    "is_over_18": true,
+    "is_over_18_update_nano_ts": {
+     "$numberLong": "1234567890123456809"
+    },
+    "is_popular": true,
+    "is_post_mask": true,
+    "is_sym_link": true,
+    "is_vote_board": true,
+    "is_warn_eol": true,
+    "last_post_time_nano_ts": {
+     "$numberLong": "1234567890123456799"
+    },
+    "lemmy_id": {
+     "$numberInt": "-42"
+    },
+    "lemmy_update_ns": {
+     "$numberLong": "1234567890123456832"
+    },
+    "nuser": {
+     "$numberInt": "7"
+    },
+    "parent": "1_board",
+    "pttbid": {
+     "$numberInt": "2"
+    },
+    "pttgid": {
+     "$numberInt": "-2147483648"
+    },
+    "pttidxclass": "IdxByClass 測試",
+    "pttidxname": "IdxByName 測試",
+    "the_type": "BoardType 測試",
+    "title": "<測試> & \"\\\u2028",
+    "total": {
+     "$numberLong": "1099511627776"
+    },
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456801"
+    }
+   },
+   {
+    "bid": "3_detail",
+    "bms": null,
+    "brdname": "detail",
+    "chesscountry": {
+     "$numberInt": "7"
+    },
+    "class": "Category 測試",
+    "end_gamble_nano_ts": {
+     "$numberLong": "1234567890123456813"
+    },
+    "fast_recommend_pause_nano_ts": {
+     "$numberLong": "1234567890123456814"
+    },
+    "flag": {
+     "$numberLong": "2147483653"
+    },
+    "last_post_time_nano_ts": {
+     "$numberLong": "1234567890123456799"
+    },
+    "last_set_time_nano_ts": {
+     "$numberLong": "1234567890123456809"
+    },
+    "nuser": {
+     "$numberInt": "7"
+    },
+    "parent": "1_board",
+    "perm": {
+     "$numberLong": "2147483653"
+    },
+    "post_expire": {
+     "$numberInt": "-2147483648"
+    },
+    "post_limit_bad_post": {
+     "$numberInt": "-15"
+    },
+    "post_limit_logins": {
+     "$numberInt": "13"
+    },
+    "post_tmpl": [],
+    "post_type": [
+     "a",
+     "<測試> & \"\\\u2028"
+    ],
+    "pttbid": {
+     "$numberInt": "3"
+    },
+    "pttgid": {
+     "$numberInt": "-2147483648"
+    },
+    "pttidxclass": "IdxByClass 測試",
+    "pttidxname": "IdxByName 測試",
+    "the_type": "BoardType 測試",
+    "title": "<測試> & \"\\\u2028",
+    "total": {
+     "$numberLong": "1099511627776"
+    },
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456816"
+    },
+    "update_time_nano_ts": {
+     "$numberLong": "1234567890123456800"
+    },
+    "vote": {
+     "$numberInt": "17"
+    },
+    "vote_limit_bad_post": {
+     "$numberInt": "14"
+    },
+    "vote_limit_logins": {
+     "$numberInt": "-12"
+    },
+    "vtime_nano_ts": {
+     "$numberLong": "1234567890123456807"
+    }
+   }
+  ],
+  "board_banuser": [
+   {
+    "user_id": "UserID",
+    "bid": "1_board",
+    "end_nano_ts": {
+     "$numberLong": "1234567890123456792"
+    },
+    "poster_id": "PosterID",
+    "reason": "Reason 測試",
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456795"
+    }
+   }
+  ],
+  "board_friend": [
+   {
+    "user_id": "UserID",
+    "bid": "1_board",
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456792"
+    }
+   }
+  ],
+  "client": [
+   {
+    "client_id": "full",
+    "apptype": {
+     "$numberInt": "2"
+    },
+    "client_name": "<測試> & \"\\\u2028",
+    "client_type": "app",
+    "grants": [
+     "authorization_code"
+    ],
+    "ip": "127.0.0.1",
+    "logout_redirect_uris": [],
+    "redirect_uris": [
+     "https://example.com/cb"
+    ],
+    "resps": [
+     "code"
+    ],
+    "token_type": {
+     "$numberInt": "1"
+    },
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    }
+   },
+   {
+    "client_id": "new",
+    "apptype": {
+     "$numberInt": "1"
+    },
+    "client_name": "",
+    "client_type": "web",
+    "grants": [
+     "urn:ietf:params:oauth:grant-type:jwt-bearer",
+     "authorization_code",
+     "refresh_token"
+    ],
+    "ip": "",
+    "logout_redirect_uris": null,
+    "redirect_uris": null,
+    "resps": [
+     "code",
+     "id_token token",
+     "id_token"
+    ],
+    "token_type": {
+     "$numberInt": "1"
+    },
+    "update_nano_ts": {
+     "$numberLong": "1"
+    }
+   }
+  ],
+  "comment": [
+   {
+    "bid": "1_board",
+    "aid": "whole",
+    "cid": "empty",
+    "content": null,
+    "create_time_nano_ts": {
+     "$numberLong": "0"
+    },
+    "dbcs": null,
+    "dbcsstr": "",
+    "edit_nano_ts": {
+     "$numberLong": "0"
+    },
+    "host": "",
+    "ip": "",
+    "md5": "",
+    "owner": "",
+    "refids": [],
+    "sort_time_nano_ts": {
+     "$numberLong": "0"
+    },
+    "the_date": "",
+    "type": {
+     "$numberInt": "0"
+    },
+    "update_nano_ts": {
+     "$numberLong": "0"
+    }
+   },
+   {
+    "cid": "full",
+    "aid": "whole",
+    "bid": "1_board",
+    "content": [
+     [
+      {
+       "utf8": "<測試> & \"\\\u2028",
+       "big5": {
+        "$binary": {
+         "base64": "tPo=",
+         "subType": "00"
+        }
+       },
+       "dbcs": {
+        "$binary": {
+         "base64": "",
+         "subType": "00"
+        }
+       },
+       "dbcsstr": "dbcs",
+       "color0": {
+        "f": {
+         "$numberInt": "30"
+        },
+        "b": {
+         "$numberInt": "47"
+        },
+        "k": false,
+        "h": true,
+        "r": false
+       },
+       "color1": {
+        "f": {
+         "$numberInt": "37"
+        },
+        "b": {
+         "$numberInt": "40"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       }
+      },
+      {
+       "utf8": "",
+       "big5": null,
+       "dbcs": null,
+       "dbcsstr": "",
+       "color0": {
+        "f": {
+         "$numberInt": "0"
+        },
+        "b": {
+         "$numberInt": "0"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       },
+       "color1": {
+        "f": {
+         "$numberInt": "0"
+        },
+        "b": {
+         "$numberInt": "0"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       }
+      }
+     ],
+     [],
+     null
+    ],
+    "create_time_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    },
+    "dbcs": {
+     "$binary": {
+      "base64": "scA=",
+      "subType": "00"
+     }
+    },
+    "dbcsstr": "推",
+    "edit_nano_ts": {
+     "$numberLong": "1234567890123456794"
+    },
+    "first_create_time_nano_ts": {
+     "$numberLong": "1234567890123456790"
+    },
+    "host": "臺灣",
+    "inferred_create_time_nano_ts": {
+     "$numberLong": "1234567890123456791"
+    },
+    "ip": "127.0.0.1",
+    "md5": "md5",
+    "new_create_time_nano_ts": {
+     "$numberLong": "1234567890123456792"
+    },
+    "owner": "SYSOP",
+    "refids": [
+     "other"
+    ],
+    "sort_time_nano_ts": {
+     "$numberLong": "1234567890123456793"
+    },
+    "the_date": "02/29 12:34",
+    "type": {
+     "$numberInt": "5"
+    },
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    }
+   },
+   {
+    "cid": "removed",
+    "aid": "whole",
+    "bid": "1_board",
+    "content": null,
+    "create_time_nano_ts": {
+     "$numberLong": "0"
+    },
+    "dbcs": null,
+    "dbcsstr": "",
+    "delete_reason": "reason",
+    "edit_nano_ts": {
+     "$numberLong": "0"
+    },
+    "host": "",
+    "ip": "",
+    "md5": "",
+    "owner": "",
+    "refids": null,
+    "sort_time_nano_ts": {
+     "$numberLong": "0"
+    },
+    "the_date": "",
+    "type": {
+     "$numberInt": "0"
+    },
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    },
+    "deleted": true
+   }
+  ],
+  "content_block": [
+   {
+    "idx": {
+     "$numberInt": "0"
+    },
+    "bid": "1_board",
+    "Cid": "content",
+    "aid": "whole",
+    "content": [
+     [
+      {
+       "utf8": "<測試> & \"\\\u2028",
+       "big5": {
+        "$binary": {
+         "base64": "tPo=",
+         "subType": "00"
+        }
+       },
+       "dbcs": {
+        "$binary": {
+         "base64": "",
+         "subType": "00"
+        }
+       },
+       "dbcsstr": "dbcs",
+       "color0": {
+        "f": {
+         "$numberInt": "30"
+        },
+        "b": {
+         "$numberInt": "47"
+        },
+        "k": false,
+        "h": true,
+        "r": false
+       },
+       "color1": {
+        "f": {
+         "$numberInt": "37"
+        },
+        "b": {
+         "$numberInt": "40"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       }
+      },
+      {
+       "utf8": "",
+       "big5": null,
+       "dbcs": null,
+       "dbcsstr": "",
+       "color0": {
+        "f": {
+         "$numberInt": "0"
+        },
+        "b": {
+         "$numberInt": "0"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       },
+       "color1": {
+        "f": {
+         "$numberInt": "0"
+        },
+        "b": {
+         "$numberInt": "0"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       }
+      }
+     ],
+     [],
+     null
+    ],
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    }
+   },
+   {
+    "aid": "whole",
+    "Cid": "content",
+    "bid": "1_board",
+    "idx": {
+     "$numberInt": "1"
+    },
+    "content": null,
+    "update_nano_ts": {
+     "$numberLong": "0"
+    }
+   }
+  ],
+  "man_article": [
+   {
+    "pttidx": {
+     "$numberInt": "5"
+    },
+    "bid": "1_board",
+    "level_idx": "D1",
+    "aid": "D1/M.1234567890.A.ABC",
+    "content": [
+     [
+      {
+       "utf8": "<測試> & \"\\\u2028",
+       "big5": {
+        "$binary": {
+         "base64": "tPo=",
+         "subType": "00"
+        }
+       },
+       "dbcs": {
+        "$binary": {
+         "base64": "",
+         "subType": "00"
+        }
+       },
+       "dbcsstr": "dbcs",
+       "color0": {
+        "f": {
+         "$numberInt": "30"
+        },
+        "b": {
+         "$numberInt": "47"
+        },
+        "k": false,
+        "h": true,
+        "r": false
+       },
+       "color1": {
+        "f": {
+         "$numberInt": "37"
+        },
+        "b": {
+         "$numberInt": "40"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       }
+      },
+      {
+       "utf8": "",
+       "big5": null,
+       "dbcs": null,
+       "dbcsstr": "",
+       "color0": {
+        "f": {
+         "$numberInt": "0"
+        },
+        "b": {
+         "$numberInt": "0"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       },
+       "color1": {
+        "f": {
+         "$numberInt": "0"
+        },
+        "b": {
+         "$numberInt": "0"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       }
+      }
+     ],
+     [],
+     null
+    ],
+    "content_id": "content",
+    "content_md5": "md5",
+    "content_mtime_nano_ts": {
+     "$numberLong": "1234567890123456792"
+    },
+    "content_update_nano_ts": {
+     "$numberLong": "1234567890123456793"
+    },
+    "create_time_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    },
+    "deleted": true,
+    "is_dir": true,
+    "mode": {
+     "$numberInt": "255"
+    },
+    "mtime_nano_ts": {
+     "$numberLong": "1234567890123456790"
+    },
+    "title": "<測試> & \"\\\u2028",
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456791"
+    },
+    "version": {
+     "$numberInt": "1"
+    }
+   },
+   {
+    "pttidx": {
+     "$numberInt": "1"
+    },
+    "bid": "1_board",
+    "level_idx": "",
+    "aid": "D2",
+    "create_time_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    },
+    "is_dir": true,
+    "mtime_nano_ts": {
+     "$numberLong": "1234567890123456790"
+    },
+    "title": "<測試> & \"\\\u2028",
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    }
+   },
+   {
+    "bid": "1_board",
+    "aid": "D2/M.1234567890.A.ABC",
+    "content": [
+     [
+      {
+       "utf8": "<測試> & \"\\\u2028",
+       "big5": {
+        "$binary": {
+         "base64": "tPo=",
+         "subType": "00"
+        }
+       },
+       "dbcs": {
+        "$binary": {
+         "base64": "",
+         "subType": "00"
+        }
+       },
+       "dbcsstr": "dbcs",
+       "color0": {
+        "f": {
+         "$numberInt": "30"
+        },
+        "b": {
+         "$numberInt": "47"
+        },
+        "k": false,
+        "h": true,
+        "r": false
+       },
+       "color1": {
+        "f": {
+         "$numberInt": "37"
+        },
+        "b": {
+         "$numberInt": "40"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       }
+      },
+      {
+       "utf8": "",
+       "big5": null,
+       "dbcs": null,
+       "dbcsstr": "",
+       "color0": {
+        "f": {
+         "$numberInt": "0"
+        },
+        "b": {
+         "$numberInt": "0"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       },
+       "color1": {
+        "f": {
+         "$numberInt": "0"
+        },
+        "b": {
+         "$numberInt": "0"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       }
+      }
+     ],
+     [],
+     null
+    ],
+    "content_id": "",
+    "content_md5": "md5",
+    "content_update_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    },
+    "content_mtime_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    }
+   }
+  ],
+  "man_content_block": [
+   {
+    "aid": "whole",
+    "Cid": "content",
+    "bid": "1_board",
+    "idx": {
+     "$numberInt": "0"
+    },
+    "content": [
+     [
+      {
+       "utf8": "<測試> & \"\\\u2028",
+       "big5": {
+        "$binary": {
+         "base64": "tPo=",
+         "subType": "00"
+        }
+       },
+       "dbcs": {
+        "$binary": {
+         "base64": "",
+         "subType": "00"
+        }
+       },
+       "dbcsstr": "dbcs",
+       "color0": {
+        "f": {
+         "$numberInt": "30"
+        },
+        "b": {
+         "$numberInt": "47"
+        },
+        "k": false,
+        "h": true,
+        "r": false
+       },
+       "color1": {
+        "f": {
+         "$numberInt": "37"
+        },
+        "b": {
+         "$numberInt": "40"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       }
+      },
+      {
+       "utf8": "",
+       "big5": null,
+       "dbcs": null,
+       "dbcsstr": "",
+       "color0": {
+        "f": {
+         "$numberInt": "0"
+        },
+        "b": {
+         "$numberInt": "0"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       },
+       "color1": {
+        "f": {
+         "$numberInt": "0"
+        },
+        "b": {
+         "$numberInt": "0"
+        },
+        "k": false,
+        "h": false,
+        "r": false
+       }
+      }
+     ],
+     [],
+     null
+    ],
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    }
+   },
+   {
+    "idx": {
+     "$numberInt": "1"
+    },
+    "bid": "1_board",
+    "Cid": "content",
+    "aid": "whole",
+    "content": null,
+    "update_nano_ts": {
+     "$numberLong": "0"
+    }
+   }
+  ],
+  "oidc_key": [
+   {
+    "key_id": "key",
+    "client_id": "full",
+    "key": {
+     "$binary": {
+      "base64": "AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8=",
+      "subType": "00"
+     }
+    }
+   },
+   {
+    "key_id": "no key",
+    "client_id": "full",
+    "key": null
+   }
+  ],
+  "rank": [
+   {
+    "bid": "1_board",
+    "aid": "whole",
+    "owner": "SYSOP",
+    "rank": {
+     "$numberInt": "-1"
+    },
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    }
+   }
+  ],
+  "user": [
+   {
+    "user_id": "detail",
+    "angel": "MyAngel",
+    "bad_post": {
+     "$numberInt": "47"
+    },
+    "career": "Career 測試",
+    "chc_lose": {
+     "$numberInt": "34"
+    },
+    "chc_tie": {
+     "$numberInt": "35"
+    },
+    "chc_win": {
+     "$numberInt": "-33"
+    },
+    "chess_rank": {
+     "$numberInt": "49"
+    },
+    "conn6_lose": {
+     "$numberInt": "37"
+    },
+    "conn6_tie": {
+     "$numberInt": "38"
+    },
+    "conn6_win": {
+     "$numberInt": "-36"
+    },
+    "dark_lose": {
+     "$numberInt": "43"
+    },
+    "dark_tie": {
+     "$numberInt": "44"
+    },
+    "dark_win": {
+     "$numberInt": "-42"
+    },
+    "exmail": {
+     "$numberLong": "2147483669"
+    },
+    "first_login_nano_ts": {
+     "$numberLong": "1234567890123456799"
+    },
+    "five_lose": {
+     "$numberInt": "31"
+    },
+    "five_tie": {
+     "$numberInt": "32"
+    },
+    "five_win": {
+     "$numberInt": "-30"
+    },
+    "flag": {
+     "$numberLong": "2147483653"
+    },
+    "go_lose": {
+     "$numberInt": "40"
+    },
+    "go_tie": {
+     "$numberInt": "41"
+    },
+    "go_win": {
+     "$numberInt": "-39"
+    },
+    "hide": true,
+    "is_government_id": true,
+    "justify": "Justify 測試",
+    "last_host": "LastHost 測試",
+    "last_ip": "LastIP 測試",
+    "last_login_nano_ts": {
+     "$numberLong": "1234567890123456800"
+    },
+    "last_seen_nano_ts": {
+     "$numberLong": "1234567890123456813"
+    },
+    "last_song_nano_ts": {
+     "$numberLong": "1234567890123456816"
+    },
+    "login_days": {
+     "$numberInt": "8"
+    },
+    "login_view": {
+     "$numberLong": "2147483676"
+    },
+    "money": {
+     "$numberLong": "1099511627776"
+    },
+    "nickname": "Nickname 測試",
+    "over18": true,
+    "pager": {
+     "$numberInt": "3"
+    },
+    "pager_ui": {
+     "$numberInt": "218"
+    },
+    "perm": {
+     "$numberLong": "2147483653"
+    },
+    "perm2": {
+     "$numberLong": "2147483653"
+    },
+    "posts": {
+     "$numberInt": "-9"
+    },
+    "pttemail": "a+<b>@example.com",
+    "realname": "<測試> & \"\\\u2028",
+    "role": {
+     "$numberLong": "2147483671"
+    },
+    "signaure": {
+     "$numberInt": "246"
+    },
+    "time_play_angel_nano_ts": {
+     "$numberLong": "1234567890123456815"
+    },
+    "time_remove_bad_post_nano_ts": {
+     "$numberLong": "1234567890123456839"
+    },
+    "time_set_angel_nano_ts": {
+     "$numberLong": "1234567890123456814"
+    },
+    "time_violate_law_nano_ts": {
+     "$numberLong": "1234567890123456840"
+    },
+    "ua_version": {
+     "$numberInt": "245"
+    },
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456842"
+    },
+    "update_nano_ts2": {
+     "$numberLong": "1234567890123456844"
+    },
+    "username": "detail",
+    "violation": {
+     "$numberInt": "29"
+    }
+   },
+   {
+    "user_id": "named",
+    "username": "<測試> & \"\\\u2028",
+    "username_ns": {
+     "$numberLong": "1234567890123456789"
+    },
+    "is_government_id": true,
+    "is_government_id_ns": {
+     "$numberLong": "1234567890123456791"
+    },
+    "over18": true
+   },
+   {
+    "user_id": "whole",
+    "angel": "MyAngel",
+    "avatar": {
+     "$binary": {
+      "base64": "tPoA",
+      "subType": "00"
+     }
+    },
+    "avatar_nano_ts": {
+     "$numberLong": "1234567890123456852"
+    },
+    "bad_post": {
+     "$numberInt": "53"
+    },
+    "career": "Career 測試",
+    "chc_lose": {
+     "$numberInt": "40"
+    },
+    "chc_tie": {
+     "$numberInt": "41"
+    },
+    "chc_win": {
+     "$numberInt": "-39"
+    },
+    "chess_rank": {
+     "$numberInt": "55"
+    },
+    "conn6_lose": {
+     "$numberInt": "43"
+    },
+    "conn6_tie": {
+     "$numberInt": "44"
+    },
+    "conn6_win": {
+     "$numberInt": "-42"
+    },
+    "cooldown_nano_ts": {
+     "$numberLong": "1234567890123456853"
+    },
+    "cooldown_update_nano_ts": {
+     "$numberLong": "1234567890123456854"
+    },
+    "dark_lose": {
+     "$numberInt": "49"
+    },
+    "dark_tie": {
+     "$numberInt": "50"
+    },
+    "dark_win": {
+     "$numberInt": "-48"
+    },
+    "deleted": true,
+    "exmail": {
+     "$numberLong": "2147483675"
+    },
+    "familyname": "FamilyName 測試",
+    "first_login_nano_ts": {
+     "$numberLong": "1234567890123456805"
+    },
+    "five_lose": {
+     "$numberInt": "37"
+    },
+    "five_tie": {
+     "$numberInt": "38"
+    },
+    "five_win": {
+     "$numberInt": "-36"
+    },
+    "flag": {
+     "$numberLong": "2147483653"
+    },
+    "givenname": "GivenName 測試",
+    "go_lose": {
+     "$numberInt": "46"
+    },
+    "go_tie": {
+     "$numberInt": "47"
+    },
+    "go_win": {
+     "$numberInt": "-45"
+    },
+    "hide": true,
+    "is_government_id": true,
+    "is_government_id_ns": {
+     "$numberLong": "1234567890123456800"
+    },
+    "justify": "Justify 測試",
+    "last_host": "LastHost 測試",
+    "last_ip": "LastIP 測試",
+    "last_login_nano_ts": {
+     "$numberLong": "1234567890123456806"
+    },
+    "last_seen_nano_ts": {
+     "$numberLong": "1234567890123456819"
+    },
+    "last_song_nano_ts": {
+     "$numberLong": "1234567890123456822"
+    },
+    "locale": "Locale 測試",
+    "login_days": {
+     "$numberInt": "14"
+    },
+    "login_view": {
+     "$numberLong": "2147483682"
+    },
+    "money": {
+     "$numberLong": "1099511627776"
+    },
+    "nickname": "Nickname 測試",
+    "over18": true,
+    "pager": {
+     "$numberInt": "3"
+    },
+    "pager_ui": {
+     "$numberInt": "224"
+    },
+    "perm": {
+     "$numberLong": "2147483653"
+    },
+    "perm2": {
+     "$numberLong": "2147483653"
+    },
+    "postitme": {
+     "$numberInt": "-66"
+    },
+    "posts": {
+     "$numberInt": "-15"
+    },
+    "posttime_update_nano_ts": {
+     "$numberLong": "1234567890123456856"
+    },
+    "pttemail": "PttEmail 測試",
+    "realname": "<測試> & \"\\\u2028",
+    "role": {
+     "$numberLong": "2147483677"
+    },
+    "signaure": {
+     "$numberInt": "202"
+    },
+    "time_play_angel_nano_ts": {
+     "$numberLong": "1234567890123456821"
+    },
+    "time_remove_bad_post_nano_ts": {
+     "$numberLong": "1234567890123456845"
+    },
+    "time_set_angel_nano_ts": {
+     "$numberLong": "1234567890123456820"
+    },
+    "time_violate_law_nano_ts": {
+     "$numberLong": "1234567890123456846"
+    },
+    "ua_version": {
+     "$numberInt": "201"
+    },
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456848"
+    },
+    "update_nano_ts2": {
+     "$numberLong": "1234567890123456850"
+    },
+    "username": "Username 測試",
+    "username_ns": {
+     "$numberLong": "1234567890123456793"
+    },
+    "version": {
+     "$numberInt": "1"
+    },
+    "violation": {
+     "$numberInt": "35"
+    }
+   }
+  ],
+  "user_aloha": [
+   {
+    "user_id": "UserID",
+    "aloha_id": "AlohaID",
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456792"
+    }
+   }
+  ],
+  "user_email": [
+   {
+    "email": "a+<b>@example.com",
+    "create_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    },
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456790"
+    },
+    "user_id": "SYSOP",
+    "is_default": true
+   },
+   {
+    "email": "default@example.com",
+    "create_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    },
+    "is_default": false,
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456790"
+    },
+    "user_id": "test"
+   }
+  ],
+  "user_favorites": [
+   {
+    "fav_idx": {
+     "$numberInt": "1"
+    },
+    "dbuffer_idx": {
+     "$numberInt": "1"
+    },
+    "user_id": "SYSOP",
+    "attr": {
+     "$numberInt": "9"
+    },
+    "folder_meta": {
+     "fav_num": {
+      "$numberInt": "1"
+     },
+     "n_boards": {
+      "$numberInt": "2"
+     },
+     "n_lines": {
+      "$numberInt": "-3"
+     },
+     "n_folders": {
+      "$numberInt": "4"
+     }
+    },
+    "folder_title": "<測試> & \"\\\u2028",
+    "idx": {
+     "$numberInt": "5"
+    },
+    "level_idx": ":1:2",
+    "mtime_nano_ts": {
+     "$numberLong": "1234567890123456796"
+    },
+    "the_id": {
+     "$numberInt": "10"
+    },
+    "the_type": {
+     "$numberInt": "2"
+    },
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456795"
+    }
+   },
+   {
+    "user_id": "SYSOP",
+    "dbuffer_idx": {
+     "$numberInt": "1"
+    },
+    "fav_idx": {
+     "$numberInt": "2"
+    },
+    "attr": {
+     "$numberInt": "9"
+    },
+    "folder_meta": null,
+    "folder_title": "",
+    "idx": {
+     "$numberInt": "5"
+    },
+    "level_idx": ":1:2",
+    "mtime_nano_ts": {
+     "$numberLong": "1234567890123456796"
+    },
+    "the_id": {
+     "$numberInt": "10"
+    },
+    "the_type": {
+     "$numberInt": "2"
+    },
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456795"
+    }
+   }
+  ],
+  "user_favorites_meta": [
+   {
+    "user_id": "SYSOP",
+    "db_idx": {
+     "$numberInt": "2"
+    },
+    "folder_meta": {
+     "fav_num": {
+      "$numberInt": "1"
+     },
+     "n_boards": {
+      "$numberInt": "2"
+     },
+     "n_lines": {
+      "$numberInt": "-3"
+     },
+     "n_folders": {
+      "$numberInt": "4"
+     }
+    },
+    "mtime_nano_ts": {
+     "$numberLong": "1234567890123456793"
+    },
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456792"
+    }
+   }
+  ],
+  "user_friend": [
+   {
+    "user_id": "UserID",
+    "friend_id": "FriendID",
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456792"
+    }
+   }
+  ],
+  "user_id_email": [
+   {
+    "user_id": "SYSOP",
+    "idemail": "a+<b>@example.com",
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456790"
+    },
+    "is_set": true
+   },
+   {
+    "user_id": "test",
+    "idemail": "not-set@example.com",
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    }
+   }
+  ],
+  "user_read_article": [
+   {
+    "bid": "1_board",
+    "aid": "article",
+    "user_id": "reader",
+    "baid": "1_board:article",
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456794"
+    }
+   },
+   {
+    "user_id": "SYSOP",
+    "aid": "whole",
+    "article_blocked": true,
+    "article_blocked_reason": "<測試> & \"\\\u2028",
+    "article_blocked_update_nano_ts": {
+     "$numberLong": "1234567890123456790"
+    },
+    "article_reported": true,
+    "article_reported_reason": "<測試> & \"\\\u2028",
+    "article_reported_update_nano_ts": {
+     "$numberLong": "1234567890123456791"
+    },
+    "baid": "1_board:whole",
+    "bid": "1_board",
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456789"
+    }
+   }
+  ],
+  "user_read_board": [
+   {
+    "user_id": "SYSOP",
+    "bid": "1_board",
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456792"
+    }
+   },
+   {
+    "user_id": "UserID",
+    "bid": "1_board",
+    "board_blocked": true,
+    "board_blocked_reason": "BoardBlockedReason 測試",
+    "board_blocked_update_nano_ts": {
+     "$numberLong": "1234567890123456800"
+    },
+    "board_bucket_expire_nano_ts": {
+     "$numberLong": "1234567890123456795"
+    },
+    "board_bucket_reason": "BoardBucketReason 測試",
+    "board_bucket_update_nano_ts": {
+     "$numberLong": "1234567890123456797"
+    },
+    "board_friend": true,
+    "board_friend_update_nano_ts": {
+     "$numberLong": "1234567890123456794"
+    },
+    "board_reported": true,
+    "board_reported_reason": "BoardReportedReason 測試",
+    "board_reported_update_nano_ts": {
+     "$numberLong": "1234567890123456803"
+    },
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456792"
+    }
+   }
+  ],
+  "user_reject": [
+   {
+    "user_id": "UUserID",
+    "reject_id": "RejectID",
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456792"
+    }
+   }
+  ],
+  "user_visit": [
+   {
+    "user_id": "SYSOP",
+    "action": "Action 測試",
+    "update_nano_ts": {
+     "$numberLong": "1234567890123456792"
+    }
+   }
+  ]
+ },
+ "redis": {
+  "2fa:SYSOP": {
+   "value": [
+    "{\"token\":\"\\u003c測試\\u003e \\u0026 \\\"\\\\\\u2028\"}"
+   ],
+   "ttl_seconds": {
+    "$numberLong": "10"
+   }
+  },
+  "2faattempt:SYSOP": {
+   "value": [
+    "2"
+   ],
+   "ttl_seconds": {
+    "$numberLong": "20"
+   }
+  },
+  "authratelimit:127.0.0.1": {
+   "value": [
+    "1"
+   ],
+   "ttl_seconds": {
+    "$numberLong": "30"
+   }
+  },
+  "email:dSNXJr_FQDbQGCKj20et4S_u4WWD9nTzBf-Vs-_Ddvk": {
+   "value": [
+    "eyJFbWFpbCI6ImErXHUwMDNjYlx1MDAzZUBleGFtcGxlLmNvbSJ9"
+   ],
+   "ttl_seconds": {
+    "$numberLong": "40"
+   }
+  },
+  "lock:key": {
+   "value": [
+    "1798185165230618340"
+   ],
+   "ttl_seconds": {
+    "$numberLong": "50"
+   }
+  },
+  "opaccess:empty": {
+   "value": [
+    "{\"id\":\"empty\",\"appid\":\"client\",\"sub\":\"SYSOP\",\"refresh\":\"\",\"aud\":[],\"exp\":\"0001-01-01T00:00:00Z\",\"scopes\":null}"
+   ],
+   "ttl_seconds": {
+    "$numberLong": "1000"
+   }
+  },
+  "opaccess:full": {
+   "value": [
+    "{\"id\":\"full\",\"appid\":\"client\",\"sub\":\"SYSOP\",\"refresh\":\"refresh\",\"aud\":[\"client\"],\"exp\":\"2024-02-29T12:34:56.7890123+08:00\",\"scopes\":[\"openid\",\"\\u003c測試\\u003e \\u0026 \\\"\\\\\\u2028\"]}"
+   ],
+   "ttl_seconds": {
+    "$numberLong": "1000"
+   }
+  },
+  "opaccesssubcli:SYSOP:client": {
+   "value": [
+    "empty",
+    "full"
+   ],
+   "ttl_seconds": {
+    "$numberLong": "1001"
+   }
+  },
+  "opchal:code": {
+   "value": [
+    "full"
+   ],
+   "ttl_seconds": {
+    "$numberLong": "300"
+   }
+  },
+  "oprefresh:empty": {
+   "value": [
+    "{\"id\":\"empty\",\"token\":\"\",\"auth_time\":\"0001-01-01T00:00:00Z\",\"amr\":null,\"aud\":null,\"sub\":\"\",\"appid\":\"\",\"exp\":\"0001-01-01T00:00:00Z\",\"scope\":null,\"access\":\"\"}"
+   ],
+   "ttl_seconds": {
+    "$numberLong": "2000"
+   }
+  },
+  "oprefresh:full": {
+   "value": [
+    "{\"id\":\"full\",\"token\":\"token\",\"auth_time\":\"2024-02-29T12:34:56.7890123+08:00\",\"amr\":[\"pwd\"],\"aud\":[\"client\"],\"sub\":\"SYSOP\",\"appid\":\"client\",\"exp\":\"2024-02-29T12:34:56+08:00\",\"scope\":[\"openid\"],\"access\":\"access\"}"
+   ],
+   "ttl_seconds": {
+    "$numberLong": "2000"
+   }
+  },
+  "opreq:empty": {
+   "value": [
+    "{\"id\":\"empty\",\"client_id\":\"\",\"create_time\":\"0001-01-01T00:00:00Z\",\"sub\":\"\",\"acr\":\"\",\"amr\":null,\"aud\":null,\"auth_time\":\"0001-01-01T00:00:00Z\",\"scope\":null,\"state\":\"\",\"challenges\":null,\"nonce\":\"\",\"uri\":\"\",\"mode\":\"\",\"type\":\"\",\"done\":false,\"prompt\":null,\"locale\":null,\"login_hint\":\"\",\"max_auth_age\":0,\"username\":\"\"}"
+   ],
+   "ttl_seconds": {
+    "$numberLong": "300"
+   }
+  },
+  "opreq:full": {
+   "value": [
+    "{\"id\":\"full\",\"client_id\":\"client\",\"create_time\":\"2024-02-29T12:34:56.7890123+08:00\",\"sub\":\"\",\"acr\":\"acr\",\"amr\":[\"pwd\"],\"aud\":[\"client\"],\"auth_time\":\"0001-01-01T00:00:00Z\",\"scope\":[\"openid\"],\"state\":\"\\u003c測試\\u003e \\u0026 \\\"\\\\\\u2028\",\"challenges\":{\"Challenge\":\"challenge\",\"Method\":\"S256\"},\"nonce\":\"nonce\",\"uri\":\"https://example.com/cb?a=b\\u0026c=d\",\"mode\":\"query\",\"type\":\"code\",\"done\":false,\"prompt\":[\"login\"],\"locale\":[\"zh-TW\",\"en\"],\"login_hint\":\"hint\",\"max_auth_age\":90000000000,\"username\":\"\"}"
+   ],
+   "ttl_seconds": {
+    "$numberLong": "300"
+   }
+  },
+  "opreq:username": {
+   "value": [
+    "{\"id\":\"username\",\"client_id\":\"client\",\"create_time\":\"2024-02-29T12:34:56.7890123+08:00\",\"sub\":\"SYSOP\",\"acr\":\"\",\"amr\":null,\"aud\":[\"client\"],\"auth_time\":\"2024-02-29T04:34:56.7890123Z\",\"scope\":[\"openid\",\"offline_access\"],\"state\":\"\",\"challenges\":null,\"nonce\":\"\",\"uri\":\"\",\"mode\":\"\",\"type\":\"code\",\"done\":false,\"prompt\":null,\"locale\":null,\"login_hint\":\"\",\"max_auth_age\":0,\"username\":\"SYSOP\"}"
+   ],
+   "ttl_seconds": {
+    "$numberLong": "300"
+   }
+  },
+  "opreqauth:full": {
+   "value": [
+    "{\"sub\":\"SYSOP\",\"auth_time\":\"2026-12-25T15:52:45.231232859+08:00\"}"
+   ],
+   "ttl_seconds": {
+    "$numberLong": "300"
+   }
+  },
+  "opreqcbsecret:full:7f0fa8e9cd248b779f831abdde74388e812a81a238911fea8627b4e6402ac5d1": {
+   "value": [
+    "1"
+   ],
+   "ttl_seconds": {
+    "$numberLong": "300"
+   }
+  },
+  "opreqchal:challenge": {
+   "value": [
+    "1"
+   ],
+   "ttl_seconds": {
+    "$numberLong": "301"
+   }
+  },
+  "user_visit_count": {
+   "value": [
+    "-9223372036854775808"
+   ],
+   "ttl_seconds": {
+    "$numberLong": "600"
+   }
+  }
+ }
+}

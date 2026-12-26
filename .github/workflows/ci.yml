@@ -1,0 +1,82 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Lint and test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      CARGO_INCREMENTAL: 0
+      GO: go
+      GO_BACKEND_DIR: ${{ github.workspace }}/target/pttbbs-backend
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check out the Go version
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: Ptt-official-app/pttbbs-backend
+          ref: 9ca41f340b5d151b80c09ce53547cfee0b247d6b
+          path: target/pttbbs-backend
+          persist-credentials: false
+
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: "1.26.12"
+          cache-dependency-path: |
+            target/pttbbs-backend/go.sum
+            tools/compare/go.sum
+
+      - name: Install Rust
+        run: rustup toolchain install
+
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/.cargo/registry/cache
+            ~/.cargo/registry/index
+            ~/.cache/pttbbs-backend-rs/slots
+          key: cargo-${{ runner.os }}-${{ hashFiles('Cargo.lock', 'Cargo.toml', 'rust-toolchain.toml') }}
+
+      - name: Install the MIME types that a test reads
+        run: sudo apt-get update && sudo apt-get install --yes --no-install-recommends shared-mime-info
+
+      - name: Start MongoDB and Redis
+        run: scripts/test-databases start
+
+      - name: Check
+        run: scripts/check.sh
+
+      - name: Leave only the dependencies for the cache
+        run: scripts/test-env cargo clean --package pttbbs-backend
+
+  image:
+    name: Docker image
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Build
+        run: >-
+          docker build --file docker/Dockerfile --tag pttbbs-backend-rs
+          --build-arg "VERSION=$(git describe --tags --always)"
+          --build-arg "GIT_VERSION=$(git rev-parse --short HEAD)" .
+
+      - name: Start each program
+        run: |
+          for program in pttbbs-backend mandloadmanarticles boarddreadcontent; do
+            docker run --rm pttbbs-backend-rs "./$program" -h
+          done

@@ -1,0 +1,80 @@
+[
+  {
+    "name": "index",
+    "modes": ["core", "guest"],
+    "steps": [
+      {"name": "api", "status": 200, "method": "GET", "path": "/api/"},
+      {"name": "query", "status": 200, "method": "GET", "path": "/api/?in=3"},
+      {"name": "bad query", "status": 400, "method": "GET", "path": "/api/?in=three"},
+      {"name": "version", "status": 200, "method": "GET", "path": "/api/version"}
+    ]
+  },
+  {
+    "name": "index v1",
+    "modes": ["core"],
+    "steps": [
+      {"name": "api", "status": 200, "method": "GET", "path": "/api/v1/"},
+      {"name": "version", "status": 200, "method": "GET", "path": "/api/v1/version"}
+    ]
+  },
+  {
+    "name": "popular boards",
+    "modes": ["core", "guest"],
+    "steps": [
+      {"name": "all", "status": 200, "method": "GET", "path": "/api/boards/popular"},
+      {"name": "detail", "status": 200, "method": "GET", "path": "/api/board/WhoAmI"},
+      {"name": "summary", "status": 200, "method": "GET", "path": "/api/board/WhoAmI/summary"},
+      {"name": "unknown board", "status": 404, "method": "GET", "path": "/api/board/Nothing"},
+      {"name": "refresh from outside", "status": 403, "method": "GET", "path": "/api/boards/refresh-white-list"},
+      {"name": "refresh from the host", "status": 200, "client": "127.0.0.1", "method": "GET", "path": "/api/boards/refresh-white-list"}
+    ]
+  },
+  {
+    "name": "articles",
+    "modes": ["core", "full", "guest"],
+    "steps": [
+      {"name": "first page", "status": 200, "method": "GET", "path": "/api/board/WhoAmI/articles?limit=3&desc=true",
+       "save": [{"name": "next_articles", "from": "body", "pattern": "\"next_idx\":\"([^\"]*)\""}]},
+      {"name": "second page", "status": 200, "method": "GET", "path": "/api/board/WhoAmI/articles?limit=3&desc=true&start_idx={{next_articles}}"},
+      {"name": "by title", "status": 200, "method": "GET", "path": "/api/board/WhoAmI/articles?title=%E9%A1%8F%E8%89%B2&limit=5"},
+      {"name": "bottom", "status": 200, "method": "GET", "path": "/api/board/WhoAmI/articles/bottom"},
+      {"name": "detail", "status": 200, "method": "GET", "path": "/api/board/WhoAmI/article/M.1672871565.A.6F9"},
+      {"name": "blocks", "status": 200, "method": "GET", "path": "/api/board/WhoAmI/articleblocks/M.1672871565.A.6F9"},
+      {"name": "comments", "status": 200, "method": "GET", "path": "/api/board/WhoAmI/article/M.1672871565.A.6F9/comments", "empty": true},
+      {"name": "detail with comments", "status": 200, "method": "GET", "path": "/api/board/WhoAmI/article/M.1673700000.A.0C1"},
+      {"name": "blocks with comments", "status": 200, "method": "GET", "path": "/api/board/WhoAmI/articleblocks/M.1673700000.A.0C1"},
+      {"name": "first of the comments", "status": 200, "method": "GET", "path": "/api/board/WhoAmI/article/M.1673700000.A.0C1/comments?limit=5&desc=false",
+       "save": [{"name": "next_comments", "from": "body", "pattern": "\"next_idx\":\"([^\"]*)\""}]},
+      {"name": "next comments", "status": 200, "method": "GET", "path": "/api/board/WhoAmI/article/M.1673700000.A.0C1/comments?limit=5&desc=false&start_idx={{next_comments}}"},
+      {"name": "last of the comments", "status": 200, "method": "GET", "path": "/api/board/WhoAmI/article/M.1673700000.A.0C1/comments?limit=5&desc=true"},
+      {"name": "unknown article", "status": 403, "method": "GET", "path": "/api/board/WhoAmI/article/M.1.A.000"}
+    ]
+  },
+  {
+    "name": "board lists without shared memory",
+    "modes": ["core"],
+    "steps": [
+      {"name": "general", "status": 404, "method": "GET", "path": "/api/boards?limit=5&asc=true"},
+      {"name": "by keyword", "status": 404, "method": "GET", "path": "/api/boards?keyword=who&asc=true"},
+      {"name": "complete", "status": 404, "method": "GET", "path": "/api/boards/autocomplete?brdname=W&asc=true"},
+      {"name": "class", "status": 404, "method": "GET", "path": "/api/cls/1?asc=true&limit=10"}
+    ]
+  },
+  {
+    "name": "board lists",
+    "modes": ["full"],
+    "steps": [
+      {"name": "general", "status": 200, "method": "GET", "path": "/api/boards?limit=5&asc=true"},
+      {"name": "by keyword", "status": 200, "method": "GET", "path": "/api/boards?keyword=who&asc=true"},
+      {"name": "complete", "status": 200, "method": "GET", "path": "/api/boards/autocomplete?brdname=W&asc=true"},
+      {"name": "class", "status": 403, "method": "GET", "path": "/api/cls/1?asc=true&limit=10"}
+    ]
+  },
+  {
+    "name": "popular boards from the web",
+    "modes": ["full"],
+    "steps": [
+      {"name": "all", "status": 500, "method": "GET", "path": "/api/boards/popular"}
+    ]
+  }
+]
